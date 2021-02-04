@@ -1,2 +1,2 @@
-* [[Weekly minutes|Weekly_minutes]]
-* [[Topic meetings|Topic_meetings]]
+* [[Weekly Minutes|Weekly_Minutes]]
+* [[Topic Meetings|Topic_Meetings]]
