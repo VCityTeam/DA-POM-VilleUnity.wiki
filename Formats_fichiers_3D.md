@@ -43,9 +43,14 @@ Ce document est un résumé de notre travail de recherche, il est mentionnée se
 
 Pour conclure, les formats les plus pertinents sont FBX et OBJ car ils sont majoritairement utilisés et supporte toutes les fonctionnalités voulues.
 
+### Avec Unity
+
+Unity supporte l'importation de fichiers au formats .fbx, .dae, .3ds, .dxf et .obj
+
 ## Sources
 
 * https://www.lesimpressions3d.com/2019-most-common-3d-file-formats/#:~:text=Nous%20expliquons%20simplement%20les%20formats,informations%20sur%20les%20modèles%203D
 * https://www.d-booker.fr/content/128-obj-x3d-collada-quel-format-3d-pour-quelle-finalite-
 * https://fileinfo.fr/extension/obj
 * https://fileinfo.fr/extension/fbx
+* https://docs.unity3d.com/Manual/3D-formats.html
