@@ -1,10 +1,10 @@
 ## Participants
 
-Julian Sorrenti
-Mickael Chemoul
-Victor Combat
-Andgel Ribeiro
-Rémi Lhoste
+* Julian Sorrenti
+* Mickael Chemoul
+* Victor Combat
+* Andgel Ribeiro
+* Rémi Lhoste
 
 ## 3DUse
 
