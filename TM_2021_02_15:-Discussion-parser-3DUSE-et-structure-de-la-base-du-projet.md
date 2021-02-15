@@ -20,4 +20,4 @@ Utilisation de [Xerces-C](http://xerces.apache.org/index.html)
 * question : utilisation de CMake (ou équivalent) / Dockerisation 
 * développement modulaire
 * développement d'un CLI (Command Line Interface)
-* page wiki : //TODO
+* page wiki : [Architecture](../Architecture_projet)
