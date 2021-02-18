@@ -38,3 +38,11 @@ Lien du dépôt GitHub : https://github.com/VCityTeam/3DUSE
     * dérive de _abstractLayer_
     * stocke les tuiles des données CityGML
     * fonctions d'accès à ces tuiles et noeuds CityGML
+
+### Raycast dans 3DUSE
+
+Une [documentation](https://github.com/VCityTeam/3DUSE/blob/master/src/filters/raytracing/doc/FilterRaytracingDocumentation.md) est déja disponible sur le dépot 3DUSE
+
+Voici ci-dessous l'UML simplifié du raycast dans 3DUSE : 
+
+![diagram](https://github.com/VCityTeam/DA-POM/blob/main/architecture/UMLRaycastSimplifie.png)
