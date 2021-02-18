@@ -26,5 +26,5 @@ Proposition de conception d'architecture de la base du projet commune a tous
 | ConvertToObj | exporter les données | sortie XMLParser | .obj | |
 | ConvertToFbx | exporter les données | sortie XMLParser | .fbx | |
 | LinkObjToUnwrapTextures| Attribue aux faces .obj les textures unwrap | sortie XMLParser, .obj | .obj | |   
-| DivideInChunks | Divise un .obj en plusieurs parties | .obj | .obj | |
+| TilingCity | Divise un .obj en plusieurs parties | .obj | .obj | |
  
