@@ -21,10 +21,10 @@ Proposition de conception d'architecture de la base du projet commune a tous
 
 | Nom du module| Description| Entrée | Sortie | Librairies externes
 |---|---|---|---|---|
-| CityModel  | réutilisation de la représentation en arbre d'un fichier CityGML de 3DUse | .gml | ? |  |
+| CityModel  | réutilisation de la représentation en arbre d'un fichier CityGML de 3DUse | ? | ? |  |
 | XMLParser | Parser les données CityGML | .gml | ? | [Xerces-C](http://xerces.apache.org/index.html) |
-| ConvertToObj | exporter les données | sortie XMLParser | .obj | |
-| ConvertToFbx | exporter les données | sortie XMLParser | .fbx | |
-| LinkObjToUnwrapTextures| Attribue aux faces .obj les textures unwrap | sortie XMLParser, .obj | .obj | |   
-| TilingCity | Divise un .obj en plusieurs parties | .obj | .obj | |
+| ConvertToObj | exporter les données | sortie CityModel | .obj | |
+| ConvertToFbx | exporter les données | sortie CityModel  | .fbx | |
+| LinkObjToUnwrapTextures| Attribue aux faces .obj les textures unwrap | .obj | .obj | |   
+| Tiling | Divise un .obj en plusieurs parties | sortie CityModel | ? | |
  
