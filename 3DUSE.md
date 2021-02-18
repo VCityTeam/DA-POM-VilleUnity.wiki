@@ -17,6 +17,7 @@ Lien du dépôt GitHub : https://github.com/VCityTeam/3DUSE
 #### Voir [`doc/SoftwareEngineering/Model_View_Controller_GUI_architecture.md`](https://github.com/VCityTeam/3DUSE/blob/master/doc/SoftwareEngineering/Model_View_Controller_GUI_architecture.md) pour plus de détails
 
 * `src/utils/cmdline/triangulate.cpp/.h` : triangule en fonction d'un contour/polygone donné
+* `src/filters/raytracing/` : calcule les intersections entre un rayon et des triangles
 * `src/filters/Tiling/TilingCityGML.cpp/.h` : découpe le fichier CityGML en un ensemble de tuiles dont la taille est définie en entrée
 * Classe _Application_ (`src/core/application.cpp/.h`)
   * Stocke la scène, les paramètres, les contrôleurs, et la liste des noeuds sélectionnés
