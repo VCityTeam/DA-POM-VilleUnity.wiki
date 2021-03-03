@@ -11,7 +11,10 @@
 * NPM -> https://www.npmjs.com/package/citygml-to-obj
 
 # Résultat des tests
-* CityGML2GameObject
 * CityGML2OBJs -> Obsolète, pas de support, projet abandonné
 * citygml-tools -> Pas assez fiable, et gourmant en ressources
+* CityGML2GameObject -
 * NPM -> Obsolète, pas de support, projet abandonné
+
+# Conclusion
+Il sera plus simple et efficace de passer par le [projet](https://github.com/VCityTeam/DA-POM) déjà débuté plustôt que de repartir de quelque chose de non fonctionnel de la liste de projets ci-dessus.
