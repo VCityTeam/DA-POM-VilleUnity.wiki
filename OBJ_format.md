@@ -13,7 +13,7 @@ Ce format définit un objet selon des sommets, des coordonnées de textures, des
   vt 1.0 0.0
   ```
 
-* **Une normale est définie de la manière suivante:**
+* **Une [normale](https://en.wikipedia.org/wiki/Normal_%28geometry%29) est définie de la manière suivante:**
   ```obj
   vn 0.0 1.0 0.0
   ```
@@ -97,4 +97,5 @@ f  2/8/1  8/5/1  4/4/1
 
 ## Sources 
 1) [obj wikipedia](https://fr.wikipedia.org/wiki/Objet_3D_%28format_de_fichier%29)
-2) [mtl wikipedia](https://fr.wikipedia.org/wiki/Material_Template_Library)
+2) [normale](https://en.wikipedia.org/wiki/Normal_%28geometry%29)
+3) [mtl wikipedia](https://fr.wikipedia.org/wiki/Material_Template_Library)
