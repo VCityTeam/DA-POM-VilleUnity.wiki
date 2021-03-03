@@ -35,7 +35,7 @@ Une face est composé de 3 sommet/coordonnéeDeTexture/normale, et est donc repr
   g monGroupe #g [nom du groupe]
   ```
 
-* **Des matériaux peuvent être référencés en important des fichiers [.mtl (Material Template Library)](https://fr.wikipedia.org/wiki/Material_Template_Library)
+* **Des matériaux peuvent être référencés en important des fichiers [.mtl (Material Template Library)]**(https://fr.wikipedia.org/wiki/Material_Template_Library)
   ```obj
   usemtl cube_skin #usemtl [nom de matériau]
   ```
