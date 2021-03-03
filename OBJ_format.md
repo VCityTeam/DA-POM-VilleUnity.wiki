@@ -19,7 +19,7 @@ Ce format définit un objet selon des sommets, des coordonnées de textures, des
   ```
 
 Chaque face est ensuite définie par un ensemble d'indices faisant référence aux coordonnées des points, de texture et des normales définies précédemment.
-
+Une face est composé de 3 sommet/coordonnéeDeTexture/normale, et est donc représenté en 3D par un triangle.
 * **Par exemple, la face suivante**
   ```obj
   f v1/vt1/vn1 v2/vt2/vn2 v3/vt3/vn3
