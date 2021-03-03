@@ -11,6 +11,7 @@
 * NPM -> https://www.npmjs.com/package/citygml-to-obj
 
 # Résultat des tests
-
+* CityGML2GameObject
+* CityGML2OBJs -> Obsolète, pas de support, projet abandonné
 * citygml-tools -> Pas assez fiable, et gourmant en ressources
 * NPM -> Obsolète, pas de support, projet abandonné
