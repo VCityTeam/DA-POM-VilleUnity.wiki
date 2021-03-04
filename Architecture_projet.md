@@ -9,7 +9,7 @@ Proposition de conception d'architecture de la base du projet commune a tous
 ## Idées principales
 
 * Outil en CLI (Command Line Interface), abstraction pour meilleure maintenabilité / extensions futures
-* Abstraire le Parser XML (ici utilisation de [Xerces-C](http://xerces.apache.org/index.html))
+* Abstraire le Parser XML (ici utilisation de [LibXML2](http://www.xmlsoft.org/index.html))
 * Développement en modules
   * réutilisatibilité dans d'autres projets y compris en interne
   * ajout/modification/suppression de modules
@@ -17,14 +17,17 @@ Proposition de conception d'architecture de la base du projet commune a tous
 * Possibilité d'ajout de workflow / pipeline
   * idée : définir une séquence de modules à utiliser les uns à la suite des autres
 
+## Modèle - Représentation en mémoire d'un fichier CityGML
+
+CityModel : réutilisé de 3DUse (ensembles de classes représentant le contenu d'un fichier CityGML)
+
 ## Modules communs
 
 | Nom du module| Description| Entrée | Sortie | Librairies externes
 |---|---|---|---|---|
-| CityModel  | réutilisation de la représentation en arbre d'un fichier CityGML de 3DUse | ? | ? |  |
-| XMLParser | Parser les données CityGML | .gml | ? | [Xerces-C](http://xerces.apache.org/index.html) |
-| ConvertToObj | exporter les données | cityObject | .obj | |
-| ConvertToFbx | exporter les données | cityObject | .fbx | |
+| XMLParser | Parser les données CityGML | .gml | ? | [LibXML2](http://www.xmlsoft.org/index.html) |
+| ConvertToObj | exporter les données | CityModel | .obj | |
+| ConvertToFbx | exporter les données | CityModel | .fbx | |
 | LinkObjToUnwrapTextures| Attribue aux faces .obj les textures unwrap | .obj | .obj | |   
-| Tiling | Divise un .obj en plusieurs parties | cityObject | ? | |
+| Tiling | Divise un .obj en plusieurs parties | CityModel | ? | |
  
