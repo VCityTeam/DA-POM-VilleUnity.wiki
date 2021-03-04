@@ -2,7 +2,9 @@
 
 Fichier de données minecraft utilise le format NBT (Named Binary Tag) <br>
 
-Les fichiers se trouvent dans le dossier .minecraft dans %appdata% <br>
+Windows10 : Les fichiers se trouvent dans le dossier .minecraft dans %appdata%<br>
+
+Linux (Ubuntu) : Les fichiers se trouvent dans le dossier .minecraft dans le Home<br>
 
 ## Region file : https://minecraft.gamepedia.com/Region_file_format <br>
 →format de stockage des chunks de Minecraft <br>
