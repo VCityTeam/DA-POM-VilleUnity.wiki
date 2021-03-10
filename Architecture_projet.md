@@ -4,7 +4,7 @@ Proposition de conception d'architecture de la base du projet commune a tous
 
 ## Diagramme
 
-![diagram](https://github.com/VCityTeam/DA-POM/blob/main/architecture/conception_citygmltool.png)
+![diagram](https://github.com/VCityTeam/DA-POM/blob/main/documentation/architecture/conception_citygmltool.png)
 
 ## Idées principales
 
