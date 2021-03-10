@@ -45,4 +45,4 @@ Une [documentation](https://github.com/VCityTeam/3DUSE/blob/master/src/filters/r
 
 Voici ci-dessous l'UML simplifié du raycast dans 3DUSE : 
 
-![diagram](https://github.com/VCityTeam/DA-POM/blob/main/architecture/UMLRaycastSimplifie.png)
+![diagram](https://github.com/VCityTeam/DA-POM/blob/main/documentation/architecture/UMLRaycastSimplifie.png)
