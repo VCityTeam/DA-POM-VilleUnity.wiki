@@ -23,11 +23,24 @@ CityModel : réutilisé de 3DUse (ensembles de classes représentant le contenu 
 
 ## Modules communs
 
-| Nom du module| Description| Entrée | Sortie | Librairies externes
+| Nom du module| Description| Entrée | Sortie | Librairies externes 
 |---|---|---|---|---|
-| XMLParser | Parser les données CityGML | .gml | ? | [LibXML2](http://www.xmlsoft.org/index.html) |
-| ConvertToObj | exporter les données | CityModel | .obj | |
-| ConvertToFbx | exporter les données | CityModel | .fbx | |
-| LinkObjToUnwrapTextures| Attribue aux faces .obj les textures unwrap | .obj | .obj | |   
+| XMLParser | Parser les données CityGML | .gml | ? | [LibXML2](http://www.xmlsoft.org/index.html) | 
+| ConvertToObj | exporter les données | CityModel | .obj | | 
+| ConvertToFbx | exporter les données | CityModel | .fbx | | 
+| LinkObjToUnwrapTextures| Attribue aux faces .obj les textures unwrap | .obj | .obj | |  
 | Tiling | Divise un .obj en plusieurs parties | CityModel | ? | |
+| ObjToTriangles | transforme un .obj en une liste de triangles | .obj | List<Triangle> | 
+| TrianglesToObj | transforme une liste de rectangle en .obj | List<Triangle> | .obj | 
+| Voxelizer | voxelize une liste de triangles | List<Triangle> | List<Triangle> | raycast folder | 
+| Legonizer | découpe les voxels en petites briques | List<Rectangle> | List<Rectangle> | |
+
+## Paramètres 
+
+| Nom du Module | nom du paramètre | type | Description |
+| --- | --- | --- | --- |
+| Voxelizer| -mapsize | int int | Définit la taille de la map voxelizé |
+| Voxelizer | -maxheight | int | Hauteur maximale de la map voxélisé |
+| Legonizer | -minsize | int | taille minimum d'une brique |
+| Legonizer | -maxsize | int | taille maximum d'une brique |
  
