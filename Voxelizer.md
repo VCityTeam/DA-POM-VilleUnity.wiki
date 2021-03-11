@@ -12,6 +12,10 @@ cd DA-POM/x64/Debug
 ### Déroulement
 Il envoie un rayon pour chaque case et détermine le point le plus haut, puis retravaille le maillage afin d'avoir un modèle voxelisé
 
+### Architecture
+
+![UML](https://github.com/VCityTeam/DA-POM/blob/main/documentation/architecture/UMLRaycastSimplifie(1)-Page-1.png)
+
 Paramètres 
 - Spécifier la longueur voxélisé de la map
 - Spécifier la largeur voxélisé de la map
