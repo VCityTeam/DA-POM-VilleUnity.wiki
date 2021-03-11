@@ -38,7 +38,7 @@ byte Skylight = Nibble4(SkyLight, BlockPos); <br>
 [McEdit](https://www.mcedit.net/) (projet plus mis à jour, mais peut donner une idée de comment faire)<br>
 
 [NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases/tag/v2.8.0-win ) :<br>
--> NBTExplorer se base sur [Substrate](https://github.com/minecraft-dotnet/Substrate), SDK en C#. C'est Substrate qui gère l'accès aux données du monde Minecraft. Bien documenté, des exemples d'utilisation sont disponibles [ici](https://github.com/minecraft-dotnet/Substrate/tree/master/SubstrateCS/Examples) .
+-> NBTExplorer se base sur [Substrate](https://github.com/minecraft-dotnet/Substrate), SDK en C#. C'est Substrate qui gère l'accès aux données du monde Minecraft. Bien documenté, des exemples d'utilisation sont disponibles [ici](https://github.com/minecraft-dotnet/Substrate/tree/master/SubstrateCS/Examples) . L'exemple [FlatMap](https://github.com/minecraft-dotnet/Substrate/tree/master/SubstrateCS/Examples/FlatMap) est particulièrement intéressant car il montre la création d'un monde minecraft à partir de zéro.
 
 Alternative possible : Accès aux données visiblement possible directement en utilisant [Forge](https://mcforge.readthedocs.io/en/latest/)
 -> Cela reviendrait à créer un mod Minecraft (en Java donc) pour modifier la génération et non plus un programme indépendant qui créerait un monde de lui même
