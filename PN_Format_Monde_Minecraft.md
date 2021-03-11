@@ -35,6 +35,10 @@ byte Skylight = Nibble4(SkyLight, BlockPos); <br>
 
 (Jeter un œil à McEdit, logiciel de modification de map minecraft, et à NBTExplorer (permet d’ouvrir les fichier au format NBT sous forme d’arbre)) <br>
 
-McEdit (projet plus mis à jour, mais peut donner une idée de comment faire) : https://www.mcedit.net/ <br>
+[McEdit](https://www.mcedit.net/) (projet plus mis à jour, mais peut donner une idée de comment faire)<br>
 
-NBTExplorer : https://github.com/jaquadro/NBTExplorer/releases/tag/v2.8.0-win <br>
+[NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases/tag/v2.8.0-win ) :<br>
+-> NBTExplorer se base sur [Substrate](https://github.com/minecraft-dotnet/Substrate), SDK en C#. C'est Substrate qui gère l'accès aux données du monde Minecraft
+
+Alternative possible : Accès aux données visiblement possible directement en utilisant [Forge](https://mcforge.readthedocs.io/en/latest/)
+-> Cela reviendrait à créer un mod Minecraft (en Java donc) pour modifier la génération et non plus un programme indépendant qui créerait un monde de lui même
