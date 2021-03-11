@@ -10,7 +10,7 @@ cd DA-POM/x64/Debug
 ./POM-Project.exe [MYFILE.gml] --obj [OPTIONS]
 ```
 ### Déroulement
-Le module parcourt le `citymodel` qui à été généré à partir du module `XMLParser`.
+Le module parcourt le `citymodel` qui à été généré à partir du module `XMLParser`. <br>
 Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 
 ## TODO
