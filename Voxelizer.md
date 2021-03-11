@@ -1,4 +1,3 @@
-# Voxelizer
 
 ## Objectif 
 Le but de ce module est de transformer les données 3D en un modèle voxelisé.
