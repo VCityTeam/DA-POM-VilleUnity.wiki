@@ -30,10 +30,10 @@ CityModel : réutilisé de 3DUse (ensembles de classes représentant le contenu 
 | GMLtoFBX| exporter les données | CityGML | .fbx | | 
 | LinkObjToUnwrapTextures| Attribue aux faces .obj les textures unwrap | .obj | .obj | |  
 | Tiling | Divise un .obj en plusieurs parties | CityGML | ? | |
-| ObjToTriangles | transforme un .obj en une liste de triangles | .obj | List<Triangle> | 
-| TrianglesToObj | transforme une liste de rectangle en .obj | List<Triangle> | .obj | 
-| Voxelizer | voxelize une liste de triangles | List<Triangle> | List<Triangle> | raycast folder | 
-| Legonizer | découpe les voxels en petites briques | List<Rectangle> | List<Rectangle> | |
+| ObjToTriangles | transforme un .obj en une liste de triangles | .obj | List Triangle | 
+| TrianglesToObj | transforme une liste de rectangle en .obj | List Triangle | .obj | 
+| Voxelizer | voxelize une liste de triangles | List Triangle | List Triangle | raycast folder | 
+| Legonizer | découpe les voxels en petites briques | List Rectangle | List Rectangle | |
 
 ## Paramètres 
 
