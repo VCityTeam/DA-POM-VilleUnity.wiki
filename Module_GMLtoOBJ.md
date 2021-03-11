@@ -11,7 +11,7 @@ cd DA-POM/x64/Debug
 ```
 ### Déroulement
 Le module parcourt le `citymodel` qui à été généré à partir du module `XMLParser`.
-Il construit ensuite le fichier `.obj` selon [cette forme](OBJ_format)
+Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 
 ## TODO
 - Spécifier un dossier
