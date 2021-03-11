@@ -29,7 +29,7 @@ CityModel : réutilisé de 3DUse (ensembles de classes représentant le contenu 
 | GMLtoObj | exporter les données en .obj | CityGML | .obj | | 
 | GMLtoFBX| exporter les données | CityGML | .fbx | | 
 | LinkObjToUnwrapTextures| Attribue aux faces .obj les textures unwrap | .obj | .obj | |  
-| Tiling | Divise un .obj en plusieurs parties | CityModel | ? | |
+| Tiling | Divise un .obj en plusieurs parties | CityGML | ? | |
 | ObjToTriangles | transforme un .obj en une liste de triangles | .obj | List<Triangle> | 
 | TrianglesToObj | transforme une liste de rectangle en .obj | List<Triangle> | .obj | 
 | Voxelizer | voxelize une liste de triangles | List<Triangle> | List<Triangle> | raycast folder | 
@@ -42,7 +42,7 @@ CityModel : réutilisé de 3DUse (ensembles de classes représentant le contenu 
 | --help | 0 |  | |
 | --debug | 0 |  | |
 | --obj | 1 optionnel | |
-| Voxelizer | 3 optionnels | int, int, int | Largeur map voxelisé, Longueur map voxélisé, Hauteur max |
+| --Voxelizer | 3 optionnels | int, int, int | Largeur map voxelisé, Longueur map voxélisé, Hauteur max |
 
 
 
