@@ -37,13 +37,13 @@ CityModel : réutilisé de 3DUse (ensembles de classes représentant le contenu 
 
 ## Paramètres 
 
-| Nom du Module | nom du paramètre | type | Description |
+| nom du paramètre | nombres de paramètres | type | description |
 | --- | --- | --- | --- |
-| Global | --help | | Affiche une aide selon les modules |
-| Global | --debug | | Passe en debug mode |
-| GMLtoObj | --obj | | |
-| Voxelizer | --mapsize | int int | Définit la taille de la map voxelizé |
-| Voxelizer | --maxheight | int | Hauteur maximale de la map voxélisé |
+| --help | 0 |  | |
+| --debug | 0 |  | |
+| --obj | 1 optionnel | |
+| Voxelizer | 3 optionnels | int, int, int | Largeur map voxelisé, Longueur map voxélisé, Hauteur max |
+
 
 
  
