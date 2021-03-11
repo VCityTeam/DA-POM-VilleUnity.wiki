@@ -18,3 +18,9 @@ Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 - Spécifier le nom du `.obj`
 - Corriger le problème de coordonnées (centrer sur 0)
 - corriger le problème de rotation dans unity (-90° sur l'axe x)
+
+## Screenshots
+
+#### Mairie Vaulx-en-Velin (11/03/2021)
+
+![mairie_vaulx_en_velin](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/mairie_vaulx_en_velin.PNG)
