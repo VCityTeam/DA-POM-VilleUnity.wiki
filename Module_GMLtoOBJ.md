@@ -21,6 +21,46 @@ Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 
 ## Screenshots
 
-#### Mairie Vaulx-en-Velin (11/03/2021)
+<h2 align="center"> Écully - Église </h2>
 
-![mairie_vaulx_en_velin](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/mairie_vaulx_en_velin.PNG)
+<p align="center">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_001.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_002.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_003.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_001.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_002.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_003.PNG" alt="Gif" width="33%" height="375px">
+</p>
+
+<h2 align="center"> Écully - Mairie </h2>
+
+<p align="center">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/mairie_ecully/11-03-2021_mairie_ecully_001.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/mairie_ecully/11-03-2021_mairie_ecully_002.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/mairie_ecully/11-03-2021_mairie_ecully_003.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/mairie_ecully/12-03-2021_mairie_ecully_001.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/mairie_ecully/12-03-2021_mairie_ecully_002.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/mairie_ecully/12-03-2021_mairie_ecully_003.PNG" alt="Gif" width="33%" height="375px">
+</p>
+
+<h2 align="center"> Vaulx-en-Velin - Église </h2>
+
+<p align="center">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_vaulx_en_velin/11-03-2021_eglise_vaulx_en_velin_001.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_vaulx_en_velin/11-03-2021_eglise_vaulx_en_velin_002.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_vaulx_en_velin/11-03-2021_eglise_vaulx_en_velin_003.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_vaulx_en_velin/12-03-2021_eglise_vaulx_en_velin_001.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_vaulx_en_velin/12-03-2021_eglise_vaulx_en_velin_002.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_vaulx_en_velin/12-03-2021_eglise_vaulx_en_velin_003.PNG" alt="Gif" width="33%" height="375px">
+</p>
+
+<h2 align="center"> Vaulx-en-Velin - Chateau d'eau </h2>
+
+<p align="center">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_001.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_002.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_003.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_001.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_002.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_003.PNG" alt="Gif" width="33%" height="450px">
+</p>
