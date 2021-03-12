@@ -14,9 +14,9 @@ Le module parcourt le `citymodel` qui à été généré à partir du module `XM
 Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 
 ## TODO
-- Spécifier un dossier
-- Spécifier le nom du `.obj`
-- Corriger le problème de coordonnées (centrer sur 0)
+- Spécifier un dossier :white_check_mark:
+- Spécifier le nom du `.obj` :white_check_mark:
+- Corriger le problème de coordonnées (centrer sur 0) :white_check_mark:
 - corriger le problème de rotation dans unity (-90° sur l'axe x)
 
 ## Screenshots
