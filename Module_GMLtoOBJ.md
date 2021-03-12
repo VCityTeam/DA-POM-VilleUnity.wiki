@@ -24,12 +24,12 @@ Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 <h2 align="center"> Écully - Église </h2>
 
 <p align="center">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_001.PNG" alt="Gif" width="33%" height="375px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_002.PNG" alt="Gif" width="33%" height="375px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_003.PNG" alt="Gif" width="33%" height="375px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_001.PNG" alt="Gif" width="33%" height="375px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_002.PNG" alt="Gif" width="33%" height="375px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_003.PNG" alt="Gif" width="33%" height="375px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_001.PNG" alt="Gif" width="33%" height="275px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_002.PNG" alt="Gif" width="33%" height="275px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/eglise_ecully/11-03-2021_eglise_ecully_003.PNG" alt="Gif" width="33%" height="275px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_001.PNG" alt="Gif" width="33%" height="275px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_002.PNG" alt="Gif" width="33%" height="275px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/eglise_ecully/12-03-2021_eglise_ecully_003.PNG" alt="Gif" width="33%" height="275px">
 </p>
 
 <h2 align="center"> Écully - Mairie </h2>
