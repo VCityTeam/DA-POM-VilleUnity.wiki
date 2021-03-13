@@ -10,8 +10,15 @@ cd DA-POM/x64/Debug
 ./POM-Project.exe [MYFILE.gml] --obj [OPTIONS]
 ```
 ### Déroulement
-Le module parcourt le `citymodel` qui à été généré à partir du module `XMLParser`. <br>
-Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
+
+#### Pré-requis : **`CityModel`** obtenu en sortie du module **`XMLParser`**
+
+Le processus se déroule de la façon suivante : 
+* Étape n°1 : Pour chaque enfants **`CityObject`** du **`CityModel`**
+  * Étape n°2 : Pour un **`CityObject`** donné : 
+    * si il n'a pas d'enfants : traitement des **`Geometry`**
+      * enregistrement des données dans le fichier de sortie (cf. [format OBJ](OBJ_format) )
+    * si il a des enfants : appel récursif, retour à l'Étape n°1, pour chaque enfants **`CityObject`** du **`CityObject`** courant
 
 ## Fonctionnalités du module
 
@@ -62,10 +69,10 @@ Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 <h2 align="center"> Vaulx-en-Velin - Chateau d'eau </h2>
 
 <p align="center">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_001.PNG" alt="Gif" width="33%" height="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_002.PNG" alt="Gif" width="33%" height="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_003.PNG" alt="Gif" width="33%" height="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_001.PNG" alt="Gif" width="33%" height="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_002.PNG" alt="Gif" width="33%" height="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_003.PNG" alt="Gif" width="33%" height="300px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_001.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_002.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/11-03-2021/chateau_eau_vaulx_en_velin/11-03-2021_chateau_eau_vaulx_en_velin_003.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_001.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_002.PNG" alt="Gif" width="33%" height="450px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/12-03-2021/chateau_eau_vaulx_en_velin/12-03-2021_chateau_eau_vaulx_en_velin_003.PNG" alt="Gif" width="33%" height="450px">
 </p>
