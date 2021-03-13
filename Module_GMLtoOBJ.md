@@ -13,13 +13,16 @@ cd DA-POM/x64/Debug
 Le module parcourt le `citymodel` qui à été généré à partir du module `XMLParser`. <br>
 Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 
-## TODO
-- Spécifier un dossier :white_check_mark:
-- Spécifier le nom du `.obj` :white_check_mark:
-- Corriger le problème de coordonnées (centrer sur 0) :white_check_mark:
-- corriger le problème de rotation dans unity (-90° sur l'axe x)
-- Gérer les fichiers avec des Ponts
-- Gérer les fichiers avec plusieurs batiments (Building / BuildingPart)
+## Fonctionnalités du module
+
+| Tâches                                                                               | Status    |
+| :---                                                                                 |    :---:  |
+| Spécifier un dossier                                                                 |     ✅    |
+| Spécifier le nom du fichier de sortie `.obj`                                         |     ✅    |
+| Corriger le problème de coordonnées (centrer sur 0)                                  |     ✅    |
+| Corriger le problème de rotation dans unity (-90° sur l'axe x)                       |     🚧    |
+| Gérer les fichiers avec des Ponts                                                    |     🔲    |
+| Gérer les fichiers avec plusieurs batiments (Building / BuildingPart)                |     🔲    |
 
 ## Screenshots
 
