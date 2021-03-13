@@ -15,14 +15,14 @@ Il construit ensuite le fichier `.obj` selon [ce format](OBJ_format)
 
 ## Fonctionnalités du module
 
-| Tâches                                                                               | Status    |
-| :---                                                                                 |    :---:  |
-| Spécifier un dossier                                                                 |     ✅    |
-| Spécifier le nom du fichier de sortie `.obj`                                         |     ✅    |
-| Corriger le problème de coordonnées (centrer sur 0)                                  |     ✅    |
-| Corriger le problème de rotation dans unity (-90° sur l'axe x)                       |     🚧    |
-| Gérer les fichiers avec des Ponts                                                    |     🔲    |
-| Gérer les fichiers avec plusieurs batiments (Building / BuildingPart)                |     🔲    |
+| Tâches                                                                | Status | Commentaires |
+| :---                                                                  |:---:   | :---         |
+| Spécifier un dossier                                                  | 🚧     | |
+| Spécifier le nom du fichier de sortie `.obj`                          | 🚧     | |
+| Corriger le problème de coordonnées (centrer sur 0)                   | ✅     | |
+| Corriger le problème de rotation dans unity (-90° sur l'axe x)        | 🚧     | |
+| Gérer les fichiers avec des Ponts                                     | ✅     | Testé avec VAULX_EN_VELIN_PONT_2018.gml |
+| Gérer les fichiers avec plusieurs batiments (Building / BuildingPart) | ✅     | Testé avec une version modifié de LYON_1ER_BATI_2015.gml |
 
 ## Screenshots
 
