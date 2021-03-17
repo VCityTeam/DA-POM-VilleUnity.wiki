@@ -28,7 +28,7 @@ Le processus se déroule de la façon suivante :
 | Spécifier le nom du fichier de sortie `.obj`                          | ✅     | Possibilité de spécifier un nom pour le fichier .obj créé en argument de la CLI. **Le nom doit être seul sans chemin vers un dossier, ex: /path/to/test.obj ne fonctionnera pas** |
 | Corriger le problème de coordonnées (centrer sur 0)                   | ✅     | |
 | Corriger le problème de rotation dans unity (-90° sur l'axe x)        | 🚧     | |
-| Gérer les fichiers avec des Ponts                                     | ✅     | Testé avec VAULX_EN_VELIN_PONT_2018.gml |
+| Gérer les fichiers avec des Bridge                                    | ✅     | Testé avec VAULX_EN_VELIN_PONT_2018.gml |
 | Gérer les fichiers avec plusieurs batiments (Building / BuildingPart) | ✅     | Testé avec une version modifié de LYON_1ER_BATI_2015.gml |
 
 ## Screenshots
