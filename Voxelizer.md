@@ -15,9 +15,13 @@ Il envoie un rayon pour chaque case et détermine le point le plus haut, puis re
 
 ![UML](https://github.com/VCityTeam/DA-POM/blob/main/documentation/architecture/UMLRaycastSimplifie(1)-Page-1.png)
 
-Paramètres 
-- Spécifier la longueur voxélisé de la map
-- Spécifier la largeur voxélisé de la map
-- Spécifier la hauteur maximale de la map
+
+| Paramètre | optionnel | type | par défaut |
+| --- | --- | --- | --- |
+| Longueur de la map voxelisé | oui | int | 100 |
+| Largeur de la map voxelisé | oui | int | 100 | 
+| Hauteur maximale de la map voxelisé | oui | int | 255 |
+| Hauteur minimale de la map voxelisé | oui | int | 0 |
+
 
 Module pas encore fonctionnel
