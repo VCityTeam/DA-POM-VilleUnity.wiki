@@ -6,7 +6,7 @@ Le but de ce module est de transformer les données 3D en un modèle voxelisé.
 ### Exécution
 ```sh
 cd DA-POM/x64/Debug
-./POM-Project.exe [MYFILE.gml] --legonizer [OPTIONS] 
+./POM-Project.exe [MYFILE.gml] --voxelizer[OPTIONS] 
 ```
 ### Déroulement
 Il envoie un rayon pour chaque case et détermine le point le plus haut, puis retravaille le maillage afin d'avoir un modèle voxelisé
