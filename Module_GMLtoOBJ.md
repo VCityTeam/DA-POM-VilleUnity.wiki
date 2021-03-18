@@ -9,6 +9,12 @@ Le but de ce module est de générer à partir d'un fichier `.gml` qui a été c
 cd DA-POM/x64/Debug
 ./POM-Project.exe [MYFILE.gml] --obj [OPTIONS]
 ```
+- [MYFILE.gml] : fichier gml (ex: `D:/Users/Me/Desktop/maison.gml`)
+- [OPTIONS] : 
+  - fichier de location (ex: `monDossier` ou `monDossier/`)
+  - Nom du fichier obj de sortie (ex: `myObject.obj`)
+  - Chemin + nom du fichier obj de sortie (ex: `monDossier/myObject.obj`) ⚠️ _Tous les dossiers parcourus doivent déjà exister_ ⚠️
+
 ### Déroulement
 
 #### Pré-requis : **`CityModel`** obtenu en sortie du module **`XMLParser`**
