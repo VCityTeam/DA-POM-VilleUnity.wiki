@@ -33,7 +33,8 @@ Le processus se déroule de la façon suivante :
 | Spécifier un dossier en argument de la CLI                            | ✅     | Possibilité de spécifier un dossier en argument de la CLI où mettre les fichiers .obj créés. **Fonctionne uniquement avec un seul dossier, ex: XXX/ fonctionnera mais pas XXX/YYY/** |
 | Spécifier le nom du fichier de sortie `.obj`                          | ✅     | Possibilité de spécifier un nom pour le fichier .obj créé en argument de la CLI. **ex: /path/to/test.obj ne fonctionnera que si tous les dossiers intermédiaires existent.** |
 | Corriger le problème de coordonnées (centrer sur 0)                   | ✅     | |
-| Corriger le problème de rotation dans unity (-90° sur l'axe x)        | 🚧     | |
+| Corriger le problème de rotation dans unity (-90° sur l'axe x)        | 🚧     | Inversion des coordonnées Y et Z : affichage dans le bon sens dans Unity mais normales inversées |
+| Gérer les normales                                                    | 🔲     | |
 | Gérer les fichiers avec des Bridge                                    | ✅     | Testé avec VAULX_EN_VELIN_PONT_2018.gml |
 | Gérer les fichiers avec plusieurs batiments (Building / BuildingPart) | ✅     | Testé avec une version modifié de LYON_1ER_BATI_2015.gml |
 
