@@ -44,6 +44,6 @@ Fichier CityGML utilisé : https://github.com/VCityTeam/DA-POM/blob/gmlsplit/dat
 * 2ème image: `./citygmltool.exe /path/to/sandbox_houses_002.gml --cut 0 0 250 250`
 * 3ème image: `./citygmltool.exe /path/to/sandbox_houses_002.gml --cut 100 100 200 200`
 
-<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002.PNG" width="400px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_0x0-250x250.PNG" width="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_100x100-200x200.PNG" width="300px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002.PNG" width="300px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_0x0-250x250.PNG" width="200px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_100x100-200x200.PNG" width="200px">
