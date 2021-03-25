@@ -13,7 +13,7 @@ Il envoie un rayon pour chaque case et détermine le point le plus haut, puis re
 
 ### Architecture
 
-![UML](https://github.com/VCityTeam/DA-POM/blob/main/documentation/architecture/UMLRaycastSimplifie(1)-Page-1.png)
+![UML](https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/architecture/UMLRaycastSimplifie(1)-Page-1(1).png)
 
 
 ## Paramètres 
@@ -24,6 +24,7 @@ Il envoie un rayon pour chaque case et détermine le point le plus haut, puis re
 | Largeur de la map voxelisé | oui | int | 100 | 
 | Hauteur maximale de la map voxelisé | oui | int | 255 |
 | Hauteur minimale de la map voxelisé | oui | int | 0 |
-
+| Nombre de lego | oui | int | 100000 |
+| Scale | oui | int | 1 |
 
 Module pas encore fonctionnel
