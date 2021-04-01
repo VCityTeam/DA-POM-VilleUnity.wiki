@@ -10,7 +10,7 @@
 
 Etape nécessaire pour faire fonctionner Substrate :<br>
 
-Suivi de ce [tuto](https://kenbourke.medium.com/introduction-and-index-d186635c0f34) pour installer le nécessaire pour .NET<br>
+Suivi de ce [tuto](https://kenbourke.medium.com/introduction-and-index-d186635c0f34) pour installer le nécessaire pour .NET (sur windows)<br>
 
 Une fois .NET installé, on récupère le projet test et on exécute la commande "dotnet run anvil ./saves"
 
