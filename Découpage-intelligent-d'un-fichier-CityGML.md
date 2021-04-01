@@ -53,13 +53,11 @@ Problème lors d'une intersection entre une région du Quad-tree et d'une boîte
 <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/bvh_example.PNG"
      width="400"/>
 </p>
-
-
-A définir : 
+ 
 * construction du BVH : top-down, bottom-up ou par méthode d'insertion ?
 * bottom-up ou méthode d'insertion : ne requiert pas la boîte englobante totale
 
-### SAH ?
+### SAH (_Surface Area Heuristic_)
 
 # Ressources
 
