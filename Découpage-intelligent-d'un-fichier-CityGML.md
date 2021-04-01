@@ -56,8 +56,16 @@ Problème lors d'une intersection entre une région du Quad-tree et d'une boîte
  
 * construction du BVH : top-down, bottom-up ou par méthode d'insertion ?
 * bottom-up ou méthode d'insertion : ne requiert pas la boîte englobante totale
+* degrés des noeuds / profondeur de l'arbre
 
 ### SAH (_Surface Area Heuristic_)
+
+<img src="https://miro.medium.com/max/700/1*JOaOx9bEDjJ4mg7HtJnaoQ.png"
+     width="400"/>
+
+* Peut être utile ?
+* **A creuser**
+* Heuristique pour découper un espace (basé sur des probabilités)
 
 # Ressources
 
