@@ -7,11 +7,13 @@ Il faut donc découper en morceaux ('_chunks_') les données. Pour cela, l'idéa
 
 # Solution 1 : Découper les données à partir d'un CityModel du fichier CityGML entier.
 
-**Idée :** Parser le fichier CityGML en entier
+**Idée :** Parser le fichier CityGML en entier, puis créer les chunks directement en fichier OBJ à partir du `CityModel`.
 
-//TODO: SCHEMA
+<p align="center"> <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution1.PNG"
+     width="900"/> </p>
 
-//TODO: IMAGE CHUNKS OBJ
+<p align="center"> <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/chunks_obj.PNG"
+     width="600"/> </p>
 
 | **➕ Avantages** | **➖ Inconvénients** |
 | :---             | :---                  |
@@ -23,11 +25,17 @@ Il faut donc découper en morceaux ('_chunks_') les données. Pour cela, l'idéa
 
 **Idée :** Découper le fichier CityGML (en utilisant le module GMLCut) en plus petits fichier CityGML, puis les parser pour ensuite les convertir en fichier OBJ.
 
-//TODO: SCHEMA
+<p align="center"> <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution2.PNG"
+     width="900"/> </p>
 
 ## Quad-tree
 
-//TODO: IMAGE
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Point_quadtree.svg"
+     width="400"/>
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/quadtree.PNG"
+     width="400"/>
+</p>
 
 Requiert la présence de l'enveloppe totale dans le fichier CityGML **et** qu'elle soit correcte, si ce n'est pas le cas il faudra la calculer.
 
@@ -39,7 +47,13 @@ Problème lors d'une intersection entre une région du Quad-tree et d'une boîte
 
 ## BVH (_Bounding Volume Hierarchy_)
 
-//TODO: IMAGE
+<p align="center">
+<img src="https://hughchen.github.io/html/cs184/asst3/images/part2/bvh.jpg"
+     width="400"/>
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/bvh_example.PNG"
+     width="400"/>
+</p>
+
 
 A définir : 
 * construction du BVH : top-down, bottom-up ou par méthode d'insertion ?
@@ -49,6 +63,6 @@ A définir :
 
 # Ressources
 
-*
-*
-*
+* https://en.wikipedia.org/wiki/Bounding_volume_hierarchy
+* https://fr.wikipedia.org/wiki/Quadtree
+* https://medium.com/@bromanz/how-to-create-awesome-accelerators-the-surface-area-heuristic-e14b5dec6160
