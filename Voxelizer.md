@@ -1,8 +1,9 @@
 
-## Objectif 
-Le but de ce module est de transformer les données 3D en un modèle voxelisé.
+# Objectif 
 
-## Fonctionnement
+Le but de ce module est de transformer les données 3D en un modèle [voxelisé](https://fr.wikipedia.org/wiki/Voxel).
+
+# Utilisation
 ### Exécution
 ```sh
 cd DA-POM/x64/Debug
@@ -11,12 +12,8 @@ cd DA-POM/x64/Debug
 ### Déroulement
 Il envoie un rayon pour chaque case et détermine le point le plus haut, puis retravaille le maillage afin d'avoir un modèle voxelisé
 
-### Architecture
 
-![UML](https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/architecture/UMLRaycastSimplifie(1)-Page-1(1).png)
-
-
-## Paramètres 
+### Paramètres 
 
 | Paramètre | optionnel | type | par défaut |
 | --- | --- | --- | --- |
@@ -26,5 +23,16 @@ Il envoie un rayon pour chaque case et détermine le point le plus haut, puis re
 | Hauteur minimale de la map voxelisé | oui | int | 0 |
 | Nombre de lego | oui | int | 100000 |
 | Scale | oui | int | 1 |
+
+
+# Fonctionnement
+
+### Principe
+
+### Architecture
+
+![UML](https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/architecture/UMLRaycastSimplifie(1)-Page-1(1).png)
+
+![
 
 Module pas encore fonctionnel
