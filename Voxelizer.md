@@ -3,6 +3,8 @@
 
 Le but de ce module est de transformer les données 3D en un modèle [voxelisé](https://fr.wikipedia.org/wiki/Voxel).
 
+/ Screenshot du résultat prochainement /
+
 # Utilisation
 ### Exécution
 ```sh
@@ -15,24 +17,58 @@ Il envoie un rayon pour chaque case et détermine le point le plus haut, puis re
 
 ### Paramètres 
 
-| Paramètre | optionnel | type | par défaut |
-| --- | --- | --- | --- |
-| Longueur de la map voxelisé | oui | int | 100 |
-| Largeur de la map voxelisé | oui | int | 100 | 
-| Hauteur maximale de la map voxelisé | oui | int | 255 |
-| Hauteur minimale de la map voxelisé | oui | int | 0 |
-| Nombre de lego | oui | int | 100000 |
-| Scale | oui | int | 1 |
+| Paramètre | optionnel | type | par défaut | Commande |
+| --- | --- | --- | --- | --- |
+| Longueur de la map voxelisé | oui | int | 100 | mapSizeX |
+| Largeur de la map voxelisé | oui | int | 100 | mapSizeY |
+| Hauteur maximale de la map voxelisé | oui | int | 255 | maxHeight |
+| Hauteur minimale de la map voxelisé | oui | int | 0 | minHeight |
+| Scale d'une case | oui | int | 1 | scale |
 
 
 # Fonctionnement
 
 ### Principe
 
+On execute des lancés de rayon de manière quadrillé sur les triangles. A partir de cela nous pouvons avoir une heightmap indiquant le point le plus haut de chaque cube. Nous effectuons un nouveaux maillage a partir de cette heightmap pour enfin la transformer en un fichier .obj de manière voxelisé.
+
+![principe](https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/architecture/Voxelizer.png)
+
+## Agencement des faces
+
+Un mode est présent pour le moment : 
+* On calcule la différence de hauteur entre les faces
+* on créer des faces de 1 de hauteur jusqu’à avoir atteint l'autre hauteur 
+
+Les mêmes vertex sont utilisés lorsque 2 faces sont côte à côte, il n'y a pas de doublons ( J'avais oublié les diagonales, il y a donc doublons lorsqu'elles sont en diagonales pour l'instant) 
+
+Les faces sont rectangulaires et sont indexés comme ceci : 
+
+
+
+![faces](https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/architecture/facesindex.png)
+
+
 ### Architecture
+
+Voici ci-dessous le diagramme UML du voxelizer
 
 ![UML](https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/architecture/UMLRaycastSimplifie(1)-Page-1(1).png)
 
-![
 
-Module pas encore fonctionnel
+# Avancement 
+
+Fait : 
+* Lancés de rayons
+* Création de la heightmap
+* Maillage de la heightmap
+* Maillage par différence de hauteur et découpé par pas
+* Sortie en OBJ
+
+A faire : 
+* Vérifier que le fonctionne (normales dans le bon sens)
+* UVmap
+* Importation des données cityGML ( partie Julian )
+* Autre mode de maillage ?
+* Gérer les doublons en diagonales
+
