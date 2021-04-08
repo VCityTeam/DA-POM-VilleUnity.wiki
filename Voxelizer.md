@@ -75,7 +75,7 @@ Fait :
 
 A faire : 
 * Choix du pas horizontale (pour les 2 modes)
-* Vérifier que le fonctionne (normales dans le bon sens)
+* Vérifier que le maillage fonctionne (normales dans le bon sens)
 * UVmap
 * Importation des données cityGML ( partie Julian )
 * Gérer les doublons en diagonales
