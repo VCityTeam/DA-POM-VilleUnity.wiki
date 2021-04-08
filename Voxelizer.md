@@ -24,6 +24,7 @@ Il envoie un rayon pour chaque case et détermine le point le plus haut, puis re
 | Hauteur maximale de la map voxelisé | oui | int | 255 | maxHeight |
 | Hauteur minimale de la map voxelisé | oui | int | 0 | minHeight |
 | Scale d'une case | oui | int | 1 | scale |
+| Mode de maillage | oui | int | 0 | gridmode |
 
 
 # Fonctionnement
@@ -34,11 +35,18 @@ On execute des lancés de rayon de manière quadrillé sur les triangles. A part
 
 ![principe](https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/architecture/Voxelizer.png)
 
-## Agencement des faces
+## Agencement des faces (gridMode)
 
-Un mode est présent pour le moment : 
+Deux modes sont présents: 
+
+**mode 0** (voir schéma ci dessous) :
 * On calcule la différence de hauteur entre les faces
-* on créer des faces de 1 de hauteur jusqu’à avoir atteint l'autre hauteur 
+* On créer des faces d'un pas horizontal de 1, jusqu’à avoir atteint l'autre hauteur
+(Choix du pas horizontale pas encore implémenté)
+
+**mode 1** (Comme sur le schéma mais sans être découpé entre les deux faces de heightmap) :
+* On calcule la différence de hauteur entre les faces
+* On lie une case a une deuxième si elles ont une hauteur différente
 
 Les mêmes vertex sont utilisés lorsque 2 faces sont côte à côte, il n'y a pas de doublons ( J'avais oublié les diagonales, il y a donc doublons lorsqu'elles sont en diagonales pour l'instant) 
 
@@ -66,6 +74,7 @@ Fait :
 * Sortie en OBJ
 
 A faire : 
+* Choix du pas horizontale (pour les 2 modes)
 * Vérifier que le fonctionne (normales dans le bon sens)
 * UVmap
 * Importation des données cityGML ( partie Julian )
