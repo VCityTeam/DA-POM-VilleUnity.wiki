@@ -78,6 +78,6 @@ A faire :
 * Vérifier que le fonctionne (normales dans le bon sens)
 * UVmap
 * Importation des données cityGML ( partie Julian )
-* Autre mode de maillage ?
 * Gérer les doublons en diagonales
+* Optimisation des données ?
 
