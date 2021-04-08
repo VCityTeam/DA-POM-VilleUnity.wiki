@@ -70,7 +70,7 @@ Fait :
 * Lancés de rayons
 * Création de la heightmap
 * Maillage de la heightmap
-* Maillage par différence de hauteur et découpé par pas
+* Maillage par différence de hauteur et découpé par pas (avec un pas non défini par l'utilisateur)
 * Sortie en OBJ
 
 A faire : 
