@@ -14,4 +14,4 @@ De plus, on a vu que lors de la conversion dans ce format on perd la sémantique
 - mtl de test créé "à la main"
 
 2ème étape : (photo1 || photo1.1)
-- Ajout de usemtl [_nom_] => les textures s'appliquent sur l'obj mais pas au bon endroit apparement
+- Ajout de usemtl [_nom_] => les textures s'appliquent sur l'obj mais pas au bon endroit apparement (mY,mZ,mX => mX,mY,mZ)
