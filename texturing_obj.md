@@ -17,17 +17,14 @@ Pour ce faire:
 | Modifier le fichier `.obj`  | ✅     | Cordonnées de textures Ajoutés + Lien vers le `mtl`| Spécifier les groupes de textures automatiquement |
 | Tester dans unity           | 🔲     || |
 
+# Screenshots
 
-
-***
-# Résultats
-
-1ère étape : (photo0)
+1ère image:
 - Coordonnées de textures ajoutées au fichier `obj`
 - mtl de test créé "à la main"
 
-2ème étape : (photo1 || photo1.1)
-- Ajout de usemtl [_nom_] => les textures s'appliquent sur l'obj mais pas au bon endroit apparement (mY,mZ,mX => mX,mY,mZ)
+2ème et 3ème image:
+- Ajout de usemtl [_nom_] => les textures s'appliquent sur l'obj mais pas encore fonctionnel
 
 <p align="center">
 <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%200.PNG" alt="img" width="33%" height="300px">
