@@ -15,3 +15,9 @@ De plus, on a vu que lors de la conversion dans ce format on perd la sémantique
 
 2ème étape : (photo1 || photo1.1)
 - Ajout de usemtl [_nom_] => les textures s'appliquent sur l'obj mais pas au bon endroit apparement (mY,mZ,mX => mX,mY,mZ)
+
+<p align="center">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%200.PNG" alt="img" width="33%" height="300px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%201.1.PNG" alt="img" width="33%" height="300px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%201.PNG" alt="img" width="33%" height="300px">
+</p>
