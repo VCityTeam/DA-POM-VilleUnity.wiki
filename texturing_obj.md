@@ -29,9 +29,11 @@ Pour ce faire:
 <p align="center">
 <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%200.PNG" alt="img" width="33%" height="300px">
 <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%201.1.PNG" alt="img" width="33%" height="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%201.PNG" alt="img" width="33%" height="300px">
 </p>
-
+<p align="center">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%201.PNG" alt="img" width="33%" height="300px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%202.PNG" alt="img" width="33%" height="300px">
+</p>
 
 ***
 ***
