@@ -15,7 +15,8 @@ Pour ce faire:
 | :---                        |:---:   |:---:         | :---           |
 | Créer un fichier `.mtl`     | 🚧     | Fichier fait à la main | Créer un fichier automatiquement |
 | Modifier le fichier `.obj`  | ✅     | Cordonnées de textures Ajoutés + Lien vers le `mtl`| Spécifier les groupes de textures automatiquement |
-| Tester dans unity           | 🔲     || |
+| Tester dans unity           | ✅     || |
+| Tester avec différents type de fichier `.gml`| 🔲     || |
 
 # Screenshots
 
@@ -32,7 +33,7 @@ Pour ce faire:
 </p>
 <p align="center">
 <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%201.PNG" alt="img" width="33%" height="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%202.PNG" alt="img" width="33%" height="300px">
+<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%202.png" alt="img" width="33%" height="300px">
 </p>
 
 ***
