@@ -5,3 +5,8 @@ Le but de ce module est de créer une liste de triangle a partir d'un fichier .g
 # Utilisation 
  
 ## Exécution 
+
+``` 
+cd /path/to/executable
+./<executable> [GMLFile] --triangulate
+```
