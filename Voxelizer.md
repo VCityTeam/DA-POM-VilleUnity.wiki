@@ -72,12 +72,14 @@ Fait :
 * Maillage de la heightmap
 * Maillage par différence de hauteur et découpé par pas (avec un pas non défini par l'utilisateur)
 * Sortie en OBJ
+* Choix du pas horizontale (pour les 2 modes)
+* UVmap
 
 A faire : 
-* Choix du pas horizontale (pour les 2 modes)
+
 * Vérifier que le maillage fonctionne (normales dans le bon sens)
-* UVmap
 * Importation des données cityGML ( partie Julian )
 * Gérer les doublons en diagonales
 * Optimisation des données ?
+* Sortie pour minecraft
 
