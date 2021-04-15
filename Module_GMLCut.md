@@ -32,8 +32,9 @@ Données en entrée :
 
 #### Découpage du `CityModel`
 * Dépendance de la bibliothèque [GDAL](https://gdal.org/index.html)
-* Problème lors de la compilation avec Visual Studio 2017/2019 : `xsd.exe s'est arrété avec le code 1.`
-* Solution (pas super propre...) : suppression des fichiers posant problèmes (cf. [commit](https://github.com/VCityTeam/DA-POM/commit/d86a1abb1c03fd78d8fc400d6f8d79eb7a79e6f3) )
+* 💥 Problème lors de la compilation avec Visual Studio 2017/2019 : `xsd.exe s'est arrété avec le code 1.`
+* ✔️ Solution (pas super propre...) : suppression des fichiers posant problèmes (cf. [commit](https://github.com/VCityTeam/DA-POM/commit/d86a1abb1c03fd78d8fc400d6f8d79eb7a79e6f3) )
+* 💥 Problème lors de l'exécution : `Critical error detected c0000374` (corruption de la mémoire ?) intervient lorsqu'un pointeur sur une classe de GDAL est nettoyé
 * Le fichier CityGML en entrée doit avoir des `WallSurface`, `RoofSurface` et/ou `GroundSurface`
 
 ## Fonctionnalités du module
