@@ -56,6 +56,11 @@ Les faces sont rectangulaires et sont indexés comme ceci :
 
 ![faces](https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/architecture/facesindex.png)
 
+## UV
+
+Le maillage est colorié en 2 couleurs : 
+- Le sol
+- Les batiments
 
 ### Architecture
 
