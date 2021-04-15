@@ -1,20 +1,21 @@
 # GMLCut
 
 ## Objectif 
-Le but de ce module est de découper un fichier CityGML (.gml) et de produire un fichier CityGML contenant les données dans la zone définie en paramètre. 
+Le but de ce module est de découper des données CityGML en tuile, soit en découpant directement le fichier CityGML et produit un autre fichier CityGML, soit en passant par la structure de données `CityModel` et produit un `CityModel` représentant les données de la tuile. 
 
 ## Fonctionnement
 
 ### Exécution
 ```sh
 cd /path/to/executable
-./<executable> [MYFILE.gml] --cut xmin ymin xmax ymax
+./<executable> [MYFILE.gml] --cut xmin ymin xmax ymax [OPTION]
 ```
 - [MYFILE.gml] : fichier CityGML
+- [OPTION] : "ASSIGN" pour choisir le découpage via le `CityModel` et assigner les bâtiments en fonction de leur centre de gravité
 
 ### Déroulement
 
-Ce module a été repris du logiciel [3DUse](https://github.com/VCityTeam/3DUSE).
+Le code de ce module a été repris (et légèrement adapté) du logiciel [3DUse](https://github.com/VCityTeam/3DUSE).
 
 Données en entrée : 
 * fichier CityGML
@@ -25,8 +26,15 @@ Données en entrée :
 
 ### ⚠️Important ⚠️
 
+#### Découpage du fichier CityGML
 * Le fichier CityGML en entrée doit avoir des `<gml:posList></gml:posList>` pour représenter les données des sommets (et non des `<gml:pos></gml:pos>`)
 * Il ne doit y avoir AUCUN vecteur représentant la position d'un sommet à 0, donc aucun groupe de 3 coordonnées dans les `<gml:posList>` doit être à 0
+
+#### Découpage du `CityModel`
+* Dépendance de la bibliothèque [GDAL](https://gdal.org/index.html)
+* Problème lors de la compilation avec Visual Studio 2017/2019 : `xsd.exe s'est arrété avec le code 1.`
+* Solution (pas super propre...) : suppression des fichiers posant problèmes (cf. [commit](https://github.com/VCityTeam/DA-POM/commit/d86a1abb1c03fd78d8fc400d6f8d79eb7a79e6f3) )
+* Le fichier CityGML en entrée doit avoir des `WallSurface`, `RoofSurface` et/ou `GroundSurface`
 
 ## Fonctionnalités du module
 
@@ -38,6 +46,7 @@ Données en entrée :
 
 ## Screenshots _(après la conversion en .obj)_
 
+### Découpage du fichier CityGML
 Fichier CityGML utilisé : https://github.com/VCityTeam/DA-POM/blob/gmlsplit/data/citygml/sandbox_houses_002.gml
 
 * 1ère image: CityGML non découpé
@@ -47,3 +56,7 @@ Fichier CityGML utilisé : https://github.com/VCityTeam/DA-POM/blob/gmlsplit/dat
 <img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002.PNG" width="300px">
 <img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_0x0-250x250.PNG" width="250px">
 <img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_100x100-200x200.PNG" width="250px">
+
+### Découpage du `CityModel` avec assignation des bâtiments en fonction de leur centre de gravité
+
+🚧 TODO
