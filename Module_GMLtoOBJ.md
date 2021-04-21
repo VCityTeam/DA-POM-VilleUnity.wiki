@@ -38,6 +38,22 @@ Le processus se déroule de la façon suivante :
 | Gérer les fichiers avec des Bridge                                    | ✅     | Testé avec VAULX_EN_VELIN_PONT_2018.gml |
 | Gérer les fichiers avec plusieurs batiments (Building / BuildingPart) | ✅     | Testé avec une version modifié de LYON_1ER_BATI_2015.gml |
 
+## Textures
+### Objectif
+L'étape de génération de l'`obj` étant terminé, nous devons maintenant nous occuper des textures.
+### Déroulement
+ - Ajout des coordonnées de textures dans le fichier `obj`
+ - Ajout des normales dans le fichier `obj`
+ - liaison des faces avec les coordonées de textures et les normales dans le fichier `obj`
+ - création du fichier `mtl` automatiquement (dans le meme dossier que le fichier `obj`)
+ - Liaison du fichier `obj` avec le fichier `mtl`
+
+## Unity
+### Objectif
+Le but principal de ce module, était de générer les fichier nécessaire afin de pouvoir importer le model 3D dans [Unity](https://unity.com/fr).
+### Déroulement
+Une fois l'`obj` et le `mtl` générés grace à ce module, il suffit d'importer dans unity, d'abord le fichier des textures et le `mtl` et ensuite l'`obj`.
+
 ## Screenshots
 
 <h2 align="center"> Écully - Église </h2>
