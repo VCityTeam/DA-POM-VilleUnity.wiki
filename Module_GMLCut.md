@@ -52,6 +52,14 @@ OGRGeometryFactory::destroyGeometry(PolyTile); // OK !
 
 ![prevent_error_gdal_ogr](https://github.com/VCityTeam/DA-POM/tree/main/documentation/wiki/GMLCut/prevent_error_gdal_ogr.PNG)
 
+* Doc GDAL (createGeometry) : https://gdal.org/doxygen/classOGRGeometryFactory.html#ae4887e270d5099357f9a19b1eda6027a
+
+// IMG
+
+* Doc GDAL (destroyGeometry) : https://gdal.org/doxygen/classOGRGeometryFactory.html#aae001086e26985d95c36ccd255a8c6d5
+
+// IMG
+
 ## Fonctionnalités du module
 
 | Tâches                                                                | Status | Commentaires |
