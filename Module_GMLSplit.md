@@ -18,4 +18,4 @@ cd /path/to/executable
 
 ### Déroulement
 
-Ce module va découper un fichier CityGML (après construction de la structure de données CityModel) en plusieurs tuiles de taille définit en paramètres d'entrée. Il utilise le module [GMLCut](GMLCut) en interne.
+Ce module va découper un fichier CityGML (après construction de la structure de données CityModel) en plusieurs tuiles de taille définit en paramètres d'entrée. Il utilise le module [GMLCut](Module_GMLCut) en interne.
