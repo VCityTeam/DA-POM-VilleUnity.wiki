@@ -53,7 +53,13 @@ L'étape de génération de l'`obj` étant terminé, nous devons maintenant nous
 Le but principal de ce module, était de générer les fichier nécessaire afin de pouvoir importer le model 3D dans [Unity](https://unity.com/fr).
 ### Déroulement
 Une fois l'`obj` et le `mtl` générés grace à ce module, il suffit d'importer dans unity, d'abord le fichier des textures et le `mtl` et ensuite l'`obj`.
-
+### Example
+Executer : 
+```sh
+.\POM-Project.exe .\ECULLY_TIN_2015.gml --obj output/EcullyTIN.obj
+```
+Importer ensuite, le dossier des textures possédant les `JPEG`, ainsi que `EcullyTIN.mtl` dans Unity. <br>
+Ensuite, importer `EcullyTIN.obj` dans unity.
 ## Screenshots
 
 <h2 align="center"> Écully - Église </h2>
