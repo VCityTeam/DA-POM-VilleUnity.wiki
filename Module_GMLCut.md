@@ -50,7 +50,7 @@ OGRGeometryFactory::destroyGeometry(PolyTile); // OK !
 ```
 * Source : https://trac.osgeo.org/gdal/ticket/5045 
 
-![prevent_error_gdal_ogr](https://github.com/VCityTeam/DA-POM/tree/main/documentation/wiki/GMLCut/prevent_error_gdal_ogr.PNG)
+![prevent_error_gdal_ogr](https://github.com/VCityTeam/DA-POM/tree/main/documentation/screenshots/gmlcut/prevent_error_gdal_ogr.PNG)
 
 * Doc GDAL (createGeometry) : https://gdal.org/doxygen/classOGRGeometryFactory.html#ae4887e270d5099357f9a19b1eda6027a
 
