@@ -11,7 +11,8 @@ cd /path/to/executable
 ./<executable> [MYFILE.gml] --cut xmin ymin xmax ymax [OPTION]
 ```
 - [MYFILE.gml] : fichier CityGML
-- [OPTION] : "ASSIGN" pour choisir le découpage via le `CityModel` et assigner les bâtiments en fonction de leur centre de gravité
+- [OPTION] : "CUT" pour choisir le découpage du fichier CityGML
+  * Par défaut : découpage du CityModel avec assignation des bâtiments en fonction des centre de gravité et transformation en fichier OBJ
 
 ### Déroulement
 
@@ -23,24 +24,40 @@ Données en entrée :
 * ymin : minimum sur l'axe Y de la zone à découper
 * xmax : maximum sur l'axe X de la zone à découper
 * ymax : maximum sur l'axe Y de la zone à découper
+* "CUT" : active le mode découpe du fichier CityGML
 
 ### ⚠️Important ⚠️
 
-#### Découpage du fichier CityGML
+#### Découpage du fichier CityGML (mode "CUT")
 * Le fichier CityGML en entrée doit avoir des `<gml:posList></gml:posList>` pour représenter les données des sommets (et non des `<gml:pos></gml:pos>`)
 * Il ne doit y avoir AUCUN vecteur représentant la position d'un sommet à 0, donc aucun groupe de 3 coordonnées dans les `<gml:posList>` doit être à 0
 
-#### Découpage du `CityModel`
+#### Découpage du `CityModel` (mode par défaut)
 * Dépendance de la bibliothèque [GDAL](https://gdal.org/index.html)
 * 💥 Problème lors de la compilation avec Visual Studio 2017/2019 : `xsd.exe s'est arrété avec le code 1.`
 * ✔️ Solution (pas super propre...) : suppression des fichiers posant problèmes (cf. [commit](https://github.com/VCityTeam/DA-POM/commit/d86a1abb1c03fd78d8fc400d6f8d79eb7a79e6f3) )
 * 💥 Problème lors de l'exécution : `Critical error detected c0000374` (corruption de la mémoire ?) intervient lorsqu'un pointeur sur une classe de GDAL est nettoyé
-* Le fichier CityGML en entrée doit avoir des `WallSurface`, `RoofSurface` et/ou `GroundSurface`
+* ✔️ Solution : remplacer le code de création et destruction des classes GDAL/OGR
+```c++
+/* ..:: Instanciation d'une classe OGR ::.. */
+//OGRPolygon* PolyTile = new OGRPolygon;
+OGRPolygon* PolyTile = (OGRPolygon*)OGRGeometryFactory::createGeometry(wkbPolygon); // OK !
+
+/* ..:: Destruction d'une classe OGR ::.. */
+//delete PolyTile;
+OGRGeometryFactory::destroyGeometry(PolyTile); // OK !
+
+```
+* Source : https://trac.osgeo.org/gdal/ticket/5045 
+
+![prevent_error_gdal_ogr](https://github.com/VCityTeam/DA-POM/tree/main/documentation/wiki/GMLCut/prevent_error_gdal_ogr.PNG)
 
 ## Fonctionnalités du module
 
 | Tâches                                                                | Status | Commentaires |
 | :---                                                                  |:---:   | :---         |
+| Ajout par rapport à la version de 3DUse : supporte `ReliefFeature`, `WaterBody`, `Building`, `BuildingPart`, `RoofSurface`, `WallSurface`, `GroundSurface`, `Bridge` | ✅ | Les `Building` doivent être composé de `RoofSurface`, `WallSurface` et/ou `GroundSurface`. Le `BuildingPart` fonctionne uniquement si un `Building` en possède un seul. |
+| Généralisation de la fonction `assign`                                | ❌ | Impossible de généraliser cette fonction, du moins en l'état actuel, obligé de tester chaque cas, difficile à maintenir à l'avenir ... |
 | Spécifier un dossier où mettre le fichier produit                     | 🔲 | // TODO |
 | Copier les fichiers de texture                                        | 🚧 | Remplacer la dépendance à QT pour la gestion des répertoires/fichiers |
 
@@ -51,8 +68,8 @@ Données en entrée :
 Fichier CityGML utilisé : https://github.com/VCityTeam/DA-POM/blob/gmlsplit/data/citygml/sandbox_houses_002.gml
 
 * 1ère image: CityGML non découpé
-* 2ème image: `./citygmltool.exe /path/to/sandbox_houses_002.gml --cut 0 0 250 250`
-* 3ème image: `./citygmltool.exe /path/to/sandbox_houses_002.gml --cut 100 100 200 200`
+* 2ème image: `./citygmltool.exe /path/to/sandbox_houses_002.gml --cut 0 0 250 250 CUT`
+* 3ème image: `./citygmltool.exe /path/to/sandbox_houses_002.gml --cut 100 100 200 200 CUT`
 
 <img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002.PNG" width="300px">
 <img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_0x0-250x250.PNG" width="250px">
