@@ -4,12 +4,12 @@ Résultats obtenus au **22/04/2021** de certains fichiers CityGML convertis en f
 
 Les données ont été récupérées ici : https://data.grandlyon.com/jeux-de-donnees/maquettes-3d-texturees-2018-communes-metropole-lyon/donnees
 
-* [Lyon 1er](#lyon-1er)
-* [Lyon 2ème](#lyon-2eme)
-* [Lyon 3ème](#lyon-3eme)
-* [Lyon 5ème](#lyon-5eme)
-* [Villeurbanne](#villeurbanne)
-* [Mont d'Or](#mont-dor)
+* [Lyon 1er](#lyon-1er-)
+* [Lyon 2ème](#lyon-2eme-)
+* [Lyon 3ème](#lyon-3eme-)
+* [Lyon 5ème](#lyon-5eme-)
+* [Villeurbanne](#villeurbanne-)
+* [Mont d'Or](#mont-dor-)
 
 ## Lyon 1er [⏫](#) 
 
