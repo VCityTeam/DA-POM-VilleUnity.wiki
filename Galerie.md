@@ -1,0 +1,60 @@
+# Galerie
+
+Résultats obtenus au **22/04/2021** de certains fichiers CityGML convertis en fichier OBJ, puis après import dans **Unity**.
+
+Les données ont été récupérées ici : https://data.grandlyon.com/jeux-de-donnees/maquettes-3d-texturees-2018-communes-metropole-lyon/donnees
+
+## Lyon 1er
+
+### _Opéra_
+![lyon_1er_opera](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_1er_opera.PNG)
+
+### _Hotel de Ville_ + _Place des terreaux_ + _Musée des Beaux-Arts_
+![lyon_1er_hdv_terreaux_musee_beaux_arts](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_1er_hdv_terreaux_musee_beaux_arts.PNG)
+
+
+## Lyon 2ème
+
+### _Place Bellecour_
+![lyon_2eme_place_bellecour](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_2eme_place_bellecour.PNG)
+
+### _Gare de Perrache_
+![lyon_2eme_gare_perrache](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_2eme_gare_perrache.PNG)
+
+
+## Lyon 3ème
+
+![lyon_3eme](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG)
+
+### _Hôpital d'Instruction des Armées Desgenettes_
+![lyon_3eme_desgenettes](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_3eme_desgenettes.PNG)
+
+
+## Lyon 5ème
+
+### _Basilique Notre Dame de Fourvière_
+![lyon_5eme_fourviere_01](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_01.PNG)
+![lyon_5eme_fourviere_02](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG)
+
+### _Vieux Lyon_
+![lyon_5eme_vieux_lyon](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_vieux_lyon.PNG)
+
+
+## Villeurbanne
+
+![villeurbanne](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/villeurbanne.PNG)
+
+### _Université Claude Bernard Lyon 1 - La Doua_
+![ucbl_campus](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/ucbl_campus.PNG)
+
+### _Université Claude Bernard Lyon 1 - La Doua (Bâtiment Nautibus)_
+![ucbl_nautibus](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/ucbl_nautibus.PNG)
+
+### _Université Claude Bernard Lyon 1 - La Doua (Bâtiment Quai 43)_
+![ucbl_quai_43](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/ucbl_quai_43.PNG)
+
+
+## Mont d'Or
+
+![mont_d_or](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/mont_d_or.PNG)
+![mont_d_or_01](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/mont_d_or_01.PNG)
