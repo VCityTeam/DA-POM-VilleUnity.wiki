@@ -4,7 +4,14 @@ Résultats obtenus au **22/04/2021** de certains fichiers CityGML convertis en f
 
 Les données ont été récupérées ici : https://data.grandlyon.com/jeux-de-donnees/maquettes-3d-texturees-2018-communes-metropole-lyon/donnees
 
-## Lyon 1er
+* [Lyon 1er](#lyon-1er)
+* [Lyon 2ème](#lyon-2eme)
+* [Lyon 3ème](#lyon-3eme)
+* [Lyon 5ème](#lyon-5eme)
+* [Villeurbanne](#villeurbanne)
+* [Mont d'Or](#mont-dor)
+
+## Lyon 1er [⏫](#) 
 
 ### _Opéra_
 ![lyon_1er_opera](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_1er_opera.PNG)
@@ -13,7 +20,7 @@ Les données ont été récupérées ici : https://data.grandlyon.com/jeux-de-do
 ![lyon_1er_hdv_terreaux_musee_beaux_arts](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_1er_hdv_terreaux_musee_beaux_arts.PNG)
 
 
-## Lyon 2ème
+## Lyon 2ème [⏫](#) 
 
 ### _Place Bellecour_
 ![lyon_2eme_place_bellecour](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_2eme_place_bellecour.PNG)
@@ -22,7 +29,7 @@ Les données ont été récupérées ici : https://data.grandlyon.com/jeux-de-do
 ![lyon_2eme_gare_perrache](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_2eme_gare_perrache.PNG)
 
 
-## Lyon 3ème
+## Lyon 3ème [⏫](#) 
 
 ![lyon_3eme](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG)
 
@@ -30,7 +37,7 @@ Les données ont été récupérées ici : https://data.grandlyon.com/jeux-de-do
 ![lyon_3eme_desgenettes](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_3eme_desgenettes.PNG)
 
 
-## Lyon 5ème
+## Lyon 5ème [⏫](#) 
 
 ### _Basilique Notre Dame de Fourvière_
 ![lyon_5eme_fourviere_01](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_01.PNG)
@@ -40,7 +47,7 @@ Les données ont été récupérées ici : https://data.grandlyon.com/jeux-de-do
 ![lyon_5eme_vieux_lyon](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_vieux_lyon.PNG)
 
 
-## Villeurbanne
+## Villeurbanne [⏫](#) 
 
 ![villeurbanne](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/villeurbanne.PNG)
 
@@ -54,7 +61,7 @@ Les données ont été récupérées ici : https://data.grandlyon.com/jeux-de-do
 ![ucbl_quai_43](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/ucbl_quai_43.PNG)
 
 
-## Mont d'Or
+## Mont d'Or [⏫](#) 
 
 ![mont_d_or](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/mont_d_or.PNG)
 ![mont_d_or_01](https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/mont_d_or_01.PNG)
