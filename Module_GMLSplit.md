@@ -19,3 +19,25 @@ cd /path/to/executable
 ### Déroulement
 
 Ce module va découper un fichier CityGML (après construction de la structure de données CityModel) en plusieurs tuiles de taille définit en paramètres d'entrée. Il utilise le module [GMLCut](Module_GMLCut) en interne.
+
+## Screenshots
+
+Testé sur Bron, on peut voir les _chunks_ sélectionné en bleu.
+
+```sh
+# Taille de tuile : 500x500
+citygmltool.exe /path/to/BRON_BATI_2018.gml --split 500 500
+```
+
+<p align="center">
+  <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/gmlsplit/split_bron_bati_2018.PNG">
+</p>
+
+```sh
+# Taille de tuile : 500x500
+citygmltool.exe /path/to/BRON_TIN_2018.gml --split 500 500
+```
+
+<p align="center">
+  <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/gmlsplit/split_bron_tin_2018.PNG">
+</p>
