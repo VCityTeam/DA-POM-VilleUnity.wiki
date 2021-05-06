@@ -82,12 +82,14 @@ Fait :
 * Sortie en OBJ
 * Choix du pas horizontale (pour les 2 modes)
 * UVmap
+* Vérifier que le maillage fonctionne (normales dans le bon sens)
+* Importation des données cityGML
+* Gérer les doublons en diagonales (cas rare non couvert)
 
 A faire : 
 
-* Vérifier que le maillage fonctionne (normales dans le bon sens)
-* Importation des données cityGML ( partie Julian )
-* Gérer les doublons en diagonales
-* Optimisation des données ?
+* Re-vérifier les UVmap
+* Optimisations
+* Mieux documenter
 * Sortie pour minecraft
 
