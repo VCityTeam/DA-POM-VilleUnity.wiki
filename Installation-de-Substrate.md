@@ -1,4 +1,4 @@
-- Téléchargez l'entièrté de Substrate à ce [lien](https://github.com/minecraft-dotnet/Substrate)
+- Téléchargez l'entièreté de Substrate à ce [lien](https://github.com/minecraft-dotnet/Substrate)
 
 - Dézipper l'archive et ouvrir le fichier solution avec Visual Studio (Substrate-master/SubstrateCS/Substrate.sln)
 
