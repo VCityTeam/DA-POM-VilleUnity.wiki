@@ -26,18 +26,18 @@ using Substrate.Nbt;<br>
 using Substrate.Core;<br>
 using System.IO;<br>
 
-namespace ProjetMinecraft<br>
-{<br>
-    class Program<br>
-    {<br>
-        static void Main(string[] args)<br>
-        {<br>
-            if (args.Length < 2)<br>
-            {<br>
-                Console.WriteLine("Usage: flatmap <type> <target_dir>");<br>
-                Console.WriteLine("Available Types: alpha, beta, anvil");<br>
-                return;<br>
-            }<br>
+namespace ProjetMinecraft
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            if (args.Length < 2)
+            {
+                Console.WriteLine("Usage: flatmap <type> <target_dir>");
+                Console.WriteLine("Available Types: alpha, beta, anvil");
+                return;
+            }
 
             string dest = args[1];
             int xmin = -20;
