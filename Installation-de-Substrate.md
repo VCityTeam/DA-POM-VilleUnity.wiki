@@ -20,11 +20,11 @@
 
 - Une fois le fichier choisi, il devrait apparaître dans la fenêtre du gestionnaire de références. Appuyez sur "OK"
 
-using System;<br>
-using Substrate;<br>
-using Substrate.Nbt;<br>
-using Substrate.Core;<br>
-using System.IO;<br>
+using System;
+using Substrate;
+using Substrate.Nbt;
+using Substrate.Core;
+using System.IO;
 
 namespace ProjetMinecraft
 {
@@ -172,7 +172,6 @@ namespace ProjetMinecraft
         }
     }
 }
-
 
 - Copiez/Collez le programme ci-dessus à la place du main de l'application créée
 
