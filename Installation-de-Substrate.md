@@ -20,25 +20,24 @@
 
 - Une fois le fichier choisi, il devrait apparaître dans la fenêtre du gestionnaire de références. Appuyez sur "OK"
 
+using System;<br>
+using Substrate;<br>
+using Substrate.Nbt;<br>
+using Substrate.Core;<br>
+using System.IO;<br>
 
-using System;
-using Substrate;
-using Substrate.Nbt;
-using Substrate.Core;
-using System.IO;
-
-namespace ProjetMinecraft
-{
-    class Program
-    {
-        static void Main(string[] args)
-        {
-            if (args.Length < 2)
-            {
-                Console.WriteLine("Usage: flatmap <type> <target_dir>");
-                Console.WriteLine("Available Types: alpha, beta, anvil");
-                return;
-            }
+namespace ProjetMinecraft<br>
+{<br>
+    class Program<br>
+    {<br>
+        static void Main(string[] args)<br>
+        {<br>
+            if (args.Length < 2)<br>
+            {<br>
+                Console.WriteLine("Usage: flatmap <type> <target_dir>");<br>
+                Console.WriteLine("Available Types: alpha, beta, anvil");<br>
+                return;<br>
+            }<br>
 
             string dest = args[1];
             int xmin = -20;
@@ -175,3 +174,12 @@ namespace ProjetMinecraft
 }
 
 
+- Copiez/Collez le programme ci-dessus à la place du main de l'application créée
+
+- Dans l'onglet "Projet", sélectionnez "Propriété de [nom du projet]"
+
+- Dans l'onglet Déboguer, modifiez les arguments d'application pour mettre : "anvil [chemin du dossier où créer les fichiers]"
+
+- Appuyez sur F5 afin de compiler le projet. Le programme ci-dessus devrait afficher une suite de ligne indiquant les chunks créés
+
+- Récupérez les fichiers créés et copiez/collez les dans un dossier de save minecraft créé préalablement. Si vous ouvrez la save dans minecraft, vous devriez atterir dans un monde plat (ne pas tenir compte du message d'avertissement sur la différence de version, Substrate créé visiblement des mondes dans la version 1.12 de minecraft, mais on peut tout à fait ouvrir la save dans des versions supérieures)
