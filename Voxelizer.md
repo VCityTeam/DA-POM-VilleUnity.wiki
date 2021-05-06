@@ -95,6 +95,7 @@ A faire :
 
 * Re-vérifier les UVmap
 * Optimisations
+* Changement raycast
 * Mieux documenter
 * Sortie pour minecraft
 
