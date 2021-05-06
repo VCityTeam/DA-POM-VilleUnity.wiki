@@ -3,7 +3,12 @@
 
 Le but de ce module est de transformer les données 3D en un modèle [voxelisé](https://fr.wikipedia.org/wiki/Voxel).
 
-/ Screenshot du résultat prochainement /
+* Mairie de Vaulx-En-Velin :
+<img src="https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/screenshots/voxelizer/MAIRIE_VAULX_EN_VELIN.PNG" alt="Gif">
+
+* Eglise d'Ecully :
+<img src="https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/screenshots/voxelizer/Eglise EGLISE_ECULLY.PNG" alt="Gif">
+
 
 # Utilisation
 ### Exécution
@@ -93,10 +98,5 @@ A faire :
 * Mieux documenter
 * Sortie pour minecraft
 
-# Screenshot
-* Eglise d'Ecully :
-<img src="https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/screenshots/voxelizer/Eglise EGLISE_ECULLY.PNG" alt="Gif">
 
-* Mairie de Vaulx-En-Velin :
-<img src="https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/screenshots/voxelizer/MAIRIE_VAULX_EN_VELIN.PNG" alt="Gif">
 
