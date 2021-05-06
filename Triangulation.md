@@ -13,3 +13,9 @@ cd /path/to/executable
 ## Déroulement 
 
 ## Screenshots
+
+* Eglise d'Ecully :
+<img src="https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/screenshots/triangulate/Eglise EGLISE_ECULLY.PNG" alt="Gif">
+
+* Mairie de Vaulx-En-Velin :
+<img src="https://github.com/VCityTeam/DA-POM/blob/Voxelizer/documentation/screenshots/triangulate/MAIRIE_VAULX_EN_VELIN.PNG" alt="Gif">
