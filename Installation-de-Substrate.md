@@ -20,7 +20,7 @@
 
 - Une fois le fichier choisi, il devrait apparaître dans la fenêtre du gestionnaire de références. Appuyez sur "OK"
 
-```
+```c++
 using System;
 using Substrate;
 using Substrate.Nbt;
