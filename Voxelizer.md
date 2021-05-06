@@ -11,6 +11,9 @@ Le but de ce module est de transformer les données 3D en un modèle [voxelisé]
 cd DA-POM/x64/Debug
 ./POM-Project.exe [MYFILE.gml] --voxelizer[OPTIONS] 
 ```
+
+Exemple : 
+``` ./data/citygml/99_MAIRIE_VAULX_EN_VELIN.gml --voxelizer 100 100 300 0 12 300 1 0 0 1849293 5177152 ```
 ### Déroulement
 Il envoie un rayon pour chaque case et détermine le point le plus haut, puis retravaille le maillage afin d'avoir un modèle voxelisé
 
@@ -19,12 +22,12 @@ Il envoie un rayon pour chaque case et détermine le point le plus haut, puis re
 
 | Paramètre | optionnel | type | par défaut | Commande |
 | --- | --- | --- | --- | --- |
-| Longueur de la map voxelisé | oui | int | 100 | mapSizeX |
-| Largeur de la map voxelisé | oui | int | 100 | mapSizeY |
-| Hauteur maximale de la map voxelisé | oui | int | 255 | maxHeight |
-| Hauteur minimale de la map voxelisé | oui | int | 0 | minHeight |
-| Scale d'une case | oui | int | 1 | scale |
-| Mode de maillage | oui | int | 0 | gridmode |
+| Nombre de lancés de rayons de X | oui | int | 100 | mapSizeX |
+| Nombre de lancés de rayons de Y | oui | int | 100 | mapSizeY |
+| Nombre de découpage en hauteur | oui | int | 1 | horizontalStep |
+| Mode de remaillage | oui | int | 1 | gridmode|
+| Matériaux différents pour le sol et les bâtiments | oui | bool | 1 | material |
+| Legonizer (print obj) / Minecraft (csv des blocs en 3D) | oui | bool | 0 | mode|
 
 
 # Fonctionnement
