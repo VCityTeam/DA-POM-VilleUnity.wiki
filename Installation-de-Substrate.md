@@ -20,6 +20,7 @@
 
 - Une fois le fichier choisi, il devrait apparaître dans la fenêtre du gestionnaire de références. Appuyez sur "OK"
 
+```
 using System;
 using Substrate;
 using Substrate.Nbt;
@@ -172,6 +173,7 @@ namespace ProjetMinecraft
         }
     }
 }
+```
 
 - Copiez/Collez le programme ci-dessus à la place du main de l'application créée
 
