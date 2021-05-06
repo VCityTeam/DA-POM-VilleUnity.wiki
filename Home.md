@@ -10,6 +10,7 @@ Welcome to the DA_POM wiki!
 * [Module GMLtoOBJ](https://github.com/VCityTeam/DA-POM/wiki/Module_GMLtoOBJ)
 # Ville Minecraft
 * [Format Monde](https://github.com/VCityTeam/DA-POM/wiki/PN_Format_Monde_Minecraft)
+* [Installation de Substrate](https://github.com/VCityTeam/DA-POM/wiki/Installation-de-Substrate)
 # Legonizer
 * [Module Triangulation](https://github.com/VCityTeam/DA-POM/wiki/Triangulation)
 * [Module Voxelizer](https://github.com/VCityTeam/DA-POM/wiki/Voxelizer)
