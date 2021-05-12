@@ -14,7 +14,3 @@ Welcome to the DA_POM wiki!
 # Legonizer
 * [Module Triangulation](https://github.com/VCityTeam/DA-POM/wiki/Triangulation)
 * [Module Voxelizer](https://github.com/VCityTeam/DA-POM/wiki/Voxelizer)
-
-# Reunions
-* [[Weekly Minutes|Weekly_Minutes]]
-* [[Topic Meetings|Topic_Meetings]]
