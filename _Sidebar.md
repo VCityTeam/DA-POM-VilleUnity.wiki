@@ -1,1 +1,0 @@
-* [[Weekly Minutes|Weekly_Minutes]]
