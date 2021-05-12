@@ -1,2 +1,0 @@
-Topic meetings:
- * [2021_02_15: Discussion parser 3DUSE et structure de la base du projet](https://github.com/VCityTeam/DA-POM/wiki/TM_2021_02_15:-Discussion-parser-3DUSE-et-structure-de-la-base-du-projet) 
