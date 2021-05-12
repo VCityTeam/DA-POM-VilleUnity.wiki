@@ -7,4 +7,4 @@ Welcome to the DA_POM wiki!
 # Ville Unity
 * [Module GMLCut](https://github.com/VCityTeam/DA-POM/wiki/Module_GMLCut)
 * [Module GMLSplit](https://github.com/VCityTeam/DA-POM/wiki/Module_GMLSplit)
-* [Module GMLtoOBJ](/Module_GMLtoOBJ)
+* [Module GMLtoOBJ](Module_GMLtoOBJ)
