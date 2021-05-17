@@ -58,7 +58,8 @@
 * conclure sur les résultats obtenus
 * ouverture : ⚠️ AU CHOIX EN FONCTION DE LA LONGUEUR DU RAPPORT
   * remise en question du choix du format OBJ
-    * 
+    * //TODO
+  * découpage en chunks c'est bien, mais pour vraiment améliorer les performances il est nécessaire de pouvoir les charger/décharger dynamiquement
 * retours personnels du projet 
   * satisfaction du travail accompli
   * encadrement et suivi du projet
