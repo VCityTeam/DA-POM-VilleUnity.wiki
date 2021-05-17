@@ -55,4 +55,11 @@
 
 #### 6. Conclusion et ouverture
 
-* 
+* conclure sur les résultats obtenus
+* ouverture : ⚠️ AU CHOIX EN FONCTION DE LA LONGUEUR DU RAPPORT
+  * remise en question du choix du format OBJ
+    * 
+* retours personnels du projet 
+  * satisfaction du travail accompli
+  * encadrement et suivi du projet
+  * 
