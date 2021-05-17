@@ -8,7 +8,11 @@
 
 ### Méthodologie de travail
 
-* Rappeler la méthodologie de travail : methode agile, weekly (lien), outil de communication (Discord), lien avec les autres projets (Legonizer et Ville Minecraft)
+* Rappeler la méthodologie de travail : 
+  * methode agile, weekly (lien)
+  * point d'honneur sur la documentation de notre travail tout au long du projet
+  * outil de communication (Discord)
+  * lien avec les autres projets (Legonizer et Ville Minecraft)
 
 ### Travail réalisé
 
@@ -32,7 +36,23 @@
 * expliquer le choix du format OBJ, annexe : [Format OBJ](OBJ_format)
   * présenter rapidement le format
   * points forts / points faibles
+* choses à dire sur la partie textures ❓ 
 
 #### 4. Découpage en morceaux (_chunks_)
 
-*
+* expliquer pourquoi c'est important
+  * performance
+  * fichier CityGML très gros, peut être utile de découper pour travailler sur une zone précise
+* présenter l'étude du problème, annexe : [Découpage d'un fichier CityGML](Découpage-intelligent-d'un-fichier-CityGML)
+* solution choisie : après discussion lors du weekly (//TODO: trouver le lien du weekly 🥵)
+  * solution dans 3DUse : découpage du `CityModel` avec assignation des centres de gravité
+
+#### 5. Résultats obtenus
+
+* expliquer rapidement le process d'importation dans Unity pour donner du contexte (importer les textures, puis .obj et .mtl)
+* mettre les images 😃 , annexe : [Galerie](Galerie)
+* mettre le lien vers les vidéos Youtube
+
+#### 6. Conclusion et ouverture
+
+* 
