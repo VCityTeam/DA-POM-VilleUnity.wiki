@@ -160,6 +160,7 @@ Dans le cadre de l'UE Projet pour l'Orientation en Master (POM) du second semest
 
 ### Le projet DatAgora
 
+// TODO
 
 ## Méthodologie de travail
 
@@ -171,4 +172,4 @@ Pour assurer la pérennité de notre travail, celui ci a été soigneusement doc
 
 ### 1. Travail de recherche
 
-// TODO
+Dans un premier temps, nous avons dû 
