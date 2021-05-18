@@ -129,12 +129,12 @@
     <b> CHEMOUL Mickael (<i>11500326</i>) & COMBAT Victor (<i>11608446</i>) </b>
   </p>
   <p align="center">
-   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_1er_opera.PNG" alt="" height="250">
-   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG" alt="" height="250">
+   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_1er_opera.PNG" alt="" width="300">
+   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG" alt="" width="300">
   </p>
   <p align="center">
-   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG" alt="" height="300">
-   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/mont_d_or.PNG" alt="" height="300">
+   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG" alt="" width="300">
+   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/mont_d_or.PNG" alt="" width="300">
   </p>
 </p>
 
