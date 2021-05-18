@@ -1,10 +1,21 @@
+<details>
+<summary> # Brouillon </summary>
+
 # Brouillon
 
 ## Plan
 
+<details>
+<summary> Introduction et contexte </summary>
+
 ### Introduction et contexte
 
 * Rappeler le contexte du projet : master 1, POM, Datagora, encadré par Gilles GESQUIERE et Corentin GAUTIER
+
+</details>
+
+<details>
+<summary> Méthodologie de travail </summary>
 
 ### Méthodologie de travail
 
@@ -14,7 +25,15 @@
   * outil de communication (Discord)
   * lien avec les autres projets (Legonizer et Ville Minecraft)
 
+</details>
+
+<details>
+<summary> Travail réalisé </summary>
+
 ### Travail réalisé
+
+<details>
+<summary> 1. Travail de recherche </summary>
 
 #### 1. Travail de recherche
 
@@ -22,12 +41,22 @@
 * recherche sur les formats supportés par Unity
 * analyse de 3DUse pour éventuellement reprendre des parties qui nous intéressent, annexe : [3DUse](3DUSE)
 
+</details>
+
+<details>
+<summary> 2. Récupération du parser CityGML de 3DUse </summary>
+
 #### 2. Récupération du parser CityGML de 3DUse
 
 * expliquer ce choix : 
   * gain de temps de développement par rapport à créer un parser directement dans Unity, le format CityGML peut avoir beaucoup de type de noeud différent, par conséquent cela prendrait énormément de temps de traiter tous les cas, 3DUse a déjà un parser qui gère énormément de cas
   * meilleure maintenabilité : se détacher d'Unity pour le parsing permet d'utiliser ce parser pour divers environnement
 * parler de la structure de données `CityModel` ❓ 
+
+</details>
+
+<details>
+<summary> 3. Choix du format 3D utilisé </summary>
 
 #### 3. Choix du format 3D utilisé
 
@@ -38,6 +67,11 @@
   * points forts / points faibles
 * choses à dire sur la partie textures ❓ 
 
+</details>
+
+<details>
+<summary> 4. Découpage en morceaux (_chunks_) </summary>
+
 #### 4. Découpage en morceaux (_chunks_)
 
 * expliquer pourquoi c'est important
@@ -47,13 +81,25 @@
 * solution choisie : après discussion lors du weekly (//TODO: trouver le lien du weekly 🥵)
   * solution dans 3DUse : découpage du `CityModel` avec assignation des centres de gravité
 
-#### 5. Résultats obtenus
+</details>
+
+</details>
+
+<details>
+<summary> Résultats obtenus </summary>
+
+#### Résultats obtenus
 
 * expliquer rapidement le process d'importation dans Unity pour donner du contexte (importer les textures, puis .obj et .mtl)
 * mettre les images 😃 , annexe : [Galerie](Galerie)
 * mettre le lien vers les vidéos Youtube
 
-#### 6. Conclusion et ouverture
+</details>
+
+<details>
+<summary> Conclusion et ouverture </summary>
+
+#### Conclusion et ouverture
 
 * conclure sur les résultats obtenus
 * ouverture : ⚠️ AU CHOIX EN FONCTION DE LA LONGUEUR DU RAPPORT
@@ -64,3 +110,12 @@
   * satisfaction du travail accompli
   * encadrement et suivi du projet
   * 
+
+</details>
+
+</details>
+
+<hr>
+
+<!-- =========== REDACTION =========== -->
+
