@@ -160,7 +160,7 @@ Dans le cadre de l'UE Projet pour l'Orientation en Master (POM) du second semest
 
 ### Le projet DatAgora
 
-// TODO
+❗ TODO
 
 ## Méthodologie de travail
 
@@ -172,4 +172,12 @@ Pour assurer la pérennité de notre travail, celui ci a été soigneusement doc
 
 ### 1. Travail de recherche
 
-Dans un premier temps, nous avons dû 
+Dans un premier temps, nous avons dû effectuer des recherches sur les données que nous allions utiliser. Nos encadrants nous ont alors orienté vers les données de la ville de Lyon, trouvable en libre accès ici : https://data.grandlyon.com/recherche?q=maquette%203d&sort=-relevance.
+
+Ces données ont été trié par commune, chacune étant une archive compressée et contenant des textures, ainsi que des fichiers au format CityGML des bâtiments, des ponts et du terrain.
+
+❗ TODO: image montrant le contenu d'une archive
+
+#### CityGML
+
+
