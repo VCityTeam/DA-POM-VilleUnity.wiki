@@ -119,3 +119,49 @@
 
 <!-- =========== REDACTION =========== -->
 
+<!--  -->
+<p align="center">
+  <h3 align="center"> <i> Rapport de POM 2020 - 2021 </i> </h2>
+
+  <h1 align="center"> Représentation de la ville dans des moteurs de jeux </h1>
+
+  <p align="center">
+    <b> CHEMOUL Mickael (<i>11500326</i>) & COMBAT Victor (<i>11608446</i>) </b>
+  </p>
+  <p align="center">
+   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_1er_opera.PNG" alt="" height="250">
+   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG" alt="" height="250">
+  </p>
+  <p align="center">
+   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG" alt="" height="300">
+   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/mont_d_or.PNG" alt="" height="300">
+  </p>
+</p>
+
+
+## Table des matières
+
+* ### [Introduction et contexte](#)
+* ### [Méthodologie de travail](#)
+* ### [Travail réalisé](#)
+  * #### [1. Travail de recherche](#)
+  * #### [2. Récupération du parser CityGML de 3DUse](#)
+  * #### [3. Choix du format 3D utilisé](#)
+  * #### [4. Découpage en morceaux (_chunks_)](#)
+* ### [Résultats obtenus](#)
+* ### [Conclusion et ouverture](#)
+
+
+## Introduction et contexte
+
+// TODO
+
+## Méthodologie de travail
+
+// TODO
+
+## Travail réalisé
+
+### 1. Travail de recherche
+
+// TODO
