@@ -121,23 +121,15 @@
 
 <!--  -->
 <p align="center">
-  <h3 align="center"> <i> Rapport de POM 2020 - 2021 </i> </h2>
-
   <h1 align="center"> Représentation de la ville dans des moteurs de jeux </h1>
 
+  <h3 align="center"> <i> Rapport de POM 2020 - 2021 </i> </h3>
   <p align="center">
     <b> CHEMOUL Mickael (<i>11500326</i>) & COMBAT Victor (<i>11608446</i>) </b>
   </p>
-  <!--
-  <p align="center">
-   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_1er_opera.PNG" alt="" width="300">
-   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG" alt="" width="300">
-  </p>
-  <p align="center">
-   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG" alt="" width="300">
-   <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/galerie/mont_d_or.PNG" alt="" width="300">
-  </p>
-  -->
+  ❗ TODO: Résumé
+
+  ❗ TODO: Mots clés
 </p>
 
 
@@ -223,4 +215,8 @@ De ce fait, nous nous sommes attardé sur l'analyse de 3DUse, et notamment sur l
 
 ### 2. Récupération du _parser_ CityGML de 3DUse
 
-Après étude du _parser_ CityGML de 3DUse, nous avons décidé de le récupérer et de l'isoler au sein de notre projet, et ce pour plusieurs raisons. Premièrement, 
+Après étude du _parser_ CityGML de 3DUse, nous avons décidé de le récupérer et de l'isoler au sein de notre projet, et ce pour deux raisons principales.
+
+Premièrement, le format CityGML possède une sémantique très variée (et extensible), par conséquent il y a beaucoup de type de nœud différent comme par exemple : `Building`, `RoofSurface`, `WallSurface`, `Bridge`, `ReliefFeature`, `WaterBody` pour n'en citer que quelques un. Ces nœuds ne seront pas traité de la même façon en fonction de leur sémantique, un `Building` sera différent d'un `Bridge`. Le _parser_ de 3DUse gère déjà un bon nombre de cas, le récupérer nous a fait ainsi gagner un temps de développement considérable.
+
+Deuxièmement, ce _parser_ va construire une structure de données appelé `CityModel` qui sera directement utilisable par la suite. Ce `CityModel` 
