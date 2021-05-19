@@ -212,5 +212,9 @@ Le format CityGML est né de l'[Open Geospatial Consortium](https://www.ogc.org/
 
 ```
 
-Après avoir bien appréhendé les données au format CityGML, la prochaine étape a été de se renseigner sur les formats de données 3D supportés par Unity. En effet, Unity ne supporte pas le format CityGML nativement, ainsi, il pourrait être utile de pouvoir convertir un fichier CityGML en un format intermédiaire et ensuite l'intégrer dans Unity.
+Après avoir bien appréhendé les données au format CityGML, la prochaine étape a été de se renseigner sur les formats de données 3D supportés par Unity. En effet, Unity ne supporte pas le format CityGML nativement, ainsi, l'objectif étant de représenter ces données directement dans Unity, celui ci doit pouvoir lire ces données, il y a alors deux possibilités : 
+* Créer un _parser_ intégré à Unity qui va lire et traiter les données CityGML
+* Créer un _parser_ externe et convertir les données CityGML dans un format intermédiaire qu'Unity pourra traiter
+
+Pour nous aider dans ce choix, nos encadrants nous ont orienté vers le logiciel [3DUse ❗](), qui a été développé il y a quelques années par l'équipe de Gilles GESQUIERE, et embarque un _parser_ CityGML pour ensuite effectuer divers traitement sur les données obtenues.
 
