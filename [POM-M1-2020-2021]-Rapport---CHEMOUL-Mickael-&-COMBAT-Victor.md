@@ -220,3 +220,11 @@ Après étude du _parser_ CityGML de 3DUse, nous avons décidé de le récupére
 Premièrement, le format CityGML possède une sémantique très variée (et extensible), par conséquent il y a beaucoup de type de nœud différent comme par exemple : `Building`, `RoofSurface`, `WallSurface`, `Bridge`, `ReliefFeature`, `WaterBody` pour n'en citer que quelques un. Ces nœuds ne seront pas traité de la même façon en fonction de leur sémantique, un `Building` sera différent d'un `Bridge`. Le _parser_ de 3DUse gère déjà un bon nombre de cas, le récupérer nous a fait ainsi gagner un temps de développement considérable.
 
 Deuxièmement, ce _parser_ va construire une structure de données appelé `CityModel` qui sera directement utilisable par la suite. Ce `CityModel` 
+
+❗ TODO: image montrant la structure du CityModel, parler rapidement de sa structure (récursive notamment)
+
+Ayant opté pour la solution impliquant un _parser_ CityGML externe à Unity, nous avons donc dû utiliser le `CityModel` pour convertir les données CityGML en un format qu'Unity peut supporter.
+
+
+### 3. Choix du format 3D utilisé
+
