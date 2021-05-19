@@ -216,9 +216,11 @@ Après avoir bien appréhendé les données au format CityGML, la prochaine éta
 * Créer un _parser_ intégré à Unity qui va lire et traiter les données CityGML
 * Créer un _parser_ externe et convertir les données CityGML dans un format intermédiaire qu'Unity pourra traiter
 
-Pour nous aider dans ce choix, nos encadrants nous ont orienté vers le logiciel [3DUse ❗](), qui a été développé il y a quelques années par l'équipe de Gilles GESQUIERE, et embarque un _parser_ CityGML pour ensuite effectuer divers traitement sur les données obtenues.
+Pour nous aider dans ce choix, nos encadrants nous ont orienté vers le logiciel [3DUse ❗](), qui a été développé il y a quelques années par l'équipe de recherche de Gilles GESQUIERE, et embarque un _parser_ CityGML pour ensuite effectuer divers traitement sur les données obtenues.
 
 De ce fait, nous nous sommes attardé sur l'analyse de 3DUse, et notamment sur le _parser_ CityGML embarqué en son sein. Vous pouvez retrouver des éléments importants de notre étude sur 3DUse dans cette annexe : [Analyse de 3DUse _(annexe)_](3DUSE).
 
 
+### 2. Récupération du _parser_ CityGML de 3DUse
 
+Après étude du _parser_ CityGML de 3DUse, nous avons décidé de le récupérer et de l'isoler au sein de notre projet, et ce pour plusieurs raisons. Premièrement, 
