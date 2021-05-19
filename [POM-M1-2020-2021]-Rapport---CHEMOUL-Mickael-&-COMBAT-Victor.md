@@ -180,4 +180,37 @@ Ces données ont été trié par commune, chacune étant une archive compressée
 
 #### CityGML
 
+Le format CityGML est né de l'[Open Geospatial Consortium](https://www.ogc.org/standards/citygml), c'est un format basé XML donc possède une structure arborescente. Il permet de représenter des données de géométries, de topologies et d'apparence à l'aide de textures. Le gros point fort de ce format est qu'il permet de rajouter de la sémantique aux données citées précédemment. Par exemple, on peut savoir qu'un ensemble de sommets correspond à un toit ou à un mur d'un bâtiment.
+
+###### Exemple d'un noeud de type `RoofSurface` (toit) composé d'un `Polygon` composé de coordonnées 3D
+
+```xml
+
+<bldg:RoofSurface gml:id="UUID_f8f0e004-931b-4042-a05d-a68ab6ee1fe9">
+  <bldg:lod2MultiSurface>
+    <gml:MultiSurface gml:id="UUID_bc3ae13f-eebc-47d5-a1cf-1ee96415271b" srsName="EPSG:3946" srsDimension="3">
+      <gml:surfaceMember>
+        <gml:Polygon gml:id="UUID_863d409b-054f-47f1-8210-774312f813e7">
+          <gml:exterior>
+            <gml:LinearRing gml:id="UUID_0ae3485f-4cc6-4641-81fe-19aebe1e61a8">
+              <gml:posList>
+                1842115.5702939557  5174539.11708393   188.43191585539438
+                1842113.8417439559  5174535.83350493   190.14340152864577
+                1842113.3567359557  5174536.102829932  190.1413677908372
+                1842112.8642879557  5174535.140975932  190.63964416547202
+                1842119.1098519557  5174531.880884934  190.58155732228616
+                1842121.2520509558  5174536.204998931  188.35731952535673
+                1842115.5702939557  5174539.11708393   188.43191585539438
+              </gml:posList>
+            </gml:LinearRing>
+          </gml:exterior>
+        </gml:Polygon>
+      </gml:surfaceMember>
+    </gml:MultiSurface>
+  </bldg:lod2MultiSurface>
+</bldg:RoofSurface>
+
+```
+
+Après avoir bien appréhendé les données au format CityGML, la prochaine étape a été de se renseigner sur les formats de données 3D supportés par Unity. En effet, Unity ne supporte pas le format CityGML nativement, ainsi, il pourrait être utile de pouvoir convertir un fichier CityGML en un format intermédiaire et ensuite l'intégrer dans Unity.
 
