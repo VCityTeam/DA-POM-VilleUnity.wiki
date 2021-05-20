@@ -121,7 +121,7 @@
 
 <!--  -->
 <p align="center">
-  <h1 align="center"> Représentation de la ville dans des moteurs de jeux </h1>
+  <h1 align="center"> Représentation de la ville dans des moteurs de jeux (<i>Unity</i>) </h1>
 
   <h3 align="center"> <i> Rapport de POM 2020 - 2021 </i> </h3>
   <p align="center">
