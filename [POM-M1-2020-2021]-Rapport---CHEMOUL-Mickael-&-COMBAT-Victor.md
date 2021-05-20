@@ -305,4 +305,26 @@ f  2/8/1  8/5/1  4/4/1
 
 Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut impacter les performances. De plus, que faire si l'on veut travailler ou visualiser une zone précise de la ville ? Avoir un fichier pour la ville entière n'est pas très flexible. Ainsi, nous avons développé un module qui va s'occuper de découper en tuile les données CityGML.
 
+
 ### 4. Découpage en morceaux (_chunks_)
+
+Il y a plusieurs possibilités pour découper en morceaux les données des fichiers CityGML. Une étude plus élaborée est disponible ici : [Découpage intelligent d'un fichier CityGML](Découpage-intelligent-d'un-fichier-CityGML).
+
+La première solution à laquelle nous avons réfléchis consiste à _parser_ le fichier CityGML donné en entrée pour obtenir un CityModel, puis diviser ce CityModel en plusieurs fichier OBJ.
+
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution1.PNG"
+     width="900"/>
+</p>
+
+Le gros avantage de cette solution est que chaque fichier OBJ représenterait un _chunk_, il n'y aurait donc aucun conflit entre les _chunks_ (doublon d'un bâtiment ou bâtiment coupé en deux). <br>
+On pourrait ainsi obtenir quelque chose comme ceci : 
+
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/chunks_obj.PNG"
+     width="600"/>
+</p>
+
+En revanche, cette solution présente deux inconvénients majeurs : 
+* Il faut _parser_ tout le fichier CityGML donné en entrée, ce qui est une opération lente
+* La construction du CityModel est consomme beaucoup de mémoire vive
