@@ -174,6 +174,8 @@ Ces données ont été trié par commune, chacune étant une archive compressée
 
 Le format CityGML est né de l'[Open Geospatial Consortium](https://www.ogc.org/standards/citygml), c'est un format basé XML donc possède une structure arborescente. Il permet de représenter des données de géométries, de topologies et d'apparence à l'aide de textures. Le gros point fort de ce format est qu'il permet de rajouter de la sémantique aux données citées précédemment. Par exemple, on peut savoir qu'un ensemble de sommets correspond à un toit ou à un mur d'un bâtiment.
 
+❓ Parler des LOD (LOD0, LOD1, LOD2, LOD3, LOD4) ❓ 
+
 ###### Exemple d'un noeud de type `RoofSurface` (toit) composé d'un `Polygon` composé de coordonnées 3D
 
 ```xml
@@ -228,3 +230,70 @@ Ayant opté pour la solution impliquant un _parser_ CityGML externe à Unity, no
 
 ### 3. Choix du format 3D utilisé
 
+Pour choisir un format 3D, nous avons d'abord dû effectuer des recherches sur les formats existants. Une annexe est disponible à ce sujet : [Formats Fichier 3D _(annexe)_](Formats_fichiers_3D).
+
+Deux formats ressortent de cette étude : **FBX (.fbx)** et **OBJ (.obj)**. <br>
+Ces deux formats sont majoritairement utilisés dans l'industrie du film et du jeu vidéo. Premièrement, ils sont tous deux pris en charge par Unity. Deuxièmement, ils permettent d'encoder des données de géométrie et de surface, ainsi que des données d'apparence (couleurs et textures). Ils peuvent donc parfaitement répondre à nos besoins de modélisation de bâtiments texturés.
+
+#### Le format OBJ (.obj)
+
+Le format OBJ répond à l'ensemble de nos besoins, et étant un format plus simple à comprendre que le format FBX, nous avons donc choisi de développer un module de conversion en OBJ. Des informations supplémentaires sont disponibles sur la page dédié à [ce module _(annexe)_](Module_GMLtoOBJ).
+
+###### Exemple d'un fichier OBJ (.obj) représentant un cube simple
+```obj
+# (Ceci est un commentaire !)
+# Exemple : cube.obj
+ 
+o cube # Nom de l'objet
+
+# v [x] [y] [z] : coordonnées d'un sommet
+v  0.0  0.0  0.0
+v  0.0  0.0  1.0
+v  0.0  1.0  0.0
+v  0.0  1.0  1.0
+v  1.0  0.0  0.0
+v  1.0  0.0  1.0
+v  1.0  1.0  0.0
+v  1.0  1.0  1.0
+
+# vt [u] [v] : coordonnées de textures (entre 0.0 et 1.0)
+vt 0.25 0.0
+vt 0.5  0.0
+vt 0    0.25
+vt 0.25 0.25
+vt 0.5  0.25
+vt 0.75 0.25
+vt 0.0  0.5
+vt 0.25 0.5
+vt 0.5  0.5
+vt 0.75 0.5
+vt 0.25 0.75
+vt 0.5  0.75
+vt 0.25 1.0
+vt 0.5  1.0
+
+# vn [x] [y] [z] : définition des normales
+vn  0.0  0.0  1.0
+vn  0.0  0.0 -1.0
+vn  0.0  1.0  0.0
+vn  0.0 -1.0  0.0
+vn  1.0  0.0  0.0
+vn -1.0  0.0  0.0
+
+# f [v1/vt1/vn1] [v2/vt2/vn2] [v3/vt3/vn3] : définition des triangles (3 sommets)
+# pour chaque sommet : [indice du sommet] / [indice de coordonnées de textures] / [indice de normale]
+f  1/11/2  7/14/2  5/12/2
+f  1/11/2  3/13/2  7/14/2 
+f  1/7/6  4/4/6  3/3/6 
+f  1/7/6  2/8/6  4/4/6 
+f  3/1/3  8/5/3  7/2/3 
+f  3/1/3  4/4/3  8/5/3 
+f  5/10/5  7/6/5  8/5/5 
+f  5/10/5  8/5/5  6/9/5 
+f  1/11/4  5/12/4  6/9/4 
+f  1/11/4  6/9/4  2/8/4 
+f  2/8/1  6/9/1  8/5/1 
+f  2/8/1  8/5/1  4/4/1 
+```
+
+❗ TODO: image du cube
