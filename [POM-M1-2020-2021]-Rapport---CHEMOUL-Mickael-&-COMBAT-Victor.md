@@ -159,6 +159,8 @@ Dans le cadre de l'UE Projet pour l'Orientation en Master (POM) du second semest
 
 La méthodologie de travail employé durant ce projet est une méthodologie agile, avec la mise en place de réunions hebdomadaires (_weekly minutes_) ayant pour objectif de faire un récapitulatif du travail réalisé au cours de la semaine et de prévoir le travail de la semaine suivante. Ces _weekly minutes_ ont été réalisé via l'outil de communication Discord.
 
+❗ TODO: image extrait d'un weekly
+
 Pour assurer la pérennité de notre travail, celui ci a été soigneusement documenté dans la partie [wiki](https://github.com/VCityTeam/DA-POM-VilleUnity/wiki) de ce dépôt GitHub.
 
 ## Travail réalisé
@@ -337,3 +339,14 @@ Nous avons alors réfléchis à une seconde solution, qui consisterait à divise
      width="900"/>
 </p>
 
+Cette solution pourrait être plus efficace sur les étapes de _parsing_, de construction du CityModel et de conversion en OBJ car chaque étape du processus travaillerait sur des instances de plus petite taille et serait potentiellement parallélisable. 
+
+Cependant, la difficulté avec cette solution est de diviser un fichier CityGML en plusieurs petits fichiers CityGML. 3DUse permet de découper une zone d'un fichier CityGML et produit un fichier CityGML contenant les données de cette zone, cependant les bâtiments sur la frontière de la zone sont découpés.
+
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/sandbox_houses_002.PNG" width="300">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/sandbox_houses_002_0x0-250x250.PNG" width="250">
+</p>
+
+
+Après concertation lors du [_weekly_ du 01/04/2021](https://github.com/VCityTeam/DA-POM/wiki/2021_04_01), compte tenu du temps restant pour le projet et de la difficulté de la seconde solution, nos encadrants nous ont orienté vers le logiciel 3DUse. Il s'avère q
