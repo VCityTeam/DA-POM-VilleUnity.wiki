@@ -50,7 +50,7 @@ OGRGeometryFactory::destroyGeometry(PolyTile); // OK !
 ```
 * Source : https://trac.osgeo.org/gdal/ticket/5045 
 
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/gmlcut/prevent_error_gdal_ogr.PNG">
+<img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/prevent_error_gdal_ogr.PNG">
 
 * Doc GDAL (createGeometry) : https://gdal.org/doxygen/classOGRGeometryFactory.html#ae4887e270d5099357f9a19b1eda6027a
 
@@ -58,7 +58,7 @@ OGRGeometryFactory::destroyGeometry(PolyTile); // OK !
 
 * Doc GDAL (destroyGeometry) : https://gdal.org/doxygen/classOGRGeometryFactory.html#aae001086e26985d95c36ccd255a8c6d5
 
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/gmlcut/doc_gdal_destroy_geometry.PNG">
+<img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/doc_gdal_destroy_geometry.PNG">
 
 ## Fonctionnalités du module
 
@@ -73,19 +73,19 @@ OGRGeometryFactory::destroyGeometry(PolyTile); // OK !
 ## Screenshots _(après la conversion en .obj)_
 
 ### Découpage du fichier CityGML
-Fichier CityGML utilisé : https://github.com/VCityTeam/DA-POM/blob/gmlsplit/data/citygml/sandbox_houses_002.gml
+Fichier CityGML utilisé : https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/data/citygml/sandbox_houses_002.gml
 
 * 1ère image: CityGML non découpé
 * 2ème image: `./citygmltool.exe /path/to/sandbox_houses_002.gml --cut 0 0 250 250 CUT`
 * 3ème image: `./citygmltool.exe /path/to/sandbox_houses_002.gml --cut 100 100 200 200 CUT`
 
-<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002.PNG" width="300px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_0x0-250x250.PNG" width="250px">
-<img src="https://github.com/VCityTeam/DA-POM/blob/gmlsplit/documentation/screenshots/gmlcut/sandbox_houses_002_100x100-200x200.PNG" width="250px">
+<img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/sandbox_houses_002.PNG" width="300px">
+<img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/sandbox_houses_002_0x0-250x250.PNG" width="250px">
+<img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/sandbox_houses_002_100x100-200x200.PNG" width="250px">
 
 ### Découpage du `CityModel` avec assignation des bâtiments en fonction de leur centre de gravité
 Fichier CityGML utilisé : https://github.com/VCityTeam/DA-POM/blob/gmlsplit/data/citygml/sandbox_houses_003.gml (avec sémantique WallSurface, etc)
 
 `./citygmltool.exe /path/to/sandbox_houses_003.gml --cut 0 0 250 250`
 
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/gmlcut/sandbox_houses_003_0x0-250x250_assign.PNG" width="350px">
+<img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/sandbox_houses_003_0x0-250x250_assign.PNG" width="350px">
