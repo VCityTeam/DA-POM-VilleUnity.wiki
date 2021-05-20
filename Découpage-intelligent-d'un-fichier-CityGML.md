@@ -9,10 +9,10 @@ Il faut donc découper en morceaux ('_chunks_') les données. Pour cela, l'idéa
 
 **Idée :** Parser le fichier CityGML en entier, puis créer les chunks directement en fichier OBJ à partir du `CityModel`.
 
-<p align="center"> <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution1.PNG"
+<p align="center"> <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution1.PNG"
      width="900"/> </p>
 
-<p align="center"> <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/chunks_obj.PNG"
+<p align="center"> <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/chunks_obj.PNG"
      width="600"/> </p>
 
 | **➕ Avantages** | **➖ Inconvénients** |
@@ -25,7 +25,7 @@ Il faut donc découper en morceaux ('_chunks_') les données. Pour cela, l'idéa
 
 **Idée :** Découper le fichier CityGML (en utilisant le module GMLCut) en plus petits fichier CityGML, puis les parser pour ensuite les convertir en fichier OBJ.
 
-<p align="center"> <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution2.PNG"
+<p align="center"> <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution2.PNG"
      width="900"/> </p>
 
 ## Quad-tree
@@ -33,7 +33,7 @@ Il faut donc découper en morceaux ('_chunks_') les données. Pour cela, l'idéa
 <p align="center">
 <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Point_quadtree.svg"
      width="400"/>
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/quadtree.PNG"
+<img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/quadtree.PNG"
      width="400"/>
 </p>
 
@@ -50,7 +50,7 @@ Problème lors d'une intersection entre une région du Quad-tree et d'une boîte
 <p align="center">
 <img src="https://hughchen.github.io/html/cs184/asst3/images/part2/bvh.jpg"
      width="400"/>
-<img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/decoupage_intelligent_citygml/bvh_example.PNG"
+<img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/bvh_example.PNG"
      width="400"/>
 </p>
  
