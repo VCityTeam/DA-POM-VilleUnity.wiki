@@ -328,3 +328,12 @@ On pourrait ainsi obtenir quelque chose comme ceci :
 En revanche, cette solution présente deux inconvénients majeurs : 
 * Il faut _parser_ tout le fichier CityGML donné en entrée, ce qui est une opération lente
 * La construction du CityModel est consomme beaucoup de mémoire vive
+
+
+Nous avons alors réfléchis à une seconde solution, qui consisterait à diviser le fichier CityGML en entrée en plusieurs petits fichiers CityGML et d'ensuite convertir chaque fichier CityGML obtenus en fichier OBJ.
+
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution2.PNG"
+     width="900"/>
+</p>
+
