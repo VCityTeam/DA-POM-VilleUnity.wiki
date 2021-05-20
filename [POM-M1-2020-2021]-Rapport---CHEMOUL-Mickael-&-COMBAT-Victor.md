@@ -298,6 +298,8 @@ f  2/8/1  8/5/1  4/4/1
 
 ❗ TODO: image du cube
 
+⁉️ TODO?: parler des matériaux (.mtl)
+
 ❗ TODO: image résultat d'un bâtiment CityGML
 
 ❗ TODO: transition sur le découpage (fichiers très lourd, coût performance)
