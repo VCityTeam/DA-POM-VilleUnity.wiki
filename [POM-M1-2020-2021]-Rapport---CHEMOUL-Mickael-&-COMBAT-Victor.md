@@ -303,8 +303,6 @@ f  2/8/1  8/5/1  4/4/1
 
 ❗ TODO: image résultat d'un bâtiment CityGML
 
-❗ TODO: transition sur le découpage (fichiers très lourd, coût performance)
-
 Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut impacter les performances. De plus, que faire si l'on veut travailler ou visualiser une zone précise de la ville ? Avoir un fichier pour la ville entière n'est pas très flexible. Ainsi, nous avons développé un module qui va s'occuper de découper en tuile les données CityGML.
 
 ### 4. Découpage en morceaux (_chunks_)
