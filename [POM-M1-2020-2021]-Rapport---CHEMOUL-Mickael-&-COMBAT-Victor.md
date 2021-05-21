@@ -212,7 +212,7 @@ Après avoir bien appréhendé les données au format CityGML, la prochaine éta
 * Créer un _parser_ intégré à Unity qui va lire et traiter les données CityGML
 * Créer un _parser_ externe et convertir les données CityGML dans un format intermédiaire qu'Unity pourra traiter
 
-Pour nous aider dans ce choix, nos encadrants nous ont orienté vers le logiciel [3DUse ❗](), qui a été développé il y a quelques années par l'équipe de recherche de Gilles GESQUIERE, et embarque un _parser_ CityGML pour ensuite effectuer divers traitement sur les données obtenues.
+Pour nous aider dans ce choix, nos encadrants nous ont orienté vers le logiciel [3DUse](https://github.com/VCityTeam/3DUSE), qui a été développé il y a quelques années par l'équipe de recherche de Gilles GESQUIERE, et embarque un _parser_ CityGML pour ensuite effectuer divers traitement sur les données obtenues.
 
 De ce fait, nous nous sommes attardé sur l'analyse de 3DUse, et notamment sur le _parser_ CityGML embarqué en son sein. Vous pouvez retrouver des éléments importants de notre étude sur 3DUse dans cette annexe : [Analyse de 3DUse _(annexe)_](3DUSE).
 
@@ -300,13 +300,13 @@ f  2/8/1  8/5/1  4/4/1
 
 ❗ TODO: image du cube
 
-⁉️ TODO?: parler des matériaux (.mtl)
 #### Le fortmat mtl (.mtl)
 
-Une fois notre objet créé, il est nécessaire de lui associer ses textures. Une texture pour un `obj` peut être sous plusieurs formes. Ici, il s'agira principalement de photos.
-❗ TODO: image du d'une texture
+Une fois notre objet créé, il est nécessaire de lui associer ses textures. Une texture pour un `obj` peut être sous plusieurs formes. Ici, il s'agira principalement d'image.
 
-Afin de pouvoir relier ces textures à notre objet, nous avons décider de générer en plus du `.obj` un fichier au format `mtl`. Grâce à ce fichier de matériaux, et en rajoutant quelques informations dans le `.obj`, l'objet saura ou trouver et comment appliquer ses textures.
+❗ TODO: image d'une texture
+
+Afin de pouvoir relier ces textures à notre objet, nous devons générer en plus du `.obj` un fichier au format `mtl`. Grâce à ce fichier de matériaux, et en rajoutant quelques informations dans le `.obj`, l'objet saura où trouver et comment appliquer ses textures.
 
 ###### Exemple d'un fichier mtl (.mtl)
 ```mtl
