@@ -302,6 +302,28 @@ f  2/8/1  8/5/1  4/4/1
 ❗ TODO: image du cube
 
 ⁉️ TODO?: parler des matériaux (.mtl)
+#### Le fortmat mtl (.mtl)
+
+Une fois notre objet créé, il est nécessaire de lui associer ses textures. Une texture pour un `obj` peut être sous plusieurs formes. Ici, il s'agira principalement de photos.
+❗ TODO: image du d'une texture
+
+Afin de pouvoir relier ces textures à notre objet, nous avons décider de générer en plus du `.obj` un fichier au format `mtl`. Grâce à ce fichier de matériaux, et en rajoutant quelques informations dans le `.obj`, l'objet saura ou trouver et comment appliquer ses textures.
+
+###### Exemple d'un fichier mtl (.mtl)
+```mtl
+# Generated MTL object from DA-POM project 2020 
+# 
+
+newmtl 18400_51860
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Tr 1.000000
+illum 1
+Ns 0.000000
+map_Kd CURIS_AU_MONT_D_OR_TIN_2018_appearance/18400_51860.jpg
+```
+
 
 ❗ TODO: image résultat d'un bâtiment CityGML
 
