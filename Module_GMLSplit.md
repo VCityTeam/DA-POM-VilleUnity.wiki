@@ -30,7 +30,7 @@ citygmltool.exe /path/to/BRON_BATI_2018.gml --split 500 500
 ```
 
 <p align="center">
-  <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/gmlsplit/split_bron_bati_2018.PNG">
+  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlsplit/split_bron_bati_2018.PNG">
 </p>
 
 ```sh
@@ -39,5 +39,5 @@ citygmltool.exe /path/to/BRON_TIN_2018.gml --split 500 500
 ```
 
 <p align="center">
-  <img src="https://github.com/VCityTeam/DA-POM/blob/main/documentation/screenshots/gmlsplit/split_bron_tin_2018.PNG">
+  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlsplit/split_bron_tin_2018.PNG">
 </p>
