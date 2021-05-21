@@ -136,18 +136,17 @@
 ## Table des matières
 
 ❗ TODO: ajouter lien hypertexte
-* ### [Introduction et contexte](#custom-id)
-* ### [Méthodologie de travail](#)
-* ### [Travail réalisé](#)
-  * #### [1. Travail de recherche](#)
-  * #### [2. Récupération du parser CityGML de 3DUse](#)
-  * #### [3. Choix du format 3D utilisé](#)
-  * #### [4. Découpage en morceaux (_chunks_)](#)
+* ### [Introduction et contexte](#intro)
+* ### [Méthodologie de travail](#methodologie)
+* ### [Travail réalisé](#travail)
+  * #### [1. Travail de recherche](#t1)
+  * #### [2. Récupération du parser CityGML de 3DUse](#t2)
+  * #### [3. Choix du format 3D utilisé](#t3)
+  * #### [4. Découpage en morceaux (_chunks_)](#t4)
 * ### [Résultats obtenus](#)
 * ### [Conclusion et ouverture](#)
 
-
-## Introduction et contexte {#custom-id}
+## Introduction et contexte <a name="intro"/>
 
 Dans le cadre de l'UE Projet pour l'Orientation en Master (POM) du second semestre de Master 1 Informatique à l'Université Claude Bernard Lyon 1, nous avons travaillé sur un projet d'une durée de 4 mois dont l'objectif est de _représenter la ville dans des moteurs de jeux_, plus particulièrement le moteur de jeu Unity. Ce projet s'inscrit dans le cadre du projet DatAgora et a été encadré par Gilles GESQUIERE et Corentin GAUTIER.
 
@@ -155,7 +154,7 @@ Dans le cadre de l'UE Projet pour l'Orientation en Master (POM) du second semest
 
 ❗ TODO
 
-## Méthodologie de travail
+## Méthodologie de travail <a name="methodologie"/>
 
 La méthodologie de travail employé durant ce projet est une méthodologie agile, avec la mise en place de réunions hebdomadaires (_weekly minutes_) ayant pour objectif de faire un récapitulatif du travail réalisé au cours de la semaine et de prévoir le travail de la semaine suivante. Ces _weekly minutes_ ont été réalisé via l'outil de communication Discord.
 
@@ -163,9 +162,9 @@ La méthodologie de travail employé durant ce projet est une méthodologie agil
 
 Pour assurer la pérennité de notre travail, celui ci a été soigneusement documenté dans la partie [wiki](https://github.com/VCityTeam/DA-POM-VilleUnity/wiki) de ce dépôt GitHub.
 
-## Travail réalisé
+## Travail réalisé <a name="travail"/>
 
-### 1. Travail de recherche
+### 1. Travail de recherche <a name="t1"/>
 
 Dans un premier temps, nous avons dû effectuer des recherches sur les données que nous allions utiliser. Nos encadrants nous ont alors orienté vers les données de la ville de Lyon, trouvable en libre accès ici : https://data.grandlyon.com/recherche?q=maquette%203d&sort=-relevance.
 
@@ -218,7 +217,7 @@ Pour nous aider dans ce choix, nos encadrants nous ont orienté vers le logiciel
 De ce fait, nous nous sommes attardé sur l'analyse de 3DUse, et notamment sur le _parser_ CityGML embarqué en son sein. Vous pouvez retrouver des éléments importants de notre étude sur 3DUse dans cette annexe : [Analyse de 3DUse _(annexe)_](3DUSE).
 
 
-### 2. Récupération du _parser_ CityGML de 3DUse
+### 2. Récupération du _parser_ CityGML de 3DUse <a name="t2"/>
 
 Après étude du _parser_ CityGML de 3DUse, nous avons décidé de le récupérer et de l'isoler au sein de notre projet, et ce pour deux raisons principales.
 
@@ -231,7 +230,7 @@ Deuxièmement, ce _parser_ va construire une structure de données appelé `City
 Ayant opté pour la solution impliquant un _parser_ CityGML externe à Unity, nous avons donc dû utiliser le `CityModel` pour convertir les données CityGML en un format qu'Unity peut supporter.
 
 
-### 3. Choix du format 3D utilisé
+### 3. Choix du format 3D utilisé <a name="t3"/>
 
 Pour choisir un format 3D, nous avons d'abord dû effectuer des recherches sur les formats existants. Une annexe est disponible à ce sujet : [Formats Fichier 3D _(annexe)_](Formats_fichiers_3D).
 
@@ -330,7 +329,7 @@ map_Kd CURIS_AU_MONT_D_OR_TIN_2018_appearance/18400_51860.jpg
 Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut impacter les performances. De plus, que faire si l'on veut travailler ou visualiser une zone précise de la ville ? Avoir un fichier pour la ville entière n'est pas très flexible. Ainsi, nous avons développé un module qui va s'occuper de découper en tuile les données CityGML.
 
 
-### 4. Découpage en morceaux (_chunks_)
+### 4. Découpage en morceaux (_chunks_) <a name="t4"/>
 
 Il y a plusieurs possibilités pour découper en morceaux les données des fichiers CityGML. Une étude plus élaborée est disponible ici : [Découpage intelligent d'un fichier CityGML](Découpage-intelligent-d'un-fichier-CityGML).
 
