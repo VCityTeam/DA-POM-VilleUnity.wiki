@@ -143,8 +143,8 @@
   * #### [2. Récupération du parser CityGML de 3DUse](#t2)
   * #### [3. Choix du format 3D utilisé](#t3)
   * #### [4. Découpage en morceaux (_chunks_)](#t4)
-* ### [Résultats obtenus](#)
-* ### [Conclusion et ouverture](#)
+* ### [Résultats obtenus](#resultat)
+* ### [Conclusion et ouverture](#conclusion)
 
 ## Introduction et contexte <a name="intro"/>
 
