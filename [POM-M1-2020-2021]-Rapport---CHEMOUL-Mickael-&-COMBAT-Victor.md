@@ -375,3 +375,11 @@ Après concertation lors du [_weekly_ du 01/04/2021](https://github.com/VCityTea
 Nous avons ainsi récupérer et isoler cette fonction dans un module appelé [GMLCut (_annexe_)](Module_GMLCut) auquel nous avons rajouté la conversion du CityModel obtenu, représentant la tuile, en format OBJ.
 
 Cependant, la fonction de base implémenté dans 3DUse supporte uniquement certains nœuds CityGML : `ReliefFeature`, `WaterBody`, `Building`, `RoofSurface` et `WallSurface`. Nous avons alors dû améliorer cette fonction, notamment en ajoutant le support des types `Bridge`, `BuildingPart` et `GroundSurface` que l'on retrouve très souvent dans les données de la métropole de Lyon.
+
+Le découpage d'une zone précise est donc possible avec le module GMLCut. L'objectif du projet étant de modéliser un fichier CityGML, qui représente une zone plus large de la ville qu'une tuile, nous avons ainsi développer un dernier module appelé [GMLSplit (_annexe_)](Module_GMLSplit) qui permet de produire un ensemble de tuiles sur un fichier CityGML entier, en utilisant en interne le module GMLCut.
+
+<p align="center">
+  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlsplit/split_bron_tin_2018.PNG">
+</p>
+
+## Résultats obtenus <a name="resultat"/>
