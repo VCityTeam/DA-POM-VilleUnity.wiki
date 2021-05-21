@@ -370,4 +370,8 @@ Cependant, la difficulté avec cette solution est de diviser un fichier CityGML 
 </p>
 
 
-Après concertation lors du [_weekly_ du 01/04/2021](https://github.com/VCityTeam/DA-POM/wiki/2021_04_01), compte tenu du temps restant pour le projet et de la difficulté de la seconde solution, nos encadrants nous ont orienté vers le logiciel 3DUse. Il s'avère q
+Après concertation lors du [_weekly_ du 01/04/2021](https://github.com/VCityTeam/DA-POM/wiki/2021_04_01) ⁉️ rendre le dépôt DA-POM public ⁉️, compte tenu du temps restant pour le projet et de la difficulté de la seconde solution, nos encadrants nous ont orienté vers le logiciel 3DUse. En effet, 3DUse possède une fonctionnalité qui permet de découper un `CityModel` en une tuile (solution 1, évoquée précédemment). Cette fonction de découpage va assigner les bâtiments aux tuiles en fonction de leur centre de gravité, c'est-à-dire que si un bâtiment a un centre de gravité à l'intérieur de la zone définie par la tuile alors il appartiendra a cette tuile, si son centre de gravité est à l'extérieur alors il sera rejeté de cette tuile.
+
+Nous avons ainsi récupérer et isoler cette fonction dans un module appelé [GMLCut (_annexe_)](Module_GMLCut) auquel nous avons rajouté la conversion du CityModel obtenu, représentant la tuile, en format OBJ.
+
+Cependant, la fonction de base implémenté dans 3DUse supporte uniquement certains nœuds CityGML : `ReliefFeature`, `WaterBody`, `Building`, `RoofSurface` et `WallSurface`. Nous avons alors dû améliorer cette fonction, notamment en ajoutant le support des types `Bridge`, `BuildingPart` et `GroundSurface` que l'on retrouve très souvent dans les données de la métropole de Lyon.
