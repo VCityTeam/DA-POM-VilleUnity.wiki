@@ -136,15 +136,15 @@
 ## Table des matières
 
 ❗ TODO: ajouter lien hypertexte
-* ### [Introduction et contexte](#intro)
-* ### [Méthodologie de travail](#methodologie)
-* ### [Travail réalisé](#travail)
-  * #### [1. Travail de recherche](#t1)
-  * #### [2. Récupération du parser CityGML de 3DUse](#t2)
-  * #### [3. Choix du format 3D utilisé](#t3)
-  * #### [4. Découpage en morceaux (_chunks_)](#t4)
-* ### [Résultats obtenus](#resultat)
-* ### [Conclusion](#conclusion)
+* [Introduction et contexte](#intro)
+* [Méthodologie de travail](#methodologie)
+* [Travail réalisé](#travail)
+  * [1. Travail de recherche](#t1)
+  * [2. Récupération du parser CityGML de 3DUse](#t2)
+  * [3. Choix du format 3D utilisé](#t3)
+  * [4. Découpage en morceaux (_chunks_)](#t4)
+* [Résultats obtenus](#resultat)
+* [Conclusion](#conclusion)
 
 ## Introduction et contexte <a name="intro"/>
 
