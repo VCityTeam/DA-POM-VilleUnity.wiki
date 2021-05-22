@@ -150,13 +150,23 @@
 
 ❗ TODO: ajouter lien hypertexte
 * [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
-* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
-* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
-* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
-* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
-* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
-* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
-* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
+* [Figure 2 : exemple d'archive des données pour Lyon 4ème](#figure-2)
+* [Figure 3 : exemple d'un noeud de type 'RoofSurface' (toit) composé d'un 'Polygon' composé de coordonnées 3D](#figure-3)
+* [Figure 4 : structure de données 'CityModel'](#figure-4)
+* [Figure 5 : exemple d'un fichier OBJ (.obj) représentant un cube simple](#figure-5)
+* [Figure 6 : visualisation du fichier cube.obj précédent](#figure-6)
+* [Figure 7 : exemple d'une texture](#figure-7)
+* [Figure 8 : exemple d'un fichier MTL (.mtl)](#figure-8)
+* [Figure 9 : résultat de la conversion en OBJ d'un bâtiment CityGML texturé](#figure-9)
+* [Figure 10 : schéma découpage solution 1](#figure-10)
+* [Figure 11 : plusieurs chunks OBJ](#figure-11)
+* [Figure 12 : schéma découpage solution 2](#figure-12)
+* [Figure 13 : à gauche le bâtiment initial, à droite le résultat du découpage](#figure-13)
+* [Figure 14 : découpage totale en tuiles du terrain de la commune de Bron](#figure-14)
+* [Figure 15 : structure à respecter pour l'importation dans Unity](#figure-15)
+* [Figure 16 : Lyon 1er - Hôtel de ville, Place des Terreaux et Musée des Beaux-Arts](#figure-16)
+* [Figure 17 : Lyon 3ème](#figure-17)
+* [Figure 18 : Lyon 5ème - La Basilique Notre Dame de Fourvière](#figure-18)
 
 ## Introduction et contexte <a name="intro"/>
 
