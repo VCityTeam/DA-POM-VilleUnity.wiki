@@ -338,6 +338,7 @@ La première solution à laquelle nous avons réfléchis consiste à _parser_ le
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution1.PNG"
      width="900"/>
+ <a name="fig1"> <h6 align="center"> <i> Figure X : schéma découpage solution 1 </i> </h6> </a>
 </p>
 
 Le gros avantage de cette solution est que chaque fichier OBJ représenterait un _chunk_, il n'y aurait donc aucun conflit entre les _chunks_ (doublon d'un bâtiment ou bâtiment coupé en deux). <br>
