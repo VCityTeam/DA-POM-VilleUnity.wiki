@@ -492,4 +492,4 @@ Le format FBX (.fbx) pourrait répondre à ces problèmes, premièrement il est 
 
 Pour finir, nous tenons à adresser nos remerciements à nos encadrants, Gilles GESQUIERE et Corentin GAUTIER, pour leur bienveillance à notre égard, leur suivi et leurs conseils du début à la fin de ce projet. 
 
-A leurs côtés, nous avons eu l'occasion durant de ce projet de découvrir un domaine très intéressant ainsi que d'appliquer les compétences apprises lors de notre formation et nos expériences passées, tout en développant de nouvelles compétences à l'aide d'une méthodologie de travail agile qui pourront être un atout lors de notre avenir professionnel. 
+A leurs côtés, nous avons eu l'occasion durant de ce projet de découvrir un domaine très intéressant ainsi que d'appliquer les compétences apprises lors de notre formation et nos expériences passées, tout en développant de nouvelles compétences à l'aide d'une méthodologie de travail agile qui pourront être un atout au cours de notre avenir professionnel. 
