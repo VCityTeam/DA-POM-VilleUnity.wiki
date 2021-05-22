@@ -529,23 +529,19 @@ Nous avons aussi enregistré des vidéos dans lesquelles nous pouvons nous dépl
 * Vidéo des MONT D'OR : [LYON MONT D'OR (_Youtube_)](https://www.youtube.com/watch?v=gNNqZkjudSA&list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_)
 
 
-#### Lyon 1er - _Hotel de Ville_ + _Place des terreaux_ + _Musée des Beaux-Arts_
-
 <a name="figure-16"/>
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_1er_hdv_terreaux_musee_beaux_arts.PNG">
  <p align="center"> <b> <i> Figure 16 : Lyon 1er - Hôtel de ville, Place des Terreaux et Musée des Beaux-Arts </i> </b> </p>
 </p>
-
-#### Lyon 3ème
+<br>
 
 <a name="figure-17"/>
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG">
  <p align="center"> <b> <i> Figure 17 : Lyon 3ème </i> </b> </p>
 </p>
-
-#### Lyon 5ème - _Basilique Notre Dame de Fourvière_
+<br>
 
 <a name="figure-18"/>
 <p align="center">
