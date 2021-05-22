@@ -149,7 +149,14 @@
 ## Table des figures
 
 ❗ TODO: ajouter lien hypertexte
-* 
+* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
+* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
+* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
+* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
+* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
+* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
+* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
+* [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
 
 ## Introduction et contexte <a name="intro"/>
 
@@ -163,12 +170,10 @@ Dans le cadre de l'UE Projet pour l'Orientation en Master (POM) du second semest
 
 La méthodologie de travail employé durant ce projet est une méthodologie agile, avec la mise en place de réunions hebdomadaires (_weekly minutes_) ayant pour objectif de faire un récapitulatif du travail réalisé au cours de la semaine et de prévoir le travail de la semaine suivante. Ces _weekly minutes_ ont été réalisé via l'outil de communication Discord.
 
-❗ TODO: image extrait d'un weekly
-
 <a name="figure-1"/>
 <p align="center">
- <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/extrait_weekly_15-04-2021.PNG"
-     width="900"/>
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/extrait_weekly_15-04-2021.png"
+     width="600"/>
   <p align="center"> <b> <i> Figure 1 : extrait du weekly du 15/04/2021 </i> </b> </p>
 </p>
 
@@ -182,21 +187,16 @@ Dans un premier temps, nous avons dû effectuer des recherches sur les données 
 
 Ces données ont été trié par commune, chacune étant une archive compressée et contenant des textures, ainsi que des fichiers au format CityGML des bâtiments, des ponts et du terrain.
 
-❗ TODO: image montrant le contenu d'une archive
-
 <a name="figure-2"/>
 <p align="center">
- <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/archive_data_lyon4.PNG"
-     width="900"/>
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/archive_data_lyon4.png"
+     width="500"/>
   <p align="center"> <b> <i> Figure 2 : exemple d'archive des données pour Lyon 4ème </i> </b> </p>
 </p>
 
 #### CityGML
 
 Le format CityGML est né de l'[Open Geospatial Consortium](https://www.ogc.org/standards/citygml), c'est un format basé XML donc possède une structure arborescente. Il permet de représenter des données de géométries, de topologies et d'apparence à l'aide de textures. Le gros point fort de ce format est qu'il permet de rajouter de la sémantique aux données citées précédemment. Par exemple, on peut savoir qu'un ensemble de sommets correspond à un toit ou à un mur d'un bâtiment.
-
-❓ Parler des LOD (LOD0, LOD1, LOD2, LOD3, LOD4) ❓ 
-
 
 <a name="figure-3"/>
 <p align="center">
@@ -333,12 +333,10 @@ f  2/8/1  8/5/1  4/4/1
  <p align="center"> <b> <i> Figure 5 : exemple d'un fichier OBJ (.obj) représentant un cube simple </b> </i> </p>
 </p>
 
-❗ TODO: image du cube
-
 <a name="figure-6"/>
 <p align="center">
- <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/exemple_cube_obj.PNG"
-     width="900"/>
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/exemple_cube_obj.png"
+     width="400"/>
   <p align="center"> <b> <i> Figure 6 : visualisation du fichier cube.obj précédent </i> </b> </p>
 </p>
 
@@ -346,12 +344,10 @@ f  2/8/1  8/5/1  4/4/1
 
 Une fois notre objet créé, il est nécessaire de lui associer ses textures. Une texture pour un `obj` peut être sous plusieurs formes. Ici, il s'agira principalement d'image.
 
-❗ TODO: image d'une texture
-
 <a name="figure-7"/>
 <p align="center">
- <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/exemple_texture.PNG"
-     width="900"/>
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/exemple_texture.jpg"
+     width="400"/>
   <p align="center"> <b> <i> Figure 7 : exemple d'une texture </i> </b> </p>
 </p>
 
@@ -377,12 +373,10 @@ map_Kd CURIS_AU_MONT_D_OR_TIN_2018_appearance/18400_51860.jpg
  <p align="center"> <b> <i> Figure 8 : exemple d'un fichier MTL (.mtl) </b> </i> </p>
 </p>
 
-❗ TODO: image résultat d'un bâtiment CityGML
-
 <a name="figure-9"/>
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%202.png"
-     width="900"/>
+     width="400"/>
   <p align="center"> <b> <i> Figure 9 : résultat de la conversion en OBJ d'un bâtiment CityGML texturé </i> </b> </p>
 </p>
 
