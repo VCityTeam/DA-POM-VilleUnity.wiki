@@ -443,3 +443,11 @@ LYON_1ER_2018
         └───LYON_1ER_TIN_2018_appearance # Dossier des textures pour le terrain
 
 ```
+
+#### Visualisation des résultats
+
+Vous pouvez retrouver plus de _screenshots_ de différentes parties de la métropole de Lyon ici : [Galerie (_annexe_)](Galerie). <br>
+Nous avons aussi enregistré des vidéos dans lesquelles nous pouvons nous déplacer dans la ville, que vous retrouverez ici : 
+* Lien de la playlist : [https://www.youtube.com/playlist?list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_](https://www.youtube.com/playlist?list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_)
+* Vidéo de LYON 1ER et LYON 2EME : [LYON 1ER + LYON 2EME (_Youtube_)](https://www.youtube.com/watch?v=cdm7WSkxAeU&list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_)
+* Vidéo des MONT D'OR : [LYON MONT D'OR (_Youtube_)](https://www.youtube.com/watch?v=gNNqZkjudSA&list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_)
