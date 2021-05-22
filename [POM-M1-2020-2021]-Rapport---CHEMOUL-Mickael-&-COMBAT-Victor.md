@@ -135,7 +135,6 @@
 
 ## Table des matières
 
-❗ TODO: ajouter lien hypertexte
 * [Introduction et contexte](#intro)
 * [Méthodologie de travail](#methodologie)
 * [Travail réalisé](#travail)
@@ -148,7 +147,6 @@
 
 ## Table des figures
 
-❗ TODO: ajouter lien hypertexte
 * [Figure 1 : extrait du weekly du 15/04/2021](#figure-1)
 * [Figure 2 : exemple d'archive des données pour Lyon 4ème](#figure-2)
 * [Figure 3 : exemple d'un noeud de type 'RoofSurface' (toit) composé d'un 'Polygon' composé de coordonnées 3D](#figure-3)
