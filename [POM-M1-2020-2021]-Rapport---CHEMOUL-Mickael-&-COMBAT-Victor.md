@@ -335,8 +335,8 @@ Il y a plusieurs possibilités pour découper en morceaux les données des fichi
 
 La première solution à laquelle nous avons réfléchis consiste à _parser_ le fichier CityGML donné en entrée pour obtenir un CityModel, puis diviser ce CityModel en plusieurs fichier OBJ.
 
+<a name="fig1"/>
 <p align="center">
- <a name="fig1"/>
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution1.PNG"
      width="900"/>
   <p align="center"> <b> <i> Figure X : schéma découpage solution 1 </i> </b> </p>
