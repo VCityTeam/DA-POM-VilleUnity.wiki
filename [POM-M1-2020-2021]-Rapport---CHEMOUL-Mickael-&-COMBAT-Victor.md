@@ -8,7 +8,7 @@
   </p>
   <br>
   <p>
-    <b> Résumé : </b> La modélisation 3D des villes est de plus en plus populaire et devient un outil précieux pour la gestion des grandes villes. Des domaines comme le paysage, la cartographie souterraine, la navigation, la planification urbaine et énergétique, et plus généralement la prise de décision politique, économique et sociale peuvent réellement dépendre de la modélisation 3D.
+    <b> Résumé : </b> La modélisation 3D des villes est de plus en plus populaire et devient un outil précieux pour la gestion des grandes villes. Des domaines comme le paysage, la cartographie souterraine, la navigation, la planification urbaine et énergétique, et plus généralement la prise de décision politique, économique et sociale peuvent réellement dépendre de la modélisation 3D. <br>
     Ce document présente un projet dont l'objectif est de représenter la ville de Lyon dans le moteur de jeu Unity à l'aide de données de grande taille au format CityGML, en passant par l'étude et le développement d'une méthode de conception ainsi que des choix qui ont menés aux résultats présentés en fin de ce rapport.
   </p>
 
