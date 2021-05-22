@@ -255,14 +255,12 @@ Après étude du _parser_ CityGML de 3DUse, nous avons décidé de le récupére
 
 Premièrement, le format CityGML possède une sémantique très variée (et extensible), par conséquent il y a beaucoup de type de nœud différent comme par exemple : `Building`, `RoofSurface`, `WallSurface`, `Bridge`, `ReliefFeature`, `WaterBody` pour n'en citer que quelques un. Ces nœuds ne seront pas traité de la même façon en fonction de leur sémantique, un `Building` sera différent d'un `Bridge`. Le _parser_ de 3DUse gère déjà un bon nombre de cas, le récupérer nous a fait ainsi gagner un temps de développement considérable.
 
-Deuxièmement, ce _parser_ va construire une structure de données appelé `CityModel` qui sera directement utilisable par la suite. Ce `CityModel` 
-
-❗ TODO: image montrant la structure du CityModel, parler rapidement de sa structure (récursive notamment)
+Deuxièmement, ce _parser_ va construire une structure de données appelé `CityModel` qui sera directement utilisable par la suite. Ce `CityModel` contient toutes les données d'un fichier CityGML, notamment les données de géométries, de sémantiques et d'apparences (textures et matériaux).
 
 <a name="figure-4"/>
 <p align="center">
- <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/structure_citymodel.PNG"
-     width="900"/>
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/structure_citymodel.png"
+     width="600"/>
   <p align="center"> <b> <i> Figure 4 : structure de données 'CityModel' </i> </b> </p>
 </p>
 
