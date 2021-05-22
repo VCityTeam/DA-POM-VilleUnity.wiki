@@ -480,6 +480,13 @@ Evidemment, certains de ces modules interagissent et dépendent les uns des autr
 
 ### Remise en question du choix du format OBJ
 
+Avec le recul, le choix du format OBJ n'est probablement pas le meilleur choix. Le format OBJ est un format très répandu ce qui le rend facilement portable d'une application à une autre, il présente cependant plusieurs inconvénients. 
+
+Tout d'abord l'utilisation d'un fichier MTL séparé pour la gestion des textures et des matériaux peut s'avérer contraignante lorsque l'on manipule beaucoup de fichiers OBJ/MTL, dans le cas d'un découpage en plusieurs tuiles. De plus, cela peut compliquer le partage et favoriser la perte d'un des deux fichiers. <br>
+Pour terminer, la conversion actuelle ne permet pas de conserver la sémantique CityGML initiale (**Building**, **RoofSurface**, **Bridge**, etc.), une fois cette conversion effectuée, il n'y a donc aucun moyen simple de faire la différence entre un toit ou un mur d'un bâtiment, ou entre un pont et un bâtiment, par exemple. Le format OBJ est un format simple et par conséquent la conservation de cette sémantique pourrait s'avérer compliquée étant donnée que les nœuds des types CityGML peuvent avoir une structure très profonde.
+
+Le format FBX (.fbx) pourrait répondre à ces problèmes, premièrement il est supporté par Unity. Il est aussi très populaire dans l'industrie du cinéma et du jeu vidéo, ce qui le rend facilement portable. Les informations d'apparence (textures et matériaux) sont contenues dans le même fichiers, ce qui peut le rendre plus lourd en octets. Contrairement au format OBJ, le format FBX possède une structure en arbre contenant des nœuds, ce qui permet d'avoir une profondeur très grande et par conséquent permettrait de stocker la sémantique CityGML dans ces nœuds.
+
 
 ### Remerciements
 
