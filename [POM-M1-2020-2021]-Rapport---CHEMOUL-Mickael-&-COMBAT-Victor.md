@@ -451,3 +451,19 @@ Nous avons aussi enregistré des vidéos dans lesquelles nous pouvons nous dépl
 * Lien de la playlist : [https://www.youtube.com/playlist?list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_](https://www.youtube.com/playlist?list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_)
 * Vidéo de LYON 1ER et LYON 2EME : [LYON 1ER + LYON 2EME (_Youtube_)](https://www.youtube.com/watch?v=cdm7WSkxAeU&list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_)
 * Vidéo des MONT D'OR : [LYON MONT D'OR (_Youtube_)](https://www.youtube.com/watch?v=gNNqZkjudSA&list=PLYhGJkXJhCpgmPOTuv7m638-VC7x7ILz_)
+
+
+#### Lyon 1er - _Hotel de Ville_ + _Place des terreaux_ + _Musée des Beaux-Arts_
+
+![lyon_1er_hdv_terreaux_musee_beaux_arts](https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_1er_hdv_terreaux_musee_beaux_arts.PNG)
+
+#### Lyon 3ème
+
+![lyon_3eme](https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG)
+
+#### Lyon 5ème - _Basilique Notre Dame de Fourvière_
+
+![lyon_5eme_fourviere_02](https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG)
+
+
+## Conclusion et ouverture
