@@ -146,6 +146,11 @@
 * [Résultats obtenus](#resultat)
 * [Conclusion](#conclusion)
 
+## Table des figures
+
+❗ TODO: ajouter lien hypertexte
+* 
+
 ## Introduction et contexte <a name="intro"/>
 
 Dans le cadre de l'UE Projet pour l'Orientation en Master (POM) du second semestre de Master 1 Informatique à l'Université Claude Bernard Lyon 1, nous avons travaillé sur un projet d'une durée de 4 mois dont l'objectif est de _représenter la ville dans des moteurs de jeux_, plus particulièrement le moteur de jeu Unity. Ce projet s'inscrit dans le cadre du projet DatAgora et a été encadré par Gilles GESQUIERE et Corentin GAUTIER.
@@ -160,6 +165,13 @@ La méthodologie de travail employé durant ce projet est une méthodologie agil
 
 ❗ TODO: image extrait d'un weekly
 
+<a name="figure-1"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/extrait_weekly_15-04-2021.PNG"
+     width="900"/>
+  <p align="center"> <b> <i> Figure 1 : extrait du weekly du 15/04/2021 </i> </b> </p>
+</p>
+
 Pour assurer la pérennité de notre travail, celui ci a été soigneusement documenté dans la partie [wiki](https://github.com/VCityTeam/DA-POM-VilleUnity/wiki) de ce dépôt GitHub.
 
 ## Travail réalisé <a name="travail"/>
@@ -172,13 +184,22 @@ Ces données ont été trié par commune, chacune étant une archive compressée
 
 ❗ TODO: image montrant le contenu d'une archive
 
+<a name="figure-2"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/archive_data_lyon4.PNG"
+     width="900"/>
+  <p align="center"> <b> <i> Figure 2 : exemple d'archive des données pour Lyon 4ème </i> </b> </p>
+</p>
+
 #### CityGML
 
 Le format CityGML est né de l'[Open Geospatial Consortium](https://www.ogc.org/standards/citygml), c'est un format basé XML donc possède une structure arborescente. Il permet de représenter des données de géométries, de topologies et d'apparence à l'aide de textures. Le gros point fort de ce format est qu'il permet de rajouter de la sémantique aux données citées précédemment. Par exemple, on peut savoir qu'un ensemble de sommets correspond à un toit ou à un mur d'un bâtiment.
 
 ❓ Parler des LOD (LOD0, LOD1, LOD2, LOD3, LOD4) ❓ 
 
-###### Exemple d'un noeud de type `RoofSurface` (toit) composé d'un `Polygon` composé de coordonnées 3D
+
+<a name="figure-3"/>
+<p align="center">
 
 ```xml
 
@@ -208,6 +229,9 @@ Le format CityGML est né de l'[Open Geospatial Consortium](https://www.ogc.org/
 
 ```
 
+<p align="center"> <b> <i> Figure 3 : exemple d'un noeud de type 'RoofSurface' (toit) composé d'un 'Polygon' composé de coordonnées 3D </i> </b> </p>
+</p>
+
 Après avoir bien appréhendé les données au format CityGML, la prochaine étape a été de se renseigner sur les formats de données 3D supportés par Unity. En effet, Unity ne supporte pas le format CityGML nativement, ainsi, l'objectif étant de représenter ces données directement dans Unity, celui ci doit pouvoir lire ces données, il y a alors deux possibilités : 
 * Créer un _parser_ intégré à Unity qui va lire et traiter les données CityGML
 * Créer un _parser_ externe et convertir les données CityGML dans un format intermédiaire qu'Unity pourra traiter
@@ -227,6 +251,13 @@ Deuxièmement, ce _parser_ va construire une structure de données appelé `City
 
 ❗ TODO: image montrant la structure du CityModel, parler rapidement de sa structure (récursive notamment)
 
+<a name="figure-4"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/structure_citymodel.PNG"
+     width="900"/>
+  <p align="center"> <b> <i> Figure 4 : structure de données 'CityModel' </i> </b> </p>
+</p>
+
 Ayant opté pour la solution impliquant un _parser_ CityGML externe à Unity, nous avons donc dû utiliser le `CityModel` pour convertir les données CityGML en un format qu'Unity peut supporter.
 
 
@@ -241,7 +272,9 @@ Ces deux formats sont majoritairement utilisés dans l'industrie du film et du j
 
 Le format OBJ répond à l'ensemble de nos besoins, et étant un format plus simple à comprendre que le format FBX, nous avons donc choisi de développer un module de conversion en OBJ. Des informations supplémentaires sont disponibles sur la page dédié à [ce module _(annexe)_](Module_GMLtoOBJ).
 
-###### Exemple d'un fichier OBJ (.obj) représentant un cube simple
+<a name="figure-5"/>
+<p align="center">
+
 ```obj
 # (Ceci est un commentaire !)
 # Exemple : cube.obj
@@ -297,8 +330,17 @@ f  1/11/4  6/9/4  2/8/4
 f  2/8/1  6/9/1  8/5/1 
 f  2/8/1  8/5/1  4/4/1 
 ```
+ <p align="center"> <b> <i> Figure 5 : exemple d'un fichier OBJ (.obj) représentant un cube simple </b> </i> </p>
+</p>
 
 ❗ TODO: image du cube
+
+<a name="figure-6"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/exemple_cube_obj.PNG"
+     width="900"/>
+  <p align="center"> <b> <i> Figure 6 : visualisation du fichier cube.obj précédent </i> </b> </p>
+</p>
 
 #### Le fortmat mtl (.mtl)
 
@@ -306,9 +348,18 @@ Une fois notre objet créé, il est nécessaire de lui associer ses textures. Un
 
 ❗ TODO: image d'une texture
 
+<a name="figure-7"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/img_rapport/exemple_texture.PNG"
+     width="900"/>
+  <p align="center"> <b> <i> Figure 7 : exemple d'une texture </i> </b> </p>
+</p>
+
 Afin de pouvoir relier ces textures à notre objet, nous devons générer en plus du `.obj` un fichier au format `mtl`. Grâce à ce fichier de matériaux, et en rajoutant quelques informations dans le `.obj`, l'objet saura où trouver et comment appliquer ses textures.
 
-###### Exemple d'un fichier mtl (.mtl)
+<a name="figure-8"/>
+<p align="center">
+
 ```mtl
 # Generated MTL object from DA-POM project 2020 
 # 
@@ -323,8 +374,17 @@ Ns 0.000000
 map_Kd CURIS_AU_MONT_D_OR_TIN_2018_appearance/18400_51860.jpg
 ```
 
+ <p align="center"> <b> <i> Figure 8 : exemple d'un fichier MTL (.mtl) </b> </i> </p>
+</p>
 
 ❗ TODO: image résultat d'un bâtiment CityGML
+
+<a name="figure-9"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/13-04-2021/Texturing/Test%202.png"
+     width="900"/>
+  <p align="center"> <b> <i> Figure 9 : résultat de la conversion en OBJ d'un bâtiment CityGML texturé </i> </b> </p>
+</p>
 
 Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut impacter les performances. De plus, que faire si l'on veut travailler ou visualiser une zone précise de la ville ? Avoir un fichier pour la ville entière n'est pas très flexible. Ainsi, nous avons développé un module qui va s'occuper de découper en tuile les données CityGML.
 
@@ -335,19 +395,21 @@ Il y a plusieurs possibilités pour découper en morceaux les données des fichi
 
 La première solution à laquelle nous avons réfléchis consiste à _parser_ le fichier CityGML donné en entrée pour obtenir un CityModel, puis diviser ce CityModel en plusieurs fichier OBJ.
 
-<a name="fig1"/>
+<a name="figure-10"/>
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution1.PNG"
      width="900"/>
-  <p align="center"> <b> <i> Figure X : schéma découpage solution 1 </i> </b> </p>
+  <p align="center"> <b> <i> Figure 10 : schéma découpage solution 1 </i> </b> </p>
 </p>
 
 Le gros avantage de cette solution est que chaque fichier OBJ représenterait un _chunk_, il n'y aurait donc aucun conflit entre les _chunks_ (doublon d'un bâtiment ou bâtiment coupé en deux). <br>
 On pourrait ainsi obtenir quelque chose comme ceci : 
 
+<a name="figure-11"/>
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/chunks_obj.PNG"
      width="600"/>
+  <p align="center"> <b> <i> Figure 11 : plusieurs chunks OBJ </i> </b> </p>
 </p>
 
 En revanche, cette solution présente deux inconvénients majeurs : 
@@ -357,22 +419,26 @@ En revanche, cette solution présente deux inconvénients majeurs :
 
 Nous avons alors réfléchis à une seconde solution, qui consisterait à diviser le fichier CityGML en entrée en plusieurs petits fichiers CityGML et d'ensuite convertir chaque fichier CityGML obtenus en fichier OBJ.
 
+<a name="figure-12"/>
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/decoupage_intelligent_citygml/solution2.PNG"
      width="900"/>
+ <p align="center"> <b> <i> Figure 12 : schéma découpage solution 2 </i> </b> </p>
 </p>
 
 Cette solution pourrait être plus efficace sur les étapes de _parsing_, de construction du CityModel et de conversion en OBJ car chaque étape du processus travaillerait sur des instances de plus petite taille et serait potentiellement parallélisable. 
 
 Cependant, la difficulté avec cette solution est de diviser un fichier CityGML en plusieurs petits fichiers CityGML. 3DUse permet de découper une zone d'un fichier CityGML et produit un fichier CityGML contenant les données de cette zone, cependant les bâtiments sur la frontière de la zone sont découpés.
 
+<a name="figure-13"/>
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/sandbox_houses_002.PNG" width="300">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlcut/sandbox_houses_002_0x0-250x250.PNG" width="250">
+ <p align="center"> <b> <i> Figure 13 : à gauche le bâtiment initial, à droite le résultat du découpage </i> </b> </p>
 </p>
 
 
-Après concertation lors du [_weekly_ du 01/04/2021](https://github.com/VCityTeam/DA-POM/wiki/2021_04_01) ⁉️ rendre le dépôt DA-POM public ⁉️, compte tenu du temps restant pour le projet et de la difficulté de la seconde solution, nos encadrants nous ont orienté vers le logiciel 3DUse. En effet, 3DUse possède une fonctionnalité qui permet de découper un `CityModel` en une tuile (solution 1, évoquée précédemment). Cette fonction de découpage va assigner les bâtiments aux tuiles en fonction de leur centre de gravité, c'est-à-dire que si un bâtiment a un centre de gravité à l'intérieur de la zone définie par la tuile alors il appartiendra a cette tuile, si son centre de gravité est à l'extérieur alors il sera rejeté de cette tuile.
+Après concertation lors du _weekly_ du 01/04/2021, compte tenu du temps restant pour le projet et de la difficulté de la seconde solution, nos encadrants nous ont orienté vers le logiciel 3DUse. En effet, 3DUse possède une fonctionnalité qui permet de découper un `CityModel` en une tuile (solution 1, évoquée précédemment). Cette fonction de découpage va assigner les bâtiments aux tuiles en fonction de leur centre de gravité, c'est-à-dire que si un bâtiment a un centre de gravité à l'intérieur de la zone définie par la tuile alors il appartiendra a cette tuile, si son centre de gravité est à l'extérieur alors il sera rejeté de cette tuile.
 
 Nous avons ainsi récupérer et isoler cette fonction dans un module appelé [GMLCut (_annexe_)](Module_GMLCut) auquel nous avons rajouté la conversion du CityModel obtenu, représentant la tuile, en format OBJ.
 
@@ -380,8 +446,10 @@ Cependant, la fonction de base implémenté dans 3DUse supporte uniquement certa
 
 Le découpage d'une zone précise est donc possible avec le module GMLCut. L'objectif du projet étant de modéliser un fichier CityGML, qui représente une zone plus large de la ville qu'une tuile, nous avons ainsi développer un dernier module appelé [GMLSplit (_annexe_)](Module_GMLSplit) qui permet de produire un ensemble de tuiles sur un fichier CityGML entier, en utilisant en interne le module GMLCut.
 
+<a name="figure-14"/>
 <p align="center">
-  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlsplit/split_bron_tin_2018.PNG">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlsplit/split_bron_tin_2018.PNG">
+ <p align="center"> <b> <i> Figure 14 : découpage totale en tuiles du terrain de la commune de Bron </i> </b> </p>
 </p>
 
 ## Résultats obtenus <a name="resultat"/>
@@ -395,6 +463,9 @@ Pour que les fichiers **.obj** et **.mtl** soit correctement liés aux textures,
 2. Importer les fichiers **.obj** et **.mtl** dans le dossier parent des dossiers contenant les textures
 
 Il faut donc avoir une hiérarchie comme ceci : 
+
+<a name="figure-15"/>
+<p align="center">
 
 ```bash
 # Exemple avec les données du 1er arrondissement de Lyon
@@ -446,6 +517,9 @@ LYON_1ER_2018
 
 ```
 
+ <p align="center"> <b> <i> Figure 15 : structure à respecter pour l'importation dans Unity </i> </b> </p>
+</p>
+
 #### Visualisation des résultats
 
 Vous pouvez retrouver plus de _screenshots_ de différentes parties de la métropole de Lyon ici : [Galerie (_annexe_)](Galerie). <br>
@@ -457,15 +531,27 @@ Nous avons aussi enregistré des vidéos dans lesquelles nous pouvons nous dépl
 
 #### Lyon 1er - _Hotel de Ville_ + _Place des terreaux_ + _Musée des Beaux-Arts_
 
-![lyon_1er_hdv_terreaux_musee_beaux_arts](https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_1er_hdv_terreaux_musee_beaux_arts.PNG)
+<a name="figure-16"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_1er_hdv_terreaux_musee_beaux_arts.PNG">
+ <p align="center"> <b> <i> Figure 16 : Lyon 1er - Hôtel de ville, Place des Terreaux et Musée des Beaux-Arts </i> </b> </p>
+</p>
 
 #### Lyon 3ème
 
-![lyon_3eme](https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG)
+<a name="figure-17"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_3eme.PNG">
+ <p align="center"> <b> <i> Figure 17 : Lyon 3ème </i> </b> </p>
+</p>
 
 #### Lyon 5ème - _Basilique Notre Dame de Fourvière_
 
-![lyon_5eme_fourviere_02](https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG)
+<a name="figure-18"/>
+<p align="center">
+ <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG">
+ <p align="center"> <b> <i> Figure 18 : Lyon 5ème - La Basilique Notre Dame de Fourvière </i> </b> </p>
+</p>
 
 
 ## Conclusion <a name="conclusion"/>
