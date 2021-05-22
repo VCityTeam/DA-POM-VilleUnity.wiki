@@ -383,3 +383,63 @@ Le découpage d'une zone précise est donc possible avec le module GMLCut. L'obj
 </p>
 
 ## Résultats obtenus <a name="resultat"/>
+
+Cette section présente les résultats obtenus en fin de projet, dans le moteur de jeu Unity.
+
+#### Processus d'importation dans Unity
+
+Pour que les fichiers **.obj** et **.mtl** soit correctement liés aux textures, il faut respecter ces étapes : 
+1. Importer les dossiers de textures dans Unity
+2. Importer les fichiers **.obj** et **.mtl** dans le dossier parent des dossiers contenant les textures
+
+Il faut donc avoir une hiérarchie comme ceci : 
+
+```bash
+# Exemple avec les données du 1er arrondissement de Lyon
+LYON_1ER_2018
+    │
+    ├───BATI_2018 # Chaque paire .obj/.mtl est une tuile
+    │   │   LYON_1ER_BATI_2018_1841_5175.mtl
+    │   │   LYON_1ER_BATI_2018_1841_5175.obj
+    │   │   LYON_1ER_BATI_2018_1841_5176.mtl
+    │   │   LYON_1ER_BATI_2018_1841_5176.obj
+    │   │   LYON_1ER_BATI_2018_1842_5175.mtl
+    │   │   LYON_1ER_BATI_2018_1842_5175.obj
+    │   │   LYON_1ER_BATI_2018_1842_5176.mtl
+    │   │   LYON_1ER_BATI_2018_1842_5176.obj
+    │   │
+    │   └───LYON_1ER_BATI_2018_appearance # Dossier des textures pour les bâtiments
+    │
+    ├───PONT_2018 # Chaque paire .obj/.mtl est une tuile
+    │   │   LYON_1ER_PONT_2018_1841_5175.mtl
+    │   │   LYON_1ER_PONT_2018_1841_5175.obj
+    │   │   LYON_1ER_PONT_2018_1841_5176.mtl
+    │   │   LYON_1ER_PONT_2018_1841_5176.obj
+    │   │   LYON_1ER_PONT_2018_1842_5175.mtl
+    │   │   LYON_1ER_PONT_2018_1842_5175.obj
+    │   │   LYON_1ER_PONT_2018_1842_5176.mtl
+    │   │   LYON_1ER_PONT_2018_1842_5176.obj
+    │   │   LYON_1ER_PONT_2018_1843_5175.mtl
+    │   │   LYON_1ER_PONT_2018_1843_5175.obj
+    │   │   LYON_1ER_PONT_2018_1843_5176.mtl
+    │   │   LYON_1ER_PONT_2018_1843_5176.obj
+    │   │
+    │   └───LYON_1ER_PONT_2018_appearance # Dossier des textures pour les ponts
+    │
+    └───TIN_2018 # Chaque paire .obj/.mtl est une tuile
+        │   LYON_1ER_TIN_2018_1841_5175.mtl
+        │   LYON_1ER_TIN_2018_1841_5175.obj
+        │   LYON_1ER_TIN_2018_1841_5176.mtl
+        │   LYON_1ER_TIN_2018_1841_5176.obj
+        │   LYON_1ER_TIN_2018_1842_5175.mtl
+        │   LYON_1ER_TIN_2018_1842_5175.obj
+        │   LYON_1ER_TIN_2018_1842_5176.mtl
+        │   LYON_1ER_TIN_2018_1842_5176.obj
+        │   LYON_1ER_TIN_2018_1843_5175.mtl
+        │   LYON_1ER_TIN_2018_1843_5175.obj
+        │   LYON_1ER_TIN_2018_1843_5176.mtl
+        │   LYON_1ER_TIN_2018_1843_5176.obj
+        │
+        └───LYON_1ER_TIN_2018_appearance # Dossier des textures pour le terrain
+
+```
