@@ -1,12 +1,12 @@
 
 <p align="center">
-  <h1 align="center"> Représentation de la ville dans des moteurs de jeux (<i>Unity</i>) </h1>
+  <h1 align="center"> Représentation de la ville <br> dans des moteurs de jeux (<i>Unity</i>) </h1>
 
-  <h3 align="center"> <i> Rapport de POM 2020 - 2021 </i> </h3>
+  <h3 align="center"> <i> Rapport de POM <br> 2020 - 2021 </i> </h3>
   <p align="center">
-    <b> CHEMOUL Mickael (<i>11500326</i>) & COMBAT Victor (<i>11608446</i>) </b>
+    <b> CHEMOUL Mickael (<i>11500326</i>) <br> COMBAT Victor (<i>11608446</i>) </b>
   </p>
-  ❗ TODO: Résumé
+  <br>
   <p>
     <b> Résumé : </b> La modélisation 3D des villes est de plus en plus populaire et devient un outil précieux pour la gestion des grandes villes. Des domaines comme le paysage, la cartographie souterraine, la navigation, la planification urbaine et énergétique, et plus généralement la prise de décision politique, économique et sociale peuvent réellement dépendre de la modélisation 3D.
     Ce document présente un projet dont l'objectif est de représenter la ville de Lyon dans le moteur de jeu Unity à l'aide de données de grande taille au format CityGML, en passant par l'étude et le développement d'une méthode de conception ainsi que des choix qui ont menés aux résultats présentés en fin de ce rapport.
