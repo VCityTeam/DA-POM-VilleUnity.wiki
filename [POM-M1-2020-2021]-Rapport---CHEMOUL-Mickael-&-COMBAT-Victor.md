@@ -144,7 +144,7 @@
   * #### [3. Choix du format 3D utilisé](#t3)
   * #### [4. Découpage en morceaux (_chunks_)](#t4)
 * ### [Résultats obtenus](#resultat)
-* ### [Conclusion et ouverture](#conclusion)
+* ### [Conclusion](#conclusion)
 
 ## Introduction et contexte <a name="intro"/>
 
@@ -466,4 +466,20 @@ Nous avons aussi enregistré des vidéos dans lesquelles nous pouvons nous dépl
 ![lyon_5eme_fourviere_02](https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/galerie/lyon_5eme_fourviere_02.PNG)
 
 
-## Conclusion et ouverture
+## Conclusion
+
+Durant ce projet, nous avons pris conscience de la difficulté qu'est la représentation de données de grande taille dans des environnements 3D mais aussi des vastes applications potentielles de ce domaine, à la fois en terme de recherche et développement mais aussi d'applications industriels et grand public.
+
+Nous avons choisi de mettre en place un processus de développement qui n'est pas forcément le plus simple, mais qui présente de nombreux avantages. Avec une approche modulaire, nous avons réussi à isoler des composantes clés du processus : 
+* Module de _parsing_ des données CityGML
+* Module de conversion au format OBJ des données CityGML
+* Module de découpage d'une tuile
+* Module de découpage en plusieurs tuiles
+
+Evidemment, certains de ces modules interagissent et dépendent les uns des autres, mais cela permet une grande flexibilité pour le développement futur. Premièrement, notre objectif était de représenter la ville dans le moteur de jeu Unity, pour autant nous ne sommes pas dépendant d'Unity et pouvons par conséquent changer facilement d'environnement de représentation 3D. Deuxièmement, l'isolement des modules précédents permet de les modifier, les améliorer ainsi que d'ajouter d'autres modules. Troisièmement, il est aussi possible de supprimer et remplacer certains modules par d'autres, notamment le module de conversion au format OBJ.
+
+### Remise en question du choix du format OBJ
+
+
+### Remerciements
+
