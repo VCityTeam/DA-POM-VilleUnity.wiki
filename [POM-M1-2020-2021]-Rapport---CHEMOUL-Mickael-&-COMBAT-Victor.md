@@ -63,7 +63,7 @@ Le public cible est assez large. L'objectif est de permettre aux étudiants, aux
 
 ## Méthodologie de travail <a name="methodologie"/>
 
-La méthodologie de travail employé durant ce projet est une méthodologie agile, avec la mise en place de réunions hebdomadaires (_weekly minutes_) ayant pour objectif de faire un récapitulatif du travail réalisé au cours de la semaine et de prévoir le travail de la semaine suivante. Ces _weekly minutes_ ont été réalisé via l'outil de communication Discord.
+La méthodologie de travail employée durant ce projet est une méthodologie agile, avec la mise en place de réunions hebdomadaires (_weekly minutes_) ayant pour objectifs de faire un récapitulatif du travail réalisé au cours de la semaine et de prévoir le travail de la semaine suivante. Ces _weekly minutes_ ont été réalisé via l'outil de communication Discord.
 
 <a name="figure-1"/>
 <p align="center">
@@ -91,7 +91,7 @@ Ces données ont été trié par commune, chacune étant une archive compressée
 
 #### CityGML
 
-Le format CityGML est né de l'[Open Geospatial Consortium](https://www.ogc.org/standards/citygml), c'est un format basé XML donc possède une structure arborescente. Il permet de représenter des données de géométries, de topologies et d'apparence à l'aide de textures. Le gros point fort de ce format est qu'il permet de rajouter de la sémantique aux données citées précédemment. Par exemple, on peut savoir qu'un ensemble de sommets correspond à un toit ou à un mur d'un bâtiment.
+Le format CityGML est né de l'[Open Geospatial Consortium](https://www.ogc.org/standards/citygml), c'est un format basé XML donc possède une structure arborescente. Il permet de représenter des données de géométries, de topologies et d'apparences à l'aide de textures. Le gros point fort de ce format est qu'il permet de rajouter de la sémantique aux données citées précédemment. Par exemple, on peut savoir qu'un ensemble de sommets correspond à un toit ou à un mur d'un bâtiment.
 
 <a name="figure-3"/>
 <p align="center">
