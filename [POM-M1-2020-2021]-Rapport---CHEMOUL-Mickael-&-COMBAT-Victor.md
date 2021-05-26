@@ -65,6 +65,8 @@ Le public cible est assez large. L'objectif est de permettre aux étudiants, aux
 
 La représentation 3D de l'ensemble de la ville est un véritable challenge. En effet, le traitement et la manipulation de données de très grande taille peuvent s'avérer complexe, notamment via l'utilisation de format particulier comme le CityGML, que nous détaillerons par la suite, qui est utilisé pour encoder, manipuler et échanger des données géographiques.
 
+Nous évoquerons tout d'abord la méthodologie de travail que nous avons appliqué durant ce projet, ensuite nous présenterons le travail réalisé, puis nous exposerons nos résultats et pour finir nous exprimerons notre conclusion par un bilan du projet.
+
 ## 2. Méthodologie de travail <a name="methodologie"/>
 
 La méthodologie de travail employée durant ce projet est une méthodologie agile, avec la mise en place de réunions hebdomadaires (_weekly minutes_) ayant pour objectifs de faire un récapitulatif du travail réalisé au cours de la semaine et de prévoir le travail de la semaine suivante. Ces _weekly minutes_ ont été réalisé via l'outil de communication Discord.
@@ -79,6 +81,8 @@ La méthodologie de travail employée durant ce projet est une méthodologie agi
 Pour assurer la pérennité de notre travail, celui ci a été soigneusement documenté dans la partie [wiki](https://github.com/VCityTeam/DA-POM-VilleUnity/wiki) de ce dépôt GitHub.
 
 ## 3. Travail réalisé <a name="travail"/>
+
+Nous présentons dans cette section notre travail réalisé au cours de ce projet dans 4 sous-parties distinctes. Premièrement, nous avons effectué un travail de recherche, deuxièmement nous avons mis en place un moyen d'interpréter les données, troisièmement nous avons implémenté une façon de manipuler et de traiter ces données, et quatrièmement nous avons procédé à des optimisations en divisant les données pour les rendre exploitable.
 
 ### 3.1 Travail de recherche <a name="t1"/>
 
