@@ -281,12 +281,10 @@ map_Kd CURIS_AU_MONT_D_OR_TIN_2018_appearance/18400_51860.jpg
   <p align="center"> <b> <i> Figure 9 : résultat de la conversion en OBJ d'un bâtiment CityGML texturé </i> </b> </p>
 </p>
 
-Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut impacter les performances. De plus, que faire si l'on veut travailler ou visualiser une zone précise de la ville ? Avoir un fichier pour la ville entière n'est pas très flexible. Ainsi, nous avons développé un module qui va s'occuper de découper en tuile les données CityGML.
-
 
 ### 3.4 Découpage en morceaux (_chunks_) <a name="t4"/>
 
-Nous avons remarqué que les fichiers CityGML très volumineux demandaient beaucoup de ressources et leur conversion pouvait prendre du temps. Pour remédier à ce problème, il existe une méthode de découpage, dite, en tuiles (chunks). Ceci permet de diviser un objet en plusieurs petits objets.
+Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut impacter les performances. De plus, que faire si l'on veut travailler ou visualiser une zone précise de la ville ? Avoir un fichier pour la ville entière n'est pas très flexible. Ainsi, nous avons développé un module qui va s'occuper de découper en tuile les données CityGML.
 
 Il y a plusieurs possibilités pour découper en morceaux les données des fichiers CityGML. Une étude plus élaborée est disponible ici : [Découpage intelligent d'un fichier CityGML](Découpage-intelligent-d'un-fichier-CityGML).
 
