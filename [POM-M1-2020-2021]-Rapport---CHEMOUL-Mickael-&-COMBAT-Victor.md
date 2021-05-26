@@ -18,15 +18,15 @@
 
 ## Table des matières
 
-* [Introduction et contexte](#intro)
-* [Méthodologie de travail](#methodologie)
-* [Travail réalisé](#travail)
-  * [1. Travail de recherche](#t1)
-  * [2. Récupération du parser CityGML de 3DUse](#t2)
-  * [3. Choix du format 3D utilisé](#t3)
-  * [4. Découpage en morceaux (_chunks_)](#t4)
-* [Résultats obtenus](#resultat)
-* [Conclusion](#conclusion)
+* [1. Introduction et contexte](#intro)
+* [2. Méthodologie de travail](#methodologie)
+* [3. Travail réalisé](#travail)
+  * [3.1 Travail de recherche](#t1)
+  * [3.2 Récupération du parser CityGML de 3DUse](#t2)
+  * [3.3 Choix du format 3D utilisé](#t3)
+  * [3.4 Découpage en morceaux (_chunks_)](#t4)
+* [4. Résultats obtenus](#resultat)
+* [5. Conclusion](#conclusion)
 
 ## Table des figures
 
@@ -49,7 +49,7 @@
 * [Figure 17 : Lyon 3ème](#figure-17)
 * [Figure 18 : Lyon 5ème - La Basilique Notre Dame de Fourvière](#figure-18)
 
-## Introduction et contexte <a name="intro"/>
+## 1. Introduction et contexte <a name="intro"/>
 
 Dans le cadre de l'UE Projet pour l'Orientation en Master (POM) du second semestre de Master 1 Informatique à l'Université Claude Bernard Lyon 1, nous avons travaillé sur un projet d'une durée de 4 mois dont l'objectif est de _représenter la ville dans des moteurs de jeux_, plus particulièrement le moteur de jeu Unity. Ce projet s'inscrit dans le cadre du projet DatAgora et a été encadré par Gilles GESQUIERE et Corentin GAUTIER.
 
@@ -61,7 +61,7 @@ L'objectif est de donner la possibilité de mobiliser les données et de propose
 
 Le public cible est assez large. L'objectif est de permettre aux étudiants, aux chercheurs ou aux enseignants de mobiliser les salles pour être des utilisateurs, des experts ou des développeurs de nouvelles stations. Le choix de traiter les problèmes de manière multidisciplinaire permet de faire appel à des experts en SHS, SPI ou en sciences de l'environnement. Le déploiement d'une salle dédiée à la métropole lyonnaise (Urban Lab Erasme) ou aux entreprises est actuellement à l'étude. Les expériences réalisées devraient également servir à accroître la visibilité du site, ainsi qu'à des activités de vulgarisation scientifique. Par exemple, il serait possible de concevoir des animations telles que "données et vie privée", "données et mobilité", "interactions de rencontre", etc.
 
-## Méthodologie de travail <a name="methodologie"/>
+## 2. Méthodologie de travail <a name="methodologie"/>
 
 La méthodologie de travail employée durant ce projet est une méthodologie agile, avec la mise en place de réunions hebdomadaires (_weekly minutes_) ayant pour objectifs de faire un récapitulatif du travail réalisé au cours de la semaine et de prévoir le travail de la semaine suivante. Ces _weekly minutes_ ont été réalisé via l'outil de communication Discord.
 
@@ -74,9 +74,9 @@ La méthodologie de travail employée durant ce projet est une méthodologie agi
 
 Pour assurer la pérennité de notre travail, celui ci a été soigneusement documenté dans la partie [wiki](https://github.com/VCityTeam/DA-POM-VilleUnity/wiki) de ce dépôt GitHub.
 
-## Travail réalisé <a name="travail"/>
+## 3. Travail réalisé <a name="travail"/>
 
-### 1. Travail de recherche <a name="t1"/>
+### 3.1 Travail de recherche <a name="t1"/>
 
 Dans un premier temps, nous avons dû effectuer des recherches sur les données que nous allions utiliser. Nos encadrants nous ont alors orienté vers les données de la ville de Lyon, trouvable en libre accès ici : https://data.grandlyon.com/recherche?q=maquette%203d&sort=-relevance.
 
@@ -136,7 +136,7 @@ Pour nous aider dans ce choix, nos encadrants nous ont orienté vers le logiciel
 De ce fait, nous nous sommes attardé sur l'analyse de 3DUse, et notamment sur le _parser_ CityGML embarqué en son sein. Vous pouvez retrouver des éléments importants de notre étude sur 3DUse dans cette annexe : [Analyse de 3DUse _(annexe)_](3DUSE).
 
 
-### 2. Récupération du _parser_ CityGML de 3DUse <a name="t2"/>
+### 3.2 Récupération du _parser_ CityGML de 3DUse <a name="t2"/>
 
 Après étude du _parser_ CityGML de 3DUse, nous avons décidé de le récupérer et de l'isoler au sein de notre projet, et ce pour deux raisons principales.
 
@@ -154,7 +154,7 @@ Deuxièmement, ce _parser_ va construire une structure de données appelé `City
 Ayant opté pour la solution impliquant un _parser_ CityGML externe à Unity, nous avons donc dû utiliser le `CityModel` pour convertir les données CityGML en un format qu'Unity peut supporter.
 
 
-### 3. Choix du format 3D utilisé <a name="t3"/>
+### 3.3 Choix du format 3D utilisé <a name="t3"/>
 
 Pour choisir un format 3D, nous avons d'abord dû effectuer des recherches sur les formats existants. Une annexe est disponible à ce sujet : [Formats Fichier 3D _(annexe)_](Formats_fichiers_3D).
 
@@ -233,7 +233,7 @@ f  2/8/1  8/5/1  4/4/1
   <p align="center"> <b> <i> Figure 6 : visualisation du fichier cube.obj précédent </i> </b> </p>
 </p>
 
-#### Le fortmat mtl (.mtl)
+#### Le fortmat MTL (.mtl)
 
 Une fois notre objet créé, il est nécessaire de lui associer ses textures. Une texture pour un `obj` peut être sous plusieurs formes. Ici, il s'agira principalement d'image.
 
@@ -276,7 +276,7 @@ map_Kd CURIS_AU_MONT_D_OR_TIN_2018_appearance/18400_51860.jpg
 Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut impacter les performances. De plus, que faire si l'on veut travailler ou visualiser une zone précise de la ville ? Avoir un fichier pour la ville entière n'est pas très flexible. Ainsi, nous avons développé un module qui va s'occuper de découper en tuile les données CityGML.
 
 
-### 4. Découpage en morceaux (_chunks_) <a name="t4"/>
+### 3.4 Découpage en morceaux (_chunks_) <a name="t4"/>
 
 Nous avons remarqué que les fichiers CityGML très volumineux demandaient beaucoup de ressources et leur conversion pouvait prendre du temps. Pour remédier à ce problème, il existe une méthode de découpage, dite, en tuiles (chunks). Ceci permet de diviser un objet en plusieurs petits objets.
 
@@ -341,7 +341,7 @@ Le découpage d'une zone précise est donc possible avec le module GMLCut. L'obj
  <p align="center"> <b> <i> Figure 14 : découpage total en tuiles du terrain de la commune de Bron </i> </b> </p>
 </p>
 
-## Résultats obtenus <a name="resultat"/>
+## 4. Résultats obtenus <a name="resultat"/>
 
 Cette section présente les résultats obtenus en fin de projet, dans le moteur de jeu Unity.
 
@@ -439,7 +439,7 @@ Nous avons aussi enregistré des vidéos dans lesquelles nous pouvons nous dépl
 </p>
 
 
-## Conclusion <a name="conclusion"/>
+## 5. Conclusion <a name="conclusion"/>
 
 Durant ce projet, nous avons pris conscience de la difficulté qu'est la représentation de données de grande taille dans des environnements 3D mais aussi des vastes applications potentielles de ce domaine, à la fois en terme de recherche et développement mais aussi d'applications industriels et grand public.
 
