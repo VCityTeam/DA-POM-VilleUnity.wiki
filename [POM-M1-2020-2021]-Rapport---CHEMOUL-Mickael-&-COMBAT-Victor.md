@@ -61,6 +61,10 @@ L'objectif est de donner la possibilité de mobiliser les données et de propose
 
 Le public cible est assez large. L'objectif est de permettre aux étudiants, aux chercheurs ou aux enseignants de mobiliser les salles pour être des utilisateurs, des experts ou des développeurs de nouvelles stations. Le choix de traiter les problèmes de manière multidisciplinaire permet de faire appel à des experts en SHS, SPI ou en sciences de l'environnement. Le déploiement d'une salle dédiée à la métropole lyonnaise (Urban Lab Erasme) ou aux entreprises est actuellement à l'étude. Les expériences réalisées devraient également servir à accroître la visibilité du site, ainsi qu'à des activités de vulgarisation scientifique. Par exemple, il serait possible de concevoir des animations telles que "données et vie privée", "données et mobilité", "interactions de rencontre", etc.
 
+### Problématique
+
+La représentation 3D de l'ensemble de la ville est un véritable challenge. En effet, le traitement et la manipulation de données de très grande taille peuvent s'avérer complexe, notamment via l'utilisation de format particulier comme le CityGML, que nous détaillerons par la suite, qui est utilisé pour encoder, manipuler et échanger des données géographiques.
+
 ## 2. Méthodologie de travail <a name="methodologie"/>
 
 La méthodologie de travail employée durant ce projet est une méthodologie agile, avec la mise en place de réunions hebdomadaires (_weekly minutes_) ayant pour objectifs de faire un récapitulatif du travail réalisé au cours de la semaine et de prévoir le travail de la semaine suivante. Ces _weekly minutes_ ont été réalisé via l'outil de communication Discord.
