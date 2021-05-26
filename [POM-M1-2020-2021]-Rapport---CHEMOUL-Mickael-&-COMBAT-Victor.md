@@ -278,6 +278,8 @@ Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut im
 
 ### 4. Découpage en morceaux (_chunks_) <a name="t4"/>
 
+Nous avons remarqué que les fichiers CityGML très volumineux demandaient beaucoup de ressources et leur conversion pouvait prendre du temps. Pour remédier à ce problème, il existe une méthode de découpage, dite, en tuiles (chunks). Ceci permet de diviser un objet en plusieurs petits objets.
+
 Il y a plusieurs possibilités pour découper en morceaux les données des fichiers CityGML. Une étude plus élaborée est disponible ici : [Découpage intelligent d'un fichier CityGML](Découpage-intelligent-d'un-fichier-CityGML).
 
 La première solution à laquelle nous avons réfléchis consiste à _parser_ le fichier CityGML donné en entrée pour obtenir un CityModel, puis diviser ce CityModel en plusieurs fichier OBJ.
