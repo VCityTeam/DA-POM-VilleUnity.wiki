@@ -43,7 +43,7 @@
 * [Figure 11 : plusieurs chunks OBJ](#figure-11)
 * [Figure 12 : schéma découpage solution 2](#figure-12)
 * [Figure 13 : à gauche le bâtiment initial, à droite le résultat du découpage](#figure-13)
-* [Figure 14 : découpage totale en tuiles du terrain de la commune de Bron](#figure-14)
+* [Figure 14 : découpage total en tuiles du terrain de la commune de Bron](#figure-14)
 * [Figure 15 : structure à respecter pour l'importation dans Unity](#figure-15)
 * [Figure 16 : Lyon 1er - Hôtel de ville, Place des Terreaux et Musée des Beaux-Arts](#figure-16)
 * [Figure 17 : Lyon 3ème](#figure-17)
