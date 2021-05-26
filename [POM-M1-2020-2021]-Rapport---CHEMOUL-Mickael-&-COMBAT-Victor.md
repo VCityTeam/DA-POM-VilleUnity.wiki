@@ -338,7 +338,7 @@ Le découpage d'une zone précise est donc possible avec le module GMLCut. L'obj
 <a name="figure-14"/>
 <p align="center">
  <img src="https://github.com/VCityTeam/DA-POM-VilleUnity/blob/main/documentation/screenshots/gmlsplit/split_bron_tin_2018.PNG">
- <p align="center"> <b> <i> Figure 14 : découpage totale en tuiles du terrain de la commune de Bron </i> </b> </p>
+ <p align="center"> <b> <i> Figure 14 : découpage total en tuiles du terrain de la commune de Bron </i> </b> </p>
 </p>
 
 ## Résultats obtenus <a name="resultat"/>
