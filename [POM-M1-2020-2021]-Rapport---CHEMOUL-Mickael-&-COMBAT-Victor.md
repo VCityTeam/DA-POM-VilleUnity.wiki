@@ -82,7 +82,7 @@ Pour assurer la pérennité de notre travail, celui ci a été soigneusement doc
 
 ## 3. Travail réalisé <a name="travail"/>
 
-Nous présentons dans cette section notre travail réalisé au cours de ce projet dans 4 sous-parties distinctes. Premièrement, nous avons effectué un travail de recherche, deuxièmement nous avons mis en place un moyen d'interpréter les données, troisièmement nous avons implémenté une façon de manipuler et de traiter ces données, et quatrièmement nous avons procédé à des optimisations en divisant les données pour les rendre exploitable.
+Nous présentons dans cette section notre travail réalisé au cours de ce projet dans 4 sous-parties distinctes. Premièrement, nous avons effectué un travail de recherche, deuxièmement nous avons mis en place un moyen d'interpréter les données, troisièmement nous avons implémenté une façon de manipuler et de traiter ces données, et quatrièmement nous avons procédé à des optimisations en divisant les données pour les rendre exploitables.
 
 ### 3.1 Travail de recherche <a name="t1"/>
 
