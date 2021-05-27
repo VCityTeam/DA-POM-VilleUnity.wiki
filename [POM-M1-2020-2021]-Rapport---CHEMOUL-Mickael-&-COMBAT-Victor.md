@@ -139,7 +139,7 @@ Après avoir bien appréhendé les données au format CityGML, la prochaine éta
 * Créer un _parser_ intégré à Unity qui va lire et traiter les données CityGML
 * Créer un _parser_ externe et convertir les données CityGML dans un format intermédiaire qu'Unity pourra traiter
 
-Pour nous aider dans ce choix, nos encadrants nous ont orienté vers le logiciel [3DUse](https://github.com/VCityTeam/3DUSE), qui a été développé il y a quelques années par l'équipe de recherche de Gilles GESQUIERE, et embarque un _parser_ CityGML pour ensuite effectuer divers traitement sur les données obtenues.
+Pour nous aider dans ce choix, nos encadrants nous ont orientés vers le logiciel [3DUse](https://github.com/VCityTeam/3DUSE), qui a été développé il y a quelques années par l'équipe de recherche de Gilles GESQUIERE, et embarque un _parser_ CityGML pour ensuite effectuer divers traitements sur les données obtenues.
 
 De ce fait, nous nous sommes attardé sur l'analyse de 3DUse, et notamment sur le _parser_ CityGML embarqué en son sein. Vous pouvez retrouver des éléments importants de notre étude sur 3DUse dans cette annexe : [Analyse de 3DUse _(annexe)_](3DUSE).
 
@@ -148,7 +148,7 @@ De ce fait, nous nous sommes attardé sur l'analyse de 3DUse, et notamment sur l
 
 Après étude du _parser_ CityGML de 3DUse, nous avons décidé de le récupérer et de l'isoler au sein de notre projet, et ce pour deux raisons principales.
 
-Premièrement, le format CityGML possède une sémantique très variée (et extensible), par conséquent il y a beaucoup de type de nœud différent comme par exemple : `Building`, `RoofSurface`, `WallSurface`, `Bridge`, `ReliefFeature`, `WaterBody` pour n'en citer que quelques un. Ces nœuds ne seront pas traité de la même façon en fonction de leur sémantique, un `Building` sera différent d'un `Bridge`. Le _parser_ de 3DUse gère déjà un bon nombre de cas, le récupérer nous a fait ainsi gagner un temps de développement considérable.
+Premièrement, le format CityGML possède une sémantique très variée (et extensible), par conséquent il y a beaucoup de types de nœud différent comme par exemple : `Building`, `RoofSurface`, `WallSurface`, `Bridge`, `ReliefFeature`, `WaterBody` pour n'en citer que quelques-uns. Ces nœuds ne seront pas traités de la même façon en fonction de leur sémantique, un `Building` sera différent d'un `Bridge`. Le _parser_ de 3DUse gère déjà un bon nombre de cas, le récupérer nous a fait ainsi gagner un temps de développement considérable.
 
 Deuxièmement, ce _parser_ va construire une structure de données appelé `CityModel` qui sera directement utilisable par la suite. Ce `CityModel` contient toutes les données d'un fichier CityGML, notamment les données de géométries, de sémantiques et d'apparences (textures et matériaux).
 
@@ -171,7 +171,7 @@ Ces deux formats sont majoritairement utilisés dans l'industrie du film et du j
 
 #### Le format OBJ (.obj)
 
-Le format OBJ répond à l'ensemble de nos besoins, et étant un format plus simple à comprendre que le format FBX, nous avons donc choisi de développer un module de conversion en OBJ. Des informations supplémentaires sont disponibles sur la page dédié à [ce module _(annexe)_](Module_GMLtoOBJ).
+Le format OBJ répond à l'ensemble de nos besoins, et étant un format plus simple à comprendre que le format FBX, nous avons donc choisi de développer un module de conversion en OBJ. Des informations supplémentaires sont disponibles sur la page dédiée à [ce module _(annexe)_](Module_GMLtoOBJ).
 
 <a name="figure-5"/>
 <p align="center">
@@ -288,7 +288,7 @@ Les fichiers OBJ générés peuvent être de taille conséquente, ce qui peut im
 
 Il y a plusieurs possibilités pour découper en morceaux les données des fichiers CityGML. Une étude plus élaborée est disponible ici : [Découpage intelligent d'un fichier CityGML](Découpage-intelligent-d'un-fichier-CityGML).
 
-La première solution à laquelle nous avons réfléchis consiste à _parser_ le fichier CityGML donné en entrée pour obtenir un CityModel, puis diviser ce CityModel en plusieurs fichier OBJ.
+La première solution à laquelle nous avons réfléchi consiste à _parser_ le fichier CityGML donné en entrée pour obtenir un CityModel, puis diviser ce CityModel en plusieurs fichiers OBJ.
 
 <a name="figure-10"/>
 <p align="center">
@@ -312,7 +312,7 @@ En revanche, cette solution présente deux inconvénients majeurs :
 * La construction du CityModel est consomme beaucoup de mémoire vive
 
 
-Nous avons alors réfléchis à une seconde solution, qui consisterait à diviser le fichier CityGML en entrée en plusieurs petits fichiers CityGML et d'ensuite convertir chaque fichier CityGML obtenus en fichier OBJ.
+Nous avons alors réfléchi à une seconde solution, qui consisterait à diviser le fichier CityGML en entrée en plusieurs petits fichiers CityGML et d'ensuite convertir chaque fichier CityGML obtenu en fichier OBJ.
 
 <a name="figure-12"/>
 <p align="center">
@@ -333,13 +333,13 @@ Cependant, la difficulté avec cette solution est de diviser un fichier CityGML 
 </p>
 
 
-Après concertation lors du _weekly_ du 01/04/2021, compte tenu du temps restant pour le projet et de la difficulté de la seconde solution, nos encadrants nous ont orienté vers le logiciel 3DUse. En effet, 3DUse possède une fonctionnalité qui permet de découper un `CityModel` en une tuile (solution 1, évoquée précédemment). Cette fonction de découpage va assigner les bâtiments aux tuiles en fonction de leur centre de gravité, c'est-à-dire que si un bâtiment a un centre de gravité à l'intérieur de la zone définie par la tuile alors il appartiendra a cette tuile, si son centre de gravité est à l'extérieur alors il sera rejeté de cette tuile.
+Après concertation lors du _weekly_ du 01/04/2021, compte tenu du temps restant pour le projet et de la difficulté de la seconde solution, nos encadrants nous ont orientés vers le logiciel 3DUse. En effet, 3DUse possède une fonctionnalité qui permet de découper un `CityModel` en une tuile (solution 1, évoquée précédemment). Cette fonction de découpage va assigner les bâtiments aux tuiles en fonction de leur centre de gravité, c'est-à-dire que si un bâtiment a un centre de gravité à l'intérieur de la zone définie par la tuile alors il appartiendra à cette tuile, si son centre de gravité est à l'extérieur alors il sera rejeté de cette tuile.
 
-Nous avons ainsi récupérer et isoler cette fonction dans un module appelé [GMLCut (_annexe_)](Module_GMLCut) auquel nous avons rajouté la conversion du CityModel obtenu, représentant la tuile, en format OBJ.
+Nous avons ainsi récupéré et isolé cette fonction dans un module appelé [GMLCut (_annexe_)](Module_GMLCut) auquel nous avons rajouté la conversion du CityModel obtenu, représentant la tuile, en format OBJ.
 
 Cependant, la fonction de base implémenté dans 3DUse supporte uniquement certains nœuds CityGML : `ReliefFeature`, `WaterBody`, `Building`, `RoofSurface` et `WallSurface`. Nous avons alors dû améliorer cette fonction, notamment en ajoutant le support des types `Bridge`, `BuildingPart` et `GroundSurface` que l'on retrouve très souvent dans les données de la métropole de Lyon.
 
-Le découpage d'une zone précise est donc possible avec le module GMLCut. L'objectif du projet étant de modéliser un fichier CityGML, qui représente une zone plus large de la ville qu'une tuile, nous avons ainsi développer un dernier module appelé [GMLSplit (_annexe_)](Module_GMLSplit) qui permet de produire un ensemble de tuiles sur un fichier CityGML entier, en utilisant en interne le module GMLCut.
+Le découpage d'une zone précise est donc possible avec le module GMLCut. L'objectif du projet étant de modéliser un fichier CityGML, qui représente une zone plus large de la ville qu'une tuile, nous avons ainsi développé un dernier module appelé [GMLSplit (_annexe_)](Module_GMLSplit) qui permet de produire un ensemble de tuiles sur un fichier CityGML entier, en utilisant en interne le module GMLCut.
 
 <a name="figure-14"/>
 <p align="center">
@@ -447,7 +447,7 @@ Nous avons aussi enregistré des vidéos dans lesquelles nous pouvons nous dépl
 
 ## 5. Conclusion <a name="conclusion"/>
 
-Durant ce projet, nous avons pris conscience de la difficulté qu'est la représentation de données de grande taille dans des environnements 3D mais aussi des vastes applications potentielles de ce domaine, à la fois en terme de recherche et développement mais aussi d'applications industriels et grand public.
+Durant ce projet, nous avons pris conscience de la difficulté qu'est la représentation de données de grande taille dans des environnements 3D mais aussi des vastes applications potentielles de ce domaine, à la fois en matière de recherche et développement mais aussi d'applications industrielles et grand public.
 
 Nous avons choisi de mettre en place un processus de développement qui n'est pas forcément le plus simple, mais qui présente de nombreux avantages. Avec une approche modulaire, nous avons réussi à isoler des composantes clés du processus : 
 * Module de _parsing_ des données CityGML
@@ -455,7 +455,7 @@ Nous avons choisi de mettre en place un processus de développement qui n'est pa
 * Module de découpage d'une tuile
 * Module de découpage en plusieurs tuiles
 
-Evidemment, certains de ces modules interagissent et dépendent les uns des autres, mais cela permet une grande flexibilité pour le développement futur. Premièrement, notre objectif était de représenter la ville dans le moteur de jeu Unity, pour autant nous ne sommes pas dépendant d'Unity et pouvons par conséquent changer facilement d'environnement de représentation 3D. Deuxièmement, l'isolement des modules précédents permet de les modifier, les améliorer ainsi que d'ajouter d'autres modules. Troisièmement, il est aussi possible de supprimer et remplacer certains modules par d'autres, notamment le module de conversion au format OBJ.
+Évidemment, certains de ces modules interagissent et dépendent les uns des autres, mais cela permet une grande flexibilité pour le développement futur. Premièrement, notre objectif était de représenter la ville dans le moteur de jeu Unity, pour autant nous ne sommes pas dépendant d'Unity et pouvons par conséquent changer facilement d'environnement de représentation 3D. Deuxièmement, l'isolement des modules précédents permet de les modifier, les améliorer ainsi que d'ajouter d'autres modules. Troisièmement, il est aussi possible de supprimer et remplacer certains modules par d'autres, notamment le module de conversion au format OBJ.
 
 ### Remise en question du choix du format OBJ
 
@@ -464,7 +464,7 @@ Avec le recul, le choix du format OBJ n'est probablement pas le meilleur choix. 
 Tout d'abord l'utilisation d'un fichier MTL séparé pour la gestion des textures et des matériaux peut s'avérer contraignante lorsque l'on manipule beaucoup de fichiers OBJ/MTL, dans le cas d'un découpage en plusieurs tuiles. De plus, cela peut compliquer le partage et favoriser la perte d'un des deux fichiers. <br>
 Pour terminer, la conversion actuelle ne permet pas de conserver la sémantique CityGML initiale (**Building**, **RoofSurface**, **Bridge**, etc.), une fois cette conversion effectuée, il n'y a donc aucun moyen simple de faire la différence entre un toit ou un mur d'un bâtiment, ou entre un pont et un bâtiment, par exemple. Le format OBJ est un format simple et par conséquent la conservation de cette sémantique pourrait s'avérer compliquée étant donnée que les nœuds des types CityGML peuvent avoir une structure très profonde.
 
-Le format FBX (.fbx) pourrait répondre à ces problèmes, premièrement il est supporté par Unity. Il est aussi très populaire dans l'industrie du cinéma et du jeu vidéo, ce qui le rend facilement portable. Les informations d'apparence (textures et matériaux) sont contenues dans le même fichiers, ce qui peut le rendre plus lourd en octets. Contrairement au format OBJ, le format FBX possède une structure en arbre contenant des nœuds, ce qui permet d'avoir une profondeur très grande et par conséquent permettrait de stocker la sémantique CityGML dans ces nœuds.
+Le format FBX (.fbx) pourrait répondre à ces problèmes, premièrement il est supporté par Unity. Il est aussi très populaire dans l'industrie du cinéma et du jeu vidéo, ce qui le rend facilement portable. Les informations d'apparence (textures et matériaux) sont contenues dans le même fichier, ce qui peut le rendre plus lourd en octets. Contrairement au format OBJ, le format FBX possède une structure en arbre contenant des nœuds, ce qui permet d'avoir une profondeur très grande et par conséquent permettrait de stocker la sémantique CityGML dans ces nœuds.
 
 
 ### Remerciements
