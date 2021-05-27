@@ -63,7 +63,7 @@ Le public cible est assez large. L'objectif est de permettre aux étudiants, aux
 
 ### Problématique
 
-La représentation 3D de l'ensemble de la ville est un véritable challenge. En effet, le traitement et la manipulation de données de très grande taille peuvent s'avérer complexe, notamment via l'utilisation de format particulier comme le CityGML, que nous détaillerons par la suite, qui est utilisé pour encoder, manipuler et échanger des données géographiques.
+La représentation 3D de l'ensemble de la ville est un véritable challenge. En effet, le traitement et la manipulation de données de très grandes tailles peuvent s'avérer complexe, notamment via l'utilisation de format particulier comme le CityGML, que nous détaillerons par la suite, qui est utilisé pour encoder, manipuler et échanger des données géographiques.
 
 Nous évoquerons tout d'abord la méthodologie de travail que nous avons appliqué durant ce projet, ensuite nous présenterons le travail réalisé, puis nous exposerons nos résultats et pour finir nous exprimerons notre conclusion par un bilan du projet.
 
